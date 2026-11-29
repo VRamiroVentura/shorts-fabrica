@@ -1865,5 +1865,89 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-11-28",
+    "turno": 1,
+    "serie": "argentino_que",
+    "titulo": "De una cochera a cien mil millones",
+    "escenas": [
+      {
+        "escena": "En mil novecientos noventa y nueve laburaba desde una cochera en Saavedra.",
+        "busqueda": [
+          "garage door opening",
+          "laptop typing desk"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Quería comprar y vender por internet, pero nadie confiaba en poner la tarjeta.",
+        "busqueda": [
+          "hand holding credit card hesitant",
+          "computer screen lock"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El momento clave fue cuando acompañó a un inversor hasta el auto.",
+        "busqueda": [
+          "people walking in parking lot",
+          "two men talking coffee"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Ahí le vendió el proyecto y consiguió un millón de dólares.",
+        "busqueda": [
+          "us dollar bills stack",
+          "hand counting dollars"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "A los dos años se cayeron casi todas las empresas de internet del mundo.",
+        "busqueda": [
+          "stock market crash chart red",
+          "person stressed at desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Para sobrevivir, armó su propio sistema de pagos y envíos.",
+        "busqueda": [
+          "delivery box package cardboard",
+          "hand scanning qr code"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Hoy Mercado Libre vale más que las empresas más grandes del país juntas.",
+        "busqueda": [
+          "buenos aires financial district",
+          "modern office team working"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "La lección: una idea sola no vale nada, lo importante es cómo la ejecutás.",
+        "busqueda": [
+          "lightbulb idea working desk",
+          "focused person working laptop"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que siempre habla de emprender y nunca arranca.",
+        "busqueda": [
+          "hand holding phone sending message",
+          "laptop on cafe table"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "clip de cochera o estacionamiento de Saavedra"
+    ]
   }
 ]
