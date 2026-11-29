@@ -1949,5 +1949,71 @@
     "material": [
       "clip de cochera o estacionamiento de Saavedra"
     ]
+  },
+  {
+    "fecha": "2026-11-29",
+    "turno": 2,
+    "serie": "negocios_virales",
+    "titulo": "Tiras de tela vendiendo millones",
+    "escenas": [
+      {
+        "escena": "Son accesorios de tela para carteras y mochilas hechos a mano.",
+        "busqueda": [
+          "woman attach strap to bag",
+          "purse accessory close up"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Explotó porque los venden directo en TikTok mostrando cómo los arman.",
+        "busqueda": [
+          "smartphone showing social media video",
+          "hand holding phone vertical"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Acá en Argentina la materia prima la conseguís fácil en Once o por tu zona.",
+        "busqueda": [
+          "argentine pesos cash stack",
+          "hand paying cash"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Pero la posta no es el producto.",
+        "busqueda": [
+          "person typing on laptop screen",
+          "desk workspace overhead"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "El negocio está en cómo arman el empaque y filman el pedido.",
+        "busqueda": [
+          "hand packing parcel box",
+          "wrapping small order cute"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "La gente compra la experiencia de ver su paquete en un video.",
+        "busqueda": [
+          "hand placing sticker on box",
+          "small business packaging detail"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "¿Te armarías un emprendimiento así o decís que es una moda de un mes?",
+        "busqueda": [
+          "person looking thoughtful at camera",
+          "hand holding smartphone typing"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
