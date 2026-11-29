@@ -16,7 +16,7 @@
       "aplica_el": "2026-10-29",
       "aplicada_el": "2026-10-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 143 vistas promedio (3 videos) → después 221 (4 videos): mejoró"
+      "balance": "antes 143 vistas promedio (3 videos) → después 201 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -35,7 +35,7 @@
       "aplica_el": "2026-10-30",
       "aplicada_el": "2026-10-30",
       "como": "automática (sin respuesta)",
-      "balance": "antes 91 vistas promedio (2 videos) → después 203 (3 videos): mejoró"
+      "balance": "antes 91 vistas promedio (2 videos) → después 183 (4 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -69,7 +69,7 @@
       "aplica_el": "2026-11-01",
       "aplicada_el": "2026-11-01",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1024 vistas promedio (2 videos) → después 7675 (2 videos): mejoró"
+      "balance": "antes 1024 vistas promedio (2 videos) → después 7696 (2 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -124,7 +124,7 @@
       "aplica_el": "2026-11-04",
       "aplicada_el": "2026-11-04",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1479 vistas promedio (3 videos) → después 7675 (2 videos): mejoró"
+      "balance": "antes 1479 vistas promedio (3 videos) → después 7696 (2 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 153 vistas promedio (2 videos) → después 4484 (2 videos): mejoró"
+      "balance": "antes 153 vistas promedio (2 videos) → después 4487 (2 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -198,7 +198,7 @@
       "aplica_el": "2026-11-08",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1086 vistas promedio (2 videos) → después 147 (1 videos): empeoró"
+      "balance": "antes 1086 vistas promedio (2 videos) → después 148 (1 videos): empeoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 8795 (1 videos): mejoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 8802 (1 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -326,7 +326,7 @@
       "aplica_el": "2026-11-14",
       "aplicada_el": "2026-11-14",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 181 vistas promedio (7 videos) → después 167 (1 videos): quedó igual"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -366,7 +366,7 @@
       "aplica_el": "2026-11-17",
       "aplicada_el": "2026-11-17",
       "como": "automática (sin respuesta)",
-      "balance": "antes 875 vistas promedio (4 videos) → después 982 (1 videos): quedó igual"
+      "balance": "antes 875 vistas promedio (4 videos) → después 984 (1 videos): quedó igual"
     },
     {
       "tipo": "carrusel_siempre",
@@ -473,7 +473,7 @@
       "aplica_el": "2026-11-24",
       "aplicada_el": "2026-11-24",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 150 vistas promedio (5 videos) → después 167 (1 videos): quedó igual"
     },
     {
       "tipo": "carrusel_siempre",
@@ -530,7 +530,7 @@
       "aplica_el": "2026-11-27",
       "aplicada_el": "2026-11-27",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 181 vistas promedio (7 videos) → después 167 (1 videos): quedó igual"
     },
     {
       "tipo": "cambiar_horario",
@@ -555,15 +555,25 @@
       "tipo": "carrusel_siempre",
       "params": {
         "serie": "historias",
-        "activar": true
+        "activar": true,
+        "antes_lista": [
+          "monotributo",
+          "datos",
+          "laplata",
+          "economia",
+          "argentino_que"
+        ]
       },
       "titulo": "Activar carrusel en Historias de plata",
       "por_que": "Historias de plata es la segunda serie más vista (1587 promedio, videos de hasta 2693 y 1910 vistas) y acumula 11 guardados y 10 compartidos. El formato carrusel fomenta retención y guardados en contenidos narrativos con datos y negocios ocultos.",
       "id": 32,
       "fecha": "2026-11-26",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-11-27",
-      "aplica_el": "2026-11-29"
+      "aplica_el": "2026-11-29",
+      "aplicada_el": "2026-11-29",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -589,7 +599,9 @@
       "por_que": "«Esto pasó de verdad» promedia 874 vistas pero solo 2 guardados en 2 videos. El formato carrusel fomenta que la gente guarde el posteo para leer la historia completa.",
       "id": 34,
       "fecha": "2026-11-28",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-11-29",
+      "aplica_el": "2026-12-01"
     }
   ]
 }

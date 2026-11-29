@@ -1,50 +1,30 @@
 {
-  "fecha": "2026-11-15",
+  "fecha": "2026-11-29",
   "items": [
     {
-      "fecha": "2026-11-08",
+      "fecha": "2026-11-25",
       "turno": 2,
-      "titulo": "Peluches en frasco: el negocio viral"
+      "titulo": "El cofre escondido bajo Plaza Moreno"
     },
     {
-      "fecha": "2026-11-08",
-      "turno": 1,
-      "titulo": "El secreto de la mesa VIP"
-    },
-    {
-      "fecha": "2026-11-10",
-      "turno": 1,
-      "titulo": "El truco del banco para que pierdas"
-    },
-    {
-      "fecha": "2026-11-10",
+      "fecha": "2026-11-26",
       "turno": 2,
-      "titulo": "Inflación: Argentina vs región"
+      "titulo": "Te vacían la cuenta con un llamado"
     },
     {
-      "fecha": "2026-11-11",
+      "fecha": "2026-11-27",
+      "turno": 1,
+      "titulo": "Monotributo: ARCA te devuelve plata"
+    },
+    {
+      "fecha": "2026-11-28",
       "turno": 2,
-      "titulo": "El invento platense que usa el FBI"
+      "titulo": "Tiró 181 millones a la basura"
     },
     {
-      "fecha": "2026-11-11",
+      "fecha": "2026-11-28",
       "turno": 1,
-      "titulo": "¿Suscripciones al divino botón?"
-    },
-    {
-      "fecha": "2026-11-12",
-      "turno": 2,
-      "titulo": "Te roban el WhatsApp con este truco"
-    },
-    {
-      "fecha": "2026-11-12",
-      "turno": 1,
-      "titulo": "El argentino que hizo USD 1200M"
-    },
-    {
-      "fecha": "2026-11-13",
-      "turno": 1,
-      "titulo": "¿Te llegó una multa de ARCA?"
+      "titulo": "De una cochera a cien mil millones"
     }
   ]
 }
