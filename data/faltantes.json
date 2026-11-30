@@ -2015,5 +2015,105 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-11-29",
+    "turno": 1,
+    "serie": "historias",
+    "titulo": "Perdió 1300 millones en un día",
+    "escenas": [
+      {
+        "escena": "Nick Leeson laburaba en un banco inglés centenario.",
+        "busqueda": [
+          "man typing on laptop keyboard",
+          "trader watching screens"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Apostó a escondidas la plata a que la bolsa japonesa subía.",
+        "busqueda": [
+          "tokyo stock exchange",
+          "hands typing on keyboard fast"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Pero hubo un terremoto en Japón y los mercados cayeron en picada.",
+        "busqueda": [
+          "earthquake damage stock footage",
+          "falling stock market chart"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "En vez de frenar, duplicó la apuesta para intentar recuperar la plata.",
+        "busqueda": [
+          "man putting cash on table",
+          "stressed man covering face"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Pidió prestado cinco veces más de lo que el banco valía.",
+        "busqueda": [
+          "counting us dollar bills",
+          "stacking money high"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Le salió pésimo y quebró la institución en un par de horas.",
+        "busqueda": [
+          "bank entrance closing door",
+          "sad businessman walking street"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Terminó preso y el banco se vendió por una libra.",
+        "busqueda": [
+          "hand holding single coin",
+          "handcuffs on desk"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Esto parece lejano, pero nos pasa a todos con la plata.",
+        "busqueda": [
+          "person holding leather wallet",
+          "hand holding smart phone"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Nunca metas más plata en una mala decisión para no reconocer la pérdida.",
+        "busqueda": [
+          "hand pressing stop button",
+          "close up on red stop light"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Asumí la pérdida chiquita hoy antes de que sea inmanejable.",
+        "busqueda": [
+          "rolling snowball on snow",
+          "calculator on office desk"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que no sabe cuándo parar.",
+        "busqueda": [
+          "hand holding phone text message",
+          "two people chatting outside"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "foto de Nick Leeson en 1995"
+    ]
   }
 ]

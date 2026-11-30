@@ -1390,5 +1390,33 @@
     },
     "guion": "Un video haciendo tiras de tela juntó más de treinta millones de vistas. Son accesorios de tela para carteras y mochilas hechos a mano. Explotó porque los venden directo en TikTok mostrando cómo los arman. El costo del material por unidad es re bajo. Usan recortes o retazos de tela que compran por kilo. Acá en Argentina la materia prima la conseguís fácil en Once o por tu zona. Pero la posta no es",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-11-29",
+    "turno": 1,
+    "hora": "22:30",
+    "serie": "historias",
+    "titulo": "Perdió 1300 millones en un día",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18139523269665950"
+      },
+      "instagram_carrusel": {
+        "ok": true,
+        "id": "17926901673222410"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "AshGEijzO40"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1500623751919474"
+      }
+    },
+    "guion": "Un solo tipo perdió 1300 millones de dólares en veinticuatro horas. Nick Leeson laburaba en un banco inglés centenario. Apostó a escondidas la plata a que la bolsa japonesa subía. Pero hubo un terremoto en Japón y los mercados cayeron en picada. En vez de frenar, duplicó la apuesta para intentar recuperar la plata. Pidió prestado cinco veces más de lo que el banco valía. Le salió pésimo y quebró l",
+    "tema_id": ""
   }
 ]
