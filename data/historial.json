@@ -1418,5 +1418,31 @@
     },
     "guion": "Un solo tipo perdió 1300 millones de dólares en veinticuatro horas. Nick Leeson laburaba en un banco inglés centenario. Apostó a escondidas la plata a que la bolsa japonesa subía. Pero hubo un terremoto en Japón y los mercados cayeron en picada. En vez de frenar, duplicó la apuesta para intentar recuperar la plata. Pidió prestado cinco veces más de lo que el banco valía. Le salió pésimo y quebró l",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-11-30",
+    "turno": 1,
+    "hora": "20:30",
+    "serie": "autor",
+    "titulo": "Nassim Taleb y el truco del cisne negro",
+    "fuentes": [
+      "_FRs_15e8DQ"
+    ],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18419468314081548"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "N4Nm-nknrrw"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1813387779875661"
+      }
+    },
+    "guion": "En dos mil siete, un economista llamado Nassim Taleb avisó que las cosas más raras son las que mueven la economía. A esos eventos los llamó cisnes negros. Son cosas imposibles de predecir que pegan durísimo. Acá en Argentina ya estamos acostumbrados: te salta una devaluación de la nada. O se te rompe la compu con la que laburás todos los días. Pensás que no va a pasar, pero pasa. Casi todos arman ",
+    "tema_id": ""
   }
 ]

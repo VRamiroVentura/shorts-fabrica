@@ -2115,5 +2115,74 @@
     "material": [
       "foto de Nick Leeson en 1995"
     ]
+  },
+  {
+    "fecha": "2026-11-30",
+    "turno": 1,
+    "serie": "autor",
+    "titulo": "Nassim Taleb y el truco del cisne negro",
+    "escenas": [
+      {
+        "escena": "Son cosas imposibles de predecir que pegan durísimo.",
+        "busqueda": [
+          "shocked face",
+          "hands on head"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Acá en Argentina ya estamos acostumbrados: te salta una devaluación de la nada.",
+        "busqueda": [
+          "argentine pesos",
+          "currency exchange board"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Pensás que no va a pasar, pero pasa.",
+        "busqueda": [
+          "calendar turning pages",
+          "clock ticking"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Casi todos arman sus gastos pensando que los ingresos van a ser iguales siempre.",
+        "busqueda": [
+          "straight line drawing",
+          "calm water"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "A mí el planteo de Taleb me cambió la cabeza.",
+        "busqueda": [
+          "person nodding head",
+          "thumbs up"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Esa plata no es para hacerse rico, es para absorber el golpe sin entrar en pánico.",
+        "busqueda": [
+          "umbrella in rain",
+          "shield icon"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo a quien se gasta hasta el último mango apenas cobra.",
+        "busqueda": [
+          "hand holding phone",
+          "sending message"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "clip de un cisne negro nadando",
+      "dibujito de una sombrilla tapando billetes"
+    ]
   }
 ]
