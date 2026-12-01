@@ -25,6 +25,9 @@
     ],
     "paso_de_verdad": [
       "Arrancá el primer segundo citando una cifra monetaria exacta o un número descolocante. Enfocá el desarrollo en el método o avivada concreta que generó esa fortuna o pérdida real."
+    ],
+    "plata": [
+      "Empezá con una pregunta incómoda sobre gastos cotidianos citando una cifra exacta. Explicá el truco o error que te hace perder plata y cerrá con un paso práctico para frenarlo."
     ]
   },
   "carrusel_series": [
@@ -33,7 +36,8 @@
     "laplata",
     "economia",
     "argentino_que",
-    "historias"
+    "historias",
+    "paso_de_verdad"
   ],
   "horarios": {
     "5": "15:30",
