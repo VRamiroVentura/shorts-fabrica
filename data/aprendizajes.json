@@ -1,8 +1,8 @@
 {
-  "fecha": "2026-11-28",
+  "fecha": "2026-11-30",
   "mejores": [
-    "El argentino que hizo USD 1200M (8795 vistas)",
-    "El argentino que cobró 750 millones (6556 vistas)",
+    "El argentino que hizo USD 1200M (8805 vistas)",
+    "El argentino que cobró 750 millones (6593 vistas)",
     "El negocio oculto de McDonald's (2693 vistas)"
   ],
   "peores": [
@@ -11,31 +11,31 @@
     "¿Por qué el café te cuesta el doble? (3 vistas)"
   ],
   "patrones": [
-    "Uso de dinamizadores generacionales y hábitos de consumo actual (ej. 'Gen Z arruinando negocios', 'Delusional about food').",
-    "Preguntas de confrontación o hipótesis alarmistas (ej. '¿Por qué la economía no despega?', '¿Burbuja a punto de estallar?').",
-    "Desglose de la 'fórmula secreta' o del 'trasfondo económico' de empresas o figuras famosas (ej. 'Cómo los ricos viven de préstamos', 'El lado oscuro de...')."
+    "Historias de origen empresarial o fracasos millonarios (como Mercado Libre o Nick Leeson) retienen audiencias elevadas en canales faceless.",
+    "El choque generacional o de consumo ('Gen Z arruinando negocios' o 'Delusional about food') genera altos ratios de compartidos y comentarios por debate polarizante.",
+    "El análisis macro de Argentina (como en VisualEconomik o Memorias de Tiburón) genera sobre-rendimientos de 4x a 8x sobre la media habitual."
   ],
   "analisis": {
     "patrones": [
-      "Uso de dinamizadores generacionales y hábitos de consumo actual (ej. 'Gen Z arruinando negocios', 'Delusional about food').",
-      "Preguntas de confrontación o hipótesis alarmistas (ej. '¿Por qué la economía no despega?', '¿Burbuja a punto de estallar?').",
-      "Desglose de la 'fórmula secreta' o del 'trasfondo económico' de empresas o figuras famosas (ej. 'Cómo los ricos viven de préstamos', 'El lado oscuro de...').",
-      "Clickbait contable/fiscal transformado en revelación o impuesto oculto (ej. 'El impuesto que nadie te cuenta', 'Fraude descubierto con Google Maps').",
-      "Listas de activos o de desmitificación financiera en pasos (ej. 'Milestones de $0 a $1M', 'El arte de gastar dinero')."
+      "Historias de origen empresarial o fracasos millonarios (como Mercado Libre o Nick Leeson) retienen audiencias elevadas en canales faceless.",
+      "El choque generacional o de consumo ('Gen Z arruinando negocios' o 'Delusional about food') genera altos ratios de compartidos y comentarios por debate polarizante.",
+      "El análisis macro de Argentina (como en VisualEconomik o Memorias de Tiburón) genera sobre-rendimientos de 4x a 8x sobre la media habitual.",
+      "Titulares basados en desmitificar o revelar trampas 'ocultas' (ej. herencias, impuestos no contados o trampas de deuda) aumentan la tasa de guardados.",
+      "Simplificación visual y narrativa de conceptos densos (protocols/mecanismos) funciona mejor cuando la llamada a la acción es prescriptiva ('Antes de 2027')."
     ],
     "formatos_que_rinden": [
-      "Caso de estudio/Desglose de negocio o estafa con storytelling narrativo rápido (estilo Modern MBA / Lord Draugr).",
-      "Explicación de 'Finanzas de la vida real' mediante comparación de hábitos diarios vs. costo oculto (estilo Two Cents / Humphrey Yang).",
-      "Resumen ultra-digerible de libros o conceptos de gurús con enfoque en decisiones tácticas (estilo Libros para Emprendedores).",
-      "Debates sobre Argentina y macroeconomía contada en formato de enigma (estilo VisualEconomik / Memorias de Tiburón).",
-      "Explicación de vacuidades fiscales o vacíos legales explicados 'para humanos' sin jerga técnica (estilo Errepar Play / Camino Financiero pero masificado)."
+      "Casos de Éxito Local: Narrativa storytelling rápida de empresarios o empresas argentinas ('El argentino que...').",
+      "Desglose de Errores Financieros: Explicación de fallos históricos de dinero con moraleja aplicable al bolsillo diario.",
+      "Alertas de Consumo y Negocios: Análisis de tendencias globales adaptadas al contexto de costos o rebusque local.",
+      "Explicador de Crisis / Contexto Macro: Formato analítico que conecta decisiones de política económica con el poder adquisitivo diario.",
+      "Lecciones de Libros Financieros aplicadas a la coyuntura argentina (ej. Taleb o Morgan Housel contra la inflación/devaluación)."
     ],
     "estructuras_virales": [
-      "Gancho de paradoja ('Todos creen X, pero la verdad es Y') -> Datos inesperados -> Moraleja/Aplicación práctica.",
-      "Caso real impactante ('El tipo que descubrió X con Google Maps') -> El paso a paso de la avivada -> Qué aprendemos.",
-      "Pregunta incómoda ('¿Por qué sentís que todos son más ricos que vos?') -> Explicación psicológica/económica -> Solución en 3 pasos.",
-      "El desglose del producto/servicio ('Cómo hace plata realmente una pizzería/un supermercado') -> Margen real -> El truco final.",
-      "Alerta de cambio impositivo o de mercado ('El impuesto oculto que te cobran sin avisar') -> Impacto en el bolsillo -> Cómo zafar legalmente."
+      "Gancho de Curiosidad/Conflicto -> Historia de Escalada -> Punto de Quiebre (Catástrofe/Éxito) -> Lección Práctica para Argentina -> CTA de Guardar/Compartir.",
+      "Afirmación Contraintuitiva -> Datos de Respaldo -> Caso Real de Negocio -> Impacto en tu Dinero -> Pregunta para Comentarios.",
+      "Gancho de Alerta/Peligro -> Paso a Paso de la Estafa o Trampa -> La Grieta Sistémica -> Cómo Protegerte -> CTA Enviar a Familiar.",
+      "Premisa de Libro/Teoría -> Contexto de Realidad Argentina -> Comparativa Antes/Después -> Aplicación Única -> Cierre Directo.",
+      "Número impactante de Pérdida/Ganancia -> Revelación del Personaje -> Evento Inesperado -> Principio Financiero Clave -> Moraleja."
     ]
   }
 }
