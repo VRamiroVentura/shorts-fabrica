@@ -2184,5 +2184,105 @@
       "clip de un cisne negro nadando",
       "dibujito de una sombrilla tapando billetes"
     ]
+  },
+  {
+    "fecha": "2026-12-01",
+    "turno": 1,
+    "serie": "plata_diaria",
+    "titulo": "¿La 2da al 50 o el 3x2?",
+    "escenas": [
+      {
+        "escena": "La segunda al cincuenta por ciento te entra por los ojos.",
+        "busqueda": [
+          "price tag in store",
+          "shopping cart"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Pero el descuento real en el changuito no es del cincuenta.",
+        "busqueda": [
+          "hands holding cash",
+          "wallet with cash"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Llevás dos: pagás la primera mil y la otra quinientos.",
+        "busqueda": [
+          "receipt printer",
+          "hands paying with cash"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Te queda cada uno a setecientos cincuenta pesos.",
+        "busqueda": [
+          "calculator on desk",
+          "receipt printer"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Ahora mirá la promo del tres por dos.",
+        "busqueda": [
+          "supermarket aisle",
+          "shopping cart"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Te llevás tres paquetes y pagás dos mil pesos.",
+        "busqueda": [
+          "hands holding cash",
+          "argentine pesos"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Cada uno te termina saliendo seiscientos sesenta y seis pesos.",
+        "busqueda": [
+          "calculator on desk",
+          "receipt printer"
+        ],
+        "se_uso": "un clip de relleno"
+      },
+      {
+        "escena": "Acá el ahorro posta es del treinta y tres por ciento.",
+        "busqueda": [
+          "hands holding phone",
+          "receipt printer"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "El tres por dos gana por precio por unidad.",
+        "busqueda": [
+          "wallet with cash",
+          "argentine pesos"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Fijate nomás si de verdad vas a consumir tres.",
+        "busqueda": [
+          "shopping cart",
+          "supermarket aisle"
+        ],
+        "se_uso": "un clip de relleno"
+      },
+      {
+        "escena": "Mandáselo a quien siempre duda frente a la góndola.",
+        "busqueda": [
+          "hand holding phone",
+          "laptop typing"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "clip de gondola de supermercado argentina con carteles de descuento"
+    ]
   }
 ]

@@ -1444,5 +1444,36 @@
     },
     "guion": "En dos mil siete, un economista llamado Nassim Taleb avisó que las cosas más raras son las que mueven la economía. A esos eventos los llamó cisnes negros. Son cosas imposibles de predecir que pegan durísimo. Acá en Argentina ya estamos acostumbrados: te salta una devaluación de la nada. O se te rompe la compu con la que laburás todos los días. Pensás que no va a pasar, pero pasa. Casi todos arman ",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-01",
+    "turno": 1,
+    "hora": "14:02",
+    "serie": "plata_diaria",
+    "titulo": "¿La 2da al 50 o el 3x2?",
+    "fuentes": [
+      "SYmj7IcL2tY",
+      "BBvbrc0VJ3k"
+    ],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17933351280425977"
+      },
+      "instagram_carrusel": {
+        "ok": true,
+        "id": "18149729776599730"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "9ZwmQkYVYNQ"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1133204566006588"
+      }
+    },
+    "guion": "Un cartel dice segunda al cincuenta y otro tres por dos. La segunda al cincuenta por ciento te entra por los ojos. Pero el descuento real en el changuito no es del cincuenta. Hagamos la cuenta con un paquete de yerba de mil pesos. Llevás dos: pagás la primera mil y la otra quinientos. Gastás mil quinientos pesos por los dos paquetes. Te queda cada uno a setecientos cincuenta pesos. El ahorro total",
+    "tema_id": ""
   }
 ]
