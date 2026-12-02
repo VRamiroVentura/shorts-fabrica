@@ -2284,5 +2284,58 @@
     "material": [
       "clip de gondola de supermercado argentina con carteles de descuento"
     ]
+  },
+  {
+    "fecha": "2026-12-02",
+    "turno": 2,
+    "serie": "laplata",
+    "titulo": "El palacio platense que fue estación",
+    "escenas": [
+      {
+        "escena": "Trajeron mármol de Italia, todo premium. Querían mostrar el poder de la nueva capital.",
+        "busqueda": [
+          "marble floor",
+          "intricate architecture detail"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Pero ojo, había un problema grave: las vías te partían la ciudad al medio.",
+        "busqueda": [
+          "railroad tracks",
+          "train tracks outdoor"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El ruido, el caos de tráfico... se volvió invivible para el centro. Así que los trenes se mudaron.",
+        "busqueda": [
+          "city traffic jam",
+          "busy street"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Hoy es el centro cultural que conocemos, pero es, básicamente, el monumento a lo que fue el sueño ferroviario.",
+        "busqueda": [
+          "modern art gallery",
+          "cultural center"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que camina siempre por ahí y no tiene idea de la historia del edificio.",
+        "busqueda": [
+          "people talking",
+          "friends chatting"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "Foto histórica antigua del interior del Pasaje Dardo Rocha funcionando como estación",
+      "Mapa antiguo de La Plata donde se vean las vías pasando por el centro"
+    ]
   }
 ]
