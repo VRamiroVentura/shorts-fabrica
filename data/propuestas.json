@@ -1,5 +1,5 @@
 {
-  "proximo_id": 36,
+  "proximo_id": 38,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -16,7 +16,7 @@
       "aplica_el": "2026-10-29",
       "aplicada_el": "2026-10-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 143 vistas promedio (3 videos) → después 202 (5 videos): mejoró"
+      "balance": "antes 154 vistas promedio (3 videos) → después 202 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -35,7 +35,7 @@
       "aplica_el": "2026-10-30",
       "aplicada_el": "2026-10-30",
       "como": "automática (sin respuesta)",
-      "balance": "antes 91 vistas promedio (2 videos) → después 184 (4 videos): mejoró"
+      "balance": "antes 92 vistas promedio (2 videos) → después 184 (4 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1353 vistas promedio (2 videos) → después 1583 (3 videos): mejoró"
+      "balance": "antes 1353 vistas promedio (2 videos) → después 1588 (3 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -69,7 +69,7 @@
       "aplica_el": "2026-11-01",
       "aplicada_el": "2026-11-01",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1024 vistas promedio (2 videos) → después 5566 (3 videos): mejoró"
+      "balance": "antes 1024 vistas promedio (2 videos) → después 5568 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -88,7 +88,7 @@
       "aplica_el": "2026-11-02",
       "aplicada_el": "2026-11-02",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 141 vistas promedio (1 videos) → después 1310 (1 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -124,7 +124,7 @@
       "aplica_el": "2026-11-04",
       "aplicada_el": "2026-11-04",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1479 vistas promedio (3 videos) → después 5566 (3 videos): mejoró"
+      "balance": "antes 1479 vistas promedio (3 videos) → después 5568 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 153 vistas promedio (2 videos) → después 4489 (2 videos): mejoró"
+      "balance": "antes 153 vistas promedio (2 videos) → después 4491 (2 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1509 (2 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1516 (2 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1509 (2 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1516 (2 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -198,7 +198,7 @@
       "aplica_el": "2026-11-08",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1086 vistas promedio (2 videos) → después 140 (2 videos): empeoró"
+      "balance": "antes 1086 vistas promedio (2 videos) → después 141 (2 videos): empeoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 5053 (2 videos): mejoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 5055 (2 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1591 vistas promedio (4 videos) → después 1091 (1 videos): empeoró"
+      "balance": "antes 1594 vistas promedio (4 videos) → después 1094 (1 videos): empeoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -326,7 +326,7 @@
       "aplica_el": "2026-11-14",
       "aplicada_el": "2026-11-14",
       "como": "automática (sin respuesta)",
-      "balance": "antes 181 vistas promedio (7 videos) → después 170 (1 videos): quedó igual"
+      "balance": "antes 186 vistas promedio (7 videos) → después 170 (1 videos): quedó igual"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -345,7 +345,7 @@
       "aplica_el": "2026-11-16",
       "aplicada_el": "2026-11-16",
       "como": "automática (sin respuesta)",
-      "balance": "antes 773 vistas promedio (3 videos) → después 1301 (1 videos): mejoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 1302 (1 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -398,7 +398,7 @@
       "aplica_el": "2026-11-19",
       "aplicada_el": "2026-11-19",
       "como": "automática (sin respuesta)",
-      "balance": "antes 773 vistas promedio (3 videos) → después 133 (1 videos): empeoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 134 (1 videos): empeoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -437,7 +437,7 @@
       "aplica_el": "2026-11-22",
       "aplicada_el": "2026-11-22",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1591 vistas promedio (4 videos) → después 1091 (1 videos): empeoró"
+      "balance": "antes 1594 vistas promedio (4 videos) → después 1094 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -454,7 +454,7 @@
       "aplica_el": "2026-11-23",
       "aplicada_el": "2026-11-23",
       "como": "automática (sin respuesta)",
-      "balance": "antes 242 vistas promedio (4 videos) → después 133 (1 videos): empeoró"
+      "balance": "antes 242 vistas promedio (4 videos) → después 134 (1 videos): empeoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -496,7 +496,7 @@
       "aplica_el": "2026-11-25",
       "aplicada_el": "2026-11-25",
       "como": "automática (sin respuesta)",
-      "balance": "antes 4361 vistas promedio (4 videos) → después 1301 (1 videos): empeoró"
+      "balance": "antes 4362 vistas promedio (4 videos) → después 1302 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -530,7 +530,7 @@
       "aplica_el": "2026-11-27",
       "aplicada_el": "2026-11-27",
       "como": "automática (sin respuesta)",
-      "balance": "antes 181 vistas promedio (7 videos) → después 170 (1 videos): quedó igual"
+      "balance": "antes 186 vistas promedio (7 videos) → después 170 (1 videos): quedó igual"
     },
     {
       "tipo": "cambiar_horario",
@@ -549,7 +549,7 @@
       "aplica_el": "2026-11-28",
       "aplicada_el": "2026-11-28",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 141 vistas promedio (1 videos) → después 1310 (1 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -573,7 +573,7 @@
       "aplica_el": "2026-11-29",
       "aplicada_el": "2026-11-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1591 vistas promedio (4 videos) → después 1091 (1 videos): empeoró"
+      "balance": "antes 1594 vistas promedio (4 videos) → después 1094 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -630,6 +630,32 @@
       "estado": "enviada",
       "enviada_el": "2026-12-01",
       "aplica_el": "2026-12-03"
+    },
+    {
+      "tipo": "ajustar_prompt_serie",
+      "params": {
+        "serie": "argentino_que",
+        "texto": "Enfocar los ganchos estrictamente en cifras millonarias logradas por argentinos. Resaltar el contraste entre el inicio humilde y la cifra final impactante en los primeros 3 segundos."
+      },
+      "titulo": "Replicar el éxito de cifras millonarias en El argentino que...",
+      "por_que": "La serie 'El argentino que...' lidera ampliamente con 3750 vistas promedio y videos de gran éxito como el de USD 1200M con 8809 vistas. Ajustar el prompt para potenciar este enfoque maximizará las visualizaciones.",
+      "id": 36,
+      "fecha": "2026-12-02",
+      "estado": "enviada",
+      "enviada_el": "2026-12-02",
+      "aplica_el": "2026-12-04"
+    },
+    {
+      "tipo": "ajustar_prompt_serie",
+      "params": {
+        "serie": "autor",
+        "texto": "Destacar las reglas y trucos mentales de autores consagrados aplicados a la economía personal. Priorizar ganchos desafiantes que incentiven a guardar el contenido."
+      },
+      "titulo": "Enfocar La idea de... en ganchos de alto valor",
+      "por_que": "La serie 'La idea de...' tiene un promedio bajo de 419 vistas pero destaca por acumular 12 guardados en su video de Nassim Taleb. Conviene ajustar el prompt para buscar ese perfil de contenido intelectual.",
+      "id": 37,
+      "fecha": "2026-12-02",
+      "estado": "pendiente"
     }
   ]
 }
