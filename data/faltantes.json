@@ -2409,83 +2409,77 @@
   {
     "fecha": "2026-12-04",
     "turno": 2,
-    "serie": "autor",
-    "titulo": "Nassim Taleb y el truco del barbero",
+    "serie": "argentino_que",
+    "titulo": "De Munro a mil millones de dólares",
     "escenas": [
       {
-        "escena": "El tipo inventó el concepto de antifragilidad.",
+        "escena": "Se llama Alec Oxenford y arrancó con DeRemate mucho antes del boom de las apps.",
         "busqueda": [
-          "strong shield icon",
-          "person walking in rain"
+          "Buenos Aires street",
+          "laptop typing"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Lo frágil se rompe con los golpes y lo antifrágil se hace más fuerte.",
+        "escena": "Fijate la jugada: en vez de pelear Estados Unidos, apuntó a los países emergentes.",
         "busqueda": [
-          "flexing muscle icon",
-          "person climbing stairs"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Si laburás en una empresa grande y quiebra, chau, te quedaste sin un mango.",
-        "busqueda": [
-          "empty office desk",
-          "closed shop"
+          "Buenos Aires street",
+          "man thinking"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "En cambio, si al peluquero se le van tres clientes, sigue comiendo tranquilo.",
+        "escena": "Fue directo a India, a Brasil y a lugares donde internet recién arrancaba.",
         "busqueda": [
-          "hands counting cash",
-          "argentine pesos"
+          "globe spinning",
+          "map on desk"
         ],
         "se_uso": "un clip aproximado"
       },
       {
-        "escena": "Tiene cincuenta clientes distintos y adapta los precios al toque.",
+        "escena": "Cualquiera podía publicar gratis sacando una foto con el celu, sin vueltas.",
         "busqueda": [
-          "calculator on desk",
+          "hand taking photo with phone",
           "hand holding phone"
         ],
-        "se_uso": "un cartel de reserva"
+        "se_uso": "un clip aproximado"
       },
       {
-        "escena": "Depender de una sola persona que te pague el sueldo te deja re regalado.",
+        "escena": "Metiendo la plata en publicidad masiva de tele hizo explotar la marca.",
         "busqueda": [
-          "wallet with cash",
-          "hand holding phone"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Tener un rebusque por tu cuenta te saca esa fragilidad de encima.",
-        "busqueda": [
-          "laptop typing",
-          "person typing on laptop"
+          "vintage television",
+          "living room tv"
         ],
         "se_uso": "un clip aproximado"
       },
       {
-        "escena": "La crisis te va a despeinar, pero no te va a dejar en la calle.",
+        "escena": "El gigante sudafricano Naspers vio el negocio y le compró la empresa en cuotas millonarias.",
         "busqueda": [
-          "person walking in city",
-          "Buenos Aires street"
+          "contract signing",
+          "handshake business"
         ],
-        "se_uso": "un clip repetido"
+        "se_uso": "un clip aproximado"
       },
       {
-        "escena": "Mandáselo a ese amigo que quiere armar su propio laburo.",
+        "escena": "A veces no hay que ir a pisarle los talones al líder, sino buscar el lugar donde nadie mira.",
+        "busqueda": [
+          "open empty road",
+          "man looking ahead"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a quien esté por arrancar un proyecto.",
         "busqueda": [
           "hand holding phone",
-          "sending message phone"
+          "laptop typing"
         ],
-        "se_uso": "un clip aproximado"
+        "se_uso": "una postal de Argentina"
       }
     ],
     "dibujitos": [],
-    "material": []
+    "material": [
+      "clip de teléfono viejo publicando clasificados"
+    ]
   }
 ]

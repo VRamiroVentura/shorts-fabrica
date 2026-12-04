@@ -1533,5 +1533,29 @@
     },
     "guion": "A muchos les da terror pasar a Responsable Inscripto, pero a veces conviene más que el monotributo. La gran diferencia no es cuánto ganás, sino cómo pagás los impuestos. El monotributo te cobra una cuota fija todos los meses. Ahí adentro ya están el IVA, Ganancias, la jubilación y la obra social. Imaginate que laburás solo con la compu y casi no tenés gastos: ahí el monotributo te re sirve. El Res",
     "tema_id": "mdc-0"
+  },
+  {
+    "fecha": "2026-12-04",
+    "turno": 2,
+    "hora": "16:12",
+    "serie": "argentino_que",
+    "titulo": "De Munro a mil millones de dólares",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17884110750548448"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "oyOXnsx1oSQ"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1620813573132418"
+      }
+    },
+    "guion": "Un argentino armó una empresa de clasificados que terminó valiendo mil millones de dólares. Se llama Alec Oxenford y arrancó con DeRemate mucho antes del boom de las apps. Compitió de igual a igual en la época de las puntocom y después fundó OLX. Fijate la jugada: en vez de pelear Estados Unidos, apuntó a los países emergentes. Fue directo a India, a Brasil y a lugares donde internet recién arranc",
+    "tema_id": ""
   }
 ]
