@@ -2405,5 +2405,87 @@
     "material": [
       "foto de Nick Leeson en 1995"
     ]
+  },
+  {
+    "fecha": "2026-12-04",
+    "turno": 2,
+    "serie": "autor",
+    "titulo": "Nassim Taleb y el truco del barbero",
+    "escenas": [
+      {
+        "escena": "El tipo inventó el concepto de antifragilidad.",
+        "busqueda": [
+          "strong shield icon",
+          "person walking in rain"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Lo frágil se rompe con los golpes y lo antifrágil se hace más fuerte.",
+        "busqueda": [
+          "flexing muscle icon",
+          "person climbing stairs"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Si laburás en una empresa grande y quiebra, chau, te quedaste sin un mango.",
+        "busqueda": [
+          "empty office desk",
+          "closed shop"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "En cambio, si al peluquero se le van tres clientes, sigue comiendo tranquilo.",
+        "busqueda": [
+          "hands counting cash",
+          "argentine pesos"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Tiene cincuenta clientes distintos y adapta los precios al toque.",
+        "busqueda": [
+          "calculator on desk",
+          "hand holding phone"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Depender de una sola persona que te pague el sueldo te deja re regalado.",
+        "busqueda": [
+          "wallet with cash",
+          "hand holding phone"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Tener un rebusque por tu cuenta te saca esa fragilidad de encima.",
+        "busqueda": [
+          "laptop typing",
+          "person typing on laptop"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "La crisis te va a despeinar, pero no te va a dejar en la calle.",
+        "busqueda": [
+          "person walking in city",
+          "Buenos Aires street"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que quiere armar su propio laburo.",
+        "busqueda": [
+          "hand holding phone",
+          "sending message phone"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
