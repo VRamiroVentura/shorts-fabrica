@@ -1503,5 +1503,35 @@
     },
     "guion": "Un pibe de 25 años perdió mil trescientos millones de dólares y quebró un banco. Nick Leeson laburaba en Singapur para el banco Barings, la entidad más vieja de Inglaterra. Tenía cancha pero empezó a perder plata en la bolsa y le dio vergüenza avisar. Armó una cuenta secreta para esconder los números rojos y apostó el doble para recuperar. En mil novecientos noventa y cinco hubo un terremoto en Ja",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-04",
+    "turno": 1,
+    "hora": "15:32",
+    "serie": "capitulos",
+    "titulo": "¿Monotributo o Responsable Inscripto? La diferencia real",
+    "fuentes": [
+      "tema:mdc-0"
+    ],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18155520754475390"
+      },
+      "instagram_carrusel": {
+        "ok": true,
+        "id": "17969081739219941"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "HWkji7Ho8_Q"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1700527021736006"
+      }
+    },
+    "guion": "A muchos les da terror pasar a Responsable Inscripto, pero a veces conviene más que el monotributo. La gran diferencia no es cuánto ganás, sino cómo pagás los impuestos. El monotributo te cobra una cuota fija todos los meses. Ahí adentro ya están el IVA, Ganancias, la jubilación y la obra social. Imaginate que laburás solo con la compu y casi no tenés gastos: ahí el monotributo te re sirve. El Res",
+    "tema_id": "mdc-0"
   }
 ]
