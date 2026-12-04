@@ -22,11 +22,16 @@ on:
         type: choice
         options: ["1", "2"]
         default: "1"
+      encadenado:
+        description: "(Lo usa la fábrica sola) corrida que larga la anterior para el otro turno del día"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
   pages: write
   id-token: write
+  actions: write   # para largar la corrida del otro turno del día (encadenar)
 
 concurrency:
   group: fabrica
@@ -41,6 +46,7 @@ jobs:
       turno: ${{ steps.toca.outputs.turno }}
     env:
       TURNO_MANUAL: ${{ inputs.turno }}
+      ENCADENADO: ${{ inputs.encadenado }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -247,3 +253,27 @@ jobs:
             sleep $((i * 10))
           done
           echo "No se pudo guardar el historial" && exit 1
+
+  encadenar:
+    # GitHub dispara pocas corridas programadas por día: al terminar, si hoy queda el otro video sin salir,
+    # larga enseguida otra corrida que lo arma y espera su hora (así no depende del próximo aviso de GitHub).
+    needs: [reloj, fabricar]
+    if: always() && needs.reloj.outputs.si == 'true' && (github.event_name == 'schedule' || inputs.publicar)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -q requests
+      - id: sig
+        name: ¿Queda otro video hoy?
+        run: python -m fabrica.main siguiente
+      - name: Largar la corrida del otro turno
+        if: steps.sig.outputs.turno != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run diario.yml --ref "${{ github.ref_name }}" -f turno="${{ steps.sig.outputs.turno }}" -f encadenado=true -f publicar=true
