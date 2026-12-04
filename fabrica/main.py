@@ -42,6 +42,10 @@ def _serie_del_dia(cfg, turno=None):
         return forzada
     dia = str(util.ahora().isoweekday())
     turno = turno or _turno()
+    # excepciones por fecha (config "excepciones": {"2026-12-04": {"1": "capitulos"}}): cambian la serie de un solo día
+    excepcion = ((cfg.get("excepciones") or {}).get(util.ahora().strftime("%Y-%m-%d")) or {}).get(str(turno))
+    if excepcion:
+        return _resolver_plan(cfg, excepcion, dia, turno)
     valor = (cfg.get("plan_semanal_2") or {}).get(dia) if turno == 2 else None
     if not valor:
         valor = cfg["plan_semanal"][dia]

@@ -268,6 +268,7 @@
   },
   "hora_maxima": "20:00",
   "tolerancia_minutos": 30,
+  "excepciones": {"2026-12-04": {"1": "capitulos"}, "_nota": "Cambia la serie de un día puntual: fecha → {turno: serie}. 4/12: arranca la serie de monotributo (capítulo 0) en lugar de Impuestos sin vueltas."},
   "serie_si_repite": "autor",
   "carrusel_series": ["monotributo", "capitulos"],
   "carrusel_permitidas": ["monotributo", "capitulos"],
