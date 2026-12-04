@@ -2337,5 +2337,73 @@
       "Foto histórica antigua del interior del Pasaje Dardo Rocha funcionando como estación",
       "Mapa antiguo de La Plata donde se vean las vías pasando por el centro"
     ]
+  },
+  {
+    "fecha": "2026-12-03",
+    "turno": 1,
+    "serie": "historias",
+    "titulo": "Perdió 1300 millones de dólares",
+    "escenas": [
+      {
+        "escena": "Nick Leeson laburaba en Singapur para el banco Barings, la entidad más vieja de Inglaterra.",
+        "busqueda": [
+          "singapore skyline",
+          "trader at office"
+        ],
+        "se_uso": "un clip de relleno"
+      },
+      {
+        "escena": "Tenía cancha pero empezó a perder plata en la bolsa y le dio vergüenza avisar.",
+        "busqueda": [
+          "man typing laptop",
+          "young man suit"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Armó una cuenta secreta para esconder los números rojos y apostó el doble para recuperar.",
+        "busqueda": [
+          "worried man office",
+          "documents on desk"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "En mil novecientos noventa y cinco hubo un terremoto en Japón que descalabró el mercado.",
+        "busqueda": [
+          "newspaper press",
+          "tokyo city"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Perdió todo. El banco histórico quebró y lo terminaron vendiendo por una libra.",
+        "busqueda": [
+          "financial market drop",
+          "red stock graph"
+        ],
+        "se_uso": "un clip de relleno"
+      },
+      {
+        "escena": "Ojo: querer tapar un moco financiero siempre sale más caro. Cortá la pérdida a tiempo.",
+        "busqueda": [
+          "man holding head",
+          "wallet with cash"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a ese amigo terco que nunca quiere asumir un error.",
+        "busqueda": [
+          "hand holding phone",
+          "person typing phone"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "foto de Nick Leeson en 1995"
+    ]
   }
 ]

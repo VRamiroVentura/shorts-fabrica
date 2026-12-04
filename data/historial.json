@@ -1475,5 +1475,33 @@
     },
     "guion": "Un cartel dice segunda al cincuenta y otro tres por dos. La segunda al cincuenta por ciento te entra por los ojos. Pero el descuento real en el changuito no es del cincuenta. Hagamos la cuenta con un paquete de yerba de mil pesos. Llevás dos: pagás la primera mil y la otra quinientos. Gastás mil quinientos pesos por los dos paquetes. Te queda cada uno a setecientos cincuenta pesos. El ahorro total",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-03",
+    "turno": 1,
+    "hora": "22:27",
+    "serie": "historias",
+    "titulo": "Perdió 1300 millones de dólares",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18122407028020440"
+      },
+      "instagram_carrusel": {
+        "ok": true,
+        "id": "17900496546416406"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "T-Dxlo3a7sE"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1835627274140062"
+      }
+    },
+    "guion": "Un pibe de 25 años perdió mil trescientos millones de dólares y quebró un banco. Nick Leeson laburaba en Singapur para el banco Barings, la entidad más vieja de Inglaterra. Tenía cancha pero empezó a perder plata en la bolsa y le dio vergüenza avisar. Armó una cuenta secreta para esconder los números rojos y apostó el doble para recuperar. En mil novecientos noventa y cinco hubo un terremoto en Ja",
+    "tema_id": ""
   }
 ]
