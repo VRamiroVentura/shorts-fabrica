@@ -33,12 +33,7 @@
   },
   "carrusel_series": [
     "monotributo",
-    "datos",
-    "laplata",
-    "economia",
-    "argentino_que",
-    "historias",
-    "paso_de_verdad"
+    "capitulos"
   ],
   "horarios": {
     "5": "15:30",

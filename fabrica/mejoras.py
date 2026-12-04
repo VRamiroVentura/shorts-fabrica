@@ -205,6 +205,9 @@ def validar(cfg, p, posts=None, lista=None):
             return False, "el ajuste tiene que tener entre 20 y 600 caracteres"
     if tipo == "carrusel_siempre":
         x["activar"] = bool(x.get("activar", True))
+        permitidas = cfg.get("carrusel_permitidas") or ["monotributo"]
+        if x["activar"] and x["serie"] not in permitidas:
+            return False, "los carruseles son solo para lo contable (config carrusel_permitidas): nunca rindieron en otras series"
         actuales = list(cfg.get("carrusel_series", ["monotributo"]))
         if (x["serie"] in actuales) == x["activar"]:
             return False, "ya está así"

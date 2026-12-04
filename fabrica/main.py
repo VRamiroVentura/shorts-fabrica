@@ -532,6 +532,13 @@ def generar(simulado=False):
             return escritor.escribir(otra, [], list(evitar) + titulos)
 
         nuevo, nota_repetido = repetidos.controlar(contenido, historial, _medir, _reescribir)
+        otra_clave = cfg.get("serie_si_repite", "autor")
+        if "Salió igual" in nota_repetido and otra_clave in cfg["series"] and otra_clave != clave_serie:
+            # la IA vuelve una y otra vez a la misma historia: antes que repetir, sale otra serie
+            util.log("Sigue repetido después de los intentos: cambio a la serie", otra_clave)
+            clave_serie, serie = otra_clave, _serie(cfg, otra_clave)
+            nuevo, nota2 = repetidos.controlar(escritor.escribir(serie, [], titulos), historial, _medir, _reescribir)
+            nota_repetido += f" Como seguía repetido, salió «{serie['nombre']}» en su lugar. " + nota2
         if nuevo is not contenido:
             fuentes = []  # el tema nuevo no sale de las fuentes del día: quedan libres para otro video
             contenido = nuevo
@@ -919,6 +926,42 @@ def _objetivo(cfg, momento=None, turno=1):
     return momento.replace(hour=hh, minute=mm, second=0, microsecond=0)
 
 
+def _hora_tope(cfg, ahora):
+    """Hasta qué hora se puede publicar un video atrasado: hora_maxima + tolerancia_minutos (20:00 + 30)."""
+    h = cfg.get("hora_maxima")
+    if not h:
+        return None
+    hh, mm = (int(x) for x in str(h).split(":")[:2])
+    return ahora.replace(hour=hh, minute=mm, second=0, microsecond=0) + util.timedelta(
+        minutes=int(cfg.get("tolerancia_minutos", 30)))
+
+
+def siguiente():
+    """Al terminar una corrida: si hoy queda el otro turno sin publicar y todavía está a tiempo, avisa cuál, para
+    que el workflow largue enseguida otra corrida que lo arme y espere su hora (GitHub dispara pocas corridas
+    programadas por día y el 2º video a veces quedaba sin salir)."""
+    cfg = util.config()
+    ahora = util.ahora()
+    hoy = ahora.strftime("%Y-%m-%d")
+    elegido = ""
+    for t in _turnos(cfg):
+        objetivo = _objetivo(cfg, ahora, t)
+        if objetivo is None or _ya_salio(hoy, t) or _intentos(hoy, t) >= INTENTOS_MAX:
+            continue
+        from . import revision
+        if revision.cancelado(hoy, t):
+            continue
+        tope = _hora_tope(cfg, ahora)
+        if (objetivo - ahora).total_seconds() / 60 >= -TARDE_MAX and (not tope or ahora <= tope):
+            elegido = str(t)
+            break
+    util.log("¿Encadeno otra corrida?", f"sí, turno {elegido}" if elegido else "no")
+    salida = os.getenv("GITHUB_OUTPUT")
+    if salida:
+        with open(salida, "a", encoding="utf-8") as f:
+            f.write(f"turno={elegido}\n")
+
+
 def _ya_salio(hoy, turno):
     return any(h.get("fecha") == hoy and int(h.get("turno", 1) or 1) == turno
                for h in util.leer_json("data/historial.json", []) or [])
@@ -941,6 +984,10 @@ def _toca_turno(cfg, ahora, turno):
     if 0 < faltan <= ANTICIPO_MAX:
         return True, (f"faltan {faltan:.0f} minutos para las {objetivo:%H:%M}: lo armo ahora y espero "
                       f"hasta esa hora para publicar"), objetivo
+    tope = _hora_tope(cfg, ahora)
+    if -TARDE_MAX <= faltan <= 0 and tope and ahora > tope:
+        return False, (f"el aviso de GitHub llegó tarde ({ahora:%H:%M}) y ya pasó el máximo de las "
+                       f"{cfg.get('hora_maxima', '20:00')} (+{cfg.get('tolerancia_minutos', 30)} min): hoy no sale"), objetivo
     if -TARDE_MAX <= faltan <= 0:
         return True, (f"ya pasaron {-faltan:.0f} minutos de las {objetivo:%H:%M} y no salió "
                       f"(el aviso de GitHub llegó tarde o falló): publico apenas esté listo"), objetivo
@@ -956,6 +1003,17 @@ def toca():
     except ValueError:
         turno = 1
     si, motivos = True, ["ejecución manual"]
+    if os.getenv("ENCADENADO") == "true":  # corrida que largó la anterior para el otro turno: se chequea igual
+        ahora, hoy = util.ahora(), util.ahora().strftime("%Y-%m-%d")
+        tope = _hora_tope(cfg, ahora)
+        if _ya_salio(hoy, turno):
+            si, motivos = False, [f"encadenada: el turno {turno} ya se publicó"]
+        elif _intentos(hoy, turno) >= INTENTOS_MAX:
+            si, motivos = False, [f"encadenada: el turno {turno} ya se intentó {INTENTOS_MAX} veces"]
+        elif tope and ahora > tope:
+            si, motivos = False, ["encadenada: ya pasó la hora máxima"]
+        else:
+            motivos = [f"encadenada para el turno {turno}"]
     if os.getenv("GITHUB_EVENT_NAME") == "schedule":
         ahora = util.ahora()
         si, motivos, candidatos = False, [], []
@@ -1410,7 +1468,7 @@ def reintentar(cuales=""):
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()
-    ap.add_argument("accion", choices=["generar", "publicar", "resumen", "reporte", "toca", "esperar", "probar",
+    ap.add_argument("accion", choices=["generar", "publicar", "resumen", "reporte", "toca", "siguiente", "esperar", "probar",
                                        "rehacer", "listo", "revisar", "online", "mejoras", "sugerencia", "tiktok",
                                        "reintentar", "preparar_capitulo", "corregir_capitulo"])
     ap.add_argument("--ultima", action="store_true")
@@ -1420,6 +1478,8 @@ if __name__ == "__main__":
     try:
         if a.accion == "toca":
             toca()
+        elif a.accion == "siguiente":
+            siguiente()
         elif a.accion == "preparar_capitulo":
             preparar_capitulo()
         elif a.accion == "corregir_capitulo":

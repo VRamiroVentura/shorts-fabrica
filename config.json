@@ -76,10 +76,7 @@
     "6": "18:30",
     "7": "20:00"
   },
-  "carrusel_dias": [
-    2,
-    5
-  ],
+  "carrusel_dias": [],
   "publicar": {
     "instagram_reel": true,
     "instagram_carrusel": true,
@@ -270,6 +267,10 @@
     }
   },
   "hora_maxima": "20:00",
+  "tolerancia_minutos": 30,
+  "serie_si_repite": "autor",
+  "carrusel_series": ["monotributo", "capitulos"],
+  "carrusel_permitidas": ["monotributo", "capitulos"],
   "max_por_semana": {"argentino_que": 2, "_nota": "La automejora no puede poner una serie más veces por semana que esto."},
   "capitulos_respaldo": "monotributo",
   "competencias": {
