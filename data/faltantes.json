@@ -2559,62 +2559,91 @@
   {
     "fecha": "2026-12-05",
     "turno": 1,
-    "serie": "argentino_que",
-    "titulo": "El argentino de los USD 6500M",
+    "serie": "autor",
+    "titulo": "Frená antes de gastar",
     "escenas": [
       {
-        "escena": "Hacer el botón de ingresar no suma un peso de ganancia y come meses de sueldos.",
+        "escena": "El tema es que eso mismo te deja en bolas.",
         "busqueda": [
-          "calendar desk",
-          "calculator on desk"
+          "empty wallet",
+          "counting money"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Con Matías Woloski armaron Auth0 para resolverlo con dos líneas de código.",
+        "escena": "Es como cuando pasás por la vidriera y te querés llevar todo sin pensar.",
         "busqueda": [
-          "two coworkers discussing",
-          "laptop typing"
+          "store window shopping",
+          "walking in street"
         ],
-        "se_uso": "un clip repetido"
+        "se_uso": "un clip aproximado"
       },
       {
-        "escena": "Iban directo al programador que laburaba de madrugada. Lo probaba gratis y le pedía a la empresa que lo pague.",
+        "escena": "Yo antes caía como el mejor.",
         "busqueda": [
-          "hands paying with card",
-          "laptop typing"
+          "hand holding credit card",
+          "paying at register"
         ],
-        "se_uso": "un clip repetido"
+        "se_uso": "una postal de Argentina"
       },
       {
-        "escena": "Los fondos les decían que era una idea malísima y aburrida.",
+        "escena": "Ves algo en Mercado Libre y ya querés meter los datos de la tarjeta.",
         "busqueda": [
-          "wall street sign",
-          "empty office"
+          "phone shopping online",
+          "typing on smartphone"
         ],
-        "se_uso": "un cartel de reserva"
+        "se_uso": "un clip aproximado"
       },
       {
-        "escena": "La mejor forma de hacer plata siempre es ahorrarle un dolor de cabeza a otro.",
+        "escena": "Housel explica que la verdadera riqueza es lo que no se ve.",
         "busqueda": [
-          "receipt printer",
-          "calculator on desk"
+          "piggy bank saving",
+          "coins in jar"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Mandáselo a quien está por arrancar un proyecto.",
+        "escena": "O sea, la plata que tenés ahorrada y no la que tirás en boludeces.",
         "busqueda": [
-          "hand holding phone",
-          "Buenos Aires street"
+          "stack of cash",
+          "safe box open"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Probá esto antes de comprar algo que no necesitás.",
+        "busqueda": [
+          "clock ticking",
+          "waiting hand"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Parate diez segundos y preguntate si de verdad te cambia la vida.",
+        "busqueda": [
+          "thinking person",
+          "person looking up"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Vas a ver que la mayoría de las veces lo dejás en el carrito.",
+        "busqueda": [
+          "shopping cart empty",
+          "closing laptop"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Guardalo para cuando cobres.",
+        "busqueda": [
+          "saving money app",
+          "smartphone in hand"
         ],
         "se_uso": "una postal de Argentina"
       }
     ],
     "dibujitos": [],
-    "material": [
-      "clip de pantalla con código de programación",
-      "foto de los fundadores de Auth0"
-    ]
+    "material": []
   }
 ]
