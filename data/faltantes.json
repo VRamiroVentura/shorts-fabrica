@@ -2481,5 +2481,79 @@
     "material": [
       "clip de teléfono viejo publicando clasificados"
     ]
+  },
+  {
+    "fecha": "2026-12-05",
+    "turno": 2,
+    "serie": "paso_de_verdad",
+    "titulo": "Cobró 3 millones por una bala",
+    "escenas": [
+      {
+        "escena": "Pasó en Estados Unidos. El tipo estaba tirado en el sillón de su casa.",
+        "busqueda": [
+          "suburban neighborhood house",
+          "residential street exterior"
+        ],
+        "se_uso": "un clip de relleno"
+      },
+      {
+        "escena": "De la nada siente un golpe seco arriba del techo.",
+        "busqueda": [
+          "damaged roof shingles",
+          "looking up at ceiling crack"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Un proyectil de alto calibre le perforó las tejas y el cielorraso.",
+        "busqueda": [
+          "metal bullet casing on floor",
+          "hand picking up small object"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Cuando peritaron el disparo, vieron de dónde salía.",
+        "busqueda": [
+          "detective inspecting room",
+          "measuring tape investigation"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Venía de un campo de tiro que estaba a tres kilómetros de distancia.",
+        "busqueda": [
+          "open field rural landscape",
+          "target shooting range outdoors"
+        ],
+        "se_uso": "un clip de relleno"
+      },
+      {
+        "escena": "Tenían los paredones de contención mal hechos y las balas escapaban al barrio.",
+        "busqueda": [
+          "concrete wall cracked",
+          "lawyer signing papers"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Volvió a nacer y de paso se salvó económicamente.",
+        "busqueda": [
+          "happy man walking outside",
+          "calculator on desk"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo a un amigo que no te va a creer nada.",
+        "busqueda": [
+          "hand holding phone sharing video",
+          "smartphone screen scroll"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
