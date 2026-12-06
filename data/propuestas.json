@@ -35,7 +35,7 @@
       "aplica_el": "2026-10-30",
       "aplicada_el": "2026-10-30",
       "como": "automática (sin respuesta)",
-      "balance": "antes 93 vistas promedio (2 videos) → después 186 (4 videos): mejoró"
+      "balance": "antes 93 vistas promedio (2 videos) → después 186 (5 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1353 vistas promedio (2 videos) → después 1307 (4 videos): quedó igual"
+      "balance": "antes 1353 vistas promedio (2 videos) → después 1309 (4 videos): quedó igual"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -69,7 +69,7 @@
       "aplica_el": "2026-11-01",
       "aplicada_el": "2026-11-01",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1025 vistas promedio (2 videos) → después 5591 (3 videos): mejoró"
+      "balance": "antes 1025 vistas promedio (2 videos) → después 4532 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -88,7 +88,7 @@
       "aplica_el": "2026-11-02",
       "aplicada_el": "2026-11-02",
       "como": "automática (sin respuesta)",
-      "balance": "antes 141 vistas promedio (1 videos) → después 1311 (1 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 1312 (1 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -124,7 +124,7 @@
       "aplica_el": "2026-11-04",
       "aplicada_el": "2026-11-04",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1479 vistas promedio (3 videos) → después 5591 (3 videos): mejoró"
+      "balance": "antes 1479 vistas promedio (3 videos) → después 4532 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 153 vistas promedio (2 videos) → después 3179 (3 videos): mejoró"
+      "balance": "antes 153 vistas promedio (2 videos) → después 3194 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1165 (3 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1167 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1503 (2 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1506 (2 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -198,7 +198,7 @@
       "aplica_el": "2026-11-08",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1086 vistas promedio (2 videos) → después 141 (2 videos): empeoró"
+      "balance": "antes 1086 vistas promedio (2 videos) → después 143 (2 videos): empeoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 5090 (2 videos): mejoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 3845 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1600 vistas promedio (4 videos) → después 766 (2 videos): empeoró"
+      "balance": "antes 1601 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -345,7 +345,7 @@
       "aplica_el": "2026-11-16",
       "aplicada_el": "2026-11-16",
       "como": "automática (sin respuesta)",
-      "balance": "antes 773 vistas promedio (3 videos) → después 1304 (1 videos): mejoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 1307 (2 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -398,7 +398,7 @@
       "aplica_el": "2026-11-19",
       "aplicada_el": "2026-11-19",
       "como": "automática (sin respuesta)",
-      "balance": "antes 773 vistas promedio (3 videos) → después 134 (1 videos): empeoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 139 (1 videos): empeoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -437,7 +437,7 @@
       "aplica_el": "2026-11-22",
       "aplicada_el": "2026-11-22",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1600 vistas promedio (4 videos) → después 766 (2 videos): empeoró"
+      "balance": "antes 1601 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -473,7 +473,7 @@
       "aplica_el": "2026-11-24",
       "aplicada_el": "2026-11-24",
       "como": "automática (sin respuesta)",
-      "balance": "antes 151 vistas promedio (5 videos) → después 175 (1 videos): mejoró"
+      "balance": "antes 151 vistas promedio (5 videos) → después 181 (2 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -496,7 +496,7 @@
       "aplica_el": "2026-11-25",
       "aplicada_el": "2026-11-25",
       "como": "automática (sin respuesta)",
-      "balance": "antes 4379 vistas promedio (4 videos) → después 1304 (1 videos): empeoró"
+      "balance": "antes 4391 vistas promedio (4 videos) → después 1307 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -513,7 +513,7 @@
       "aplica_el": "2026-11-26",
       "aplicada_el": "2026-11-26",
       "como": "automática (sin respuesta)",
-      "balance": "antes 874 vistas promedio (2 videos) → después 167 (1 videos): empeoró"
+      "balance": "antes 874 vistas promedio (2 videos) → después 169 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -549,7 +549,7 @@
       "aplica_el": "2026-11-28",
       "aplicada_el": "2026-11-28",
       "como": "automática (sin respuesta)",
-      "balance": "antes 141 vistas promedio (1 videos) → después 1311 (1 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 1312 (1 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -573,7 +573,7 @@
       "aplica_el": "2026-11-29",
       "aplicada_el": "2026-11-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1600 vistas promedio (4 videos) → después 766 (2 videos): empeoró"
+      "balance": "antes 1601 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -632,7 +632,7 @@
       "aplica_el": "2026-12-03",
       "aplicada_el": "2026-12-03",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 3774 vistas promedio (5 videos) → después 1309 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -676,9 +676,12 @@
       "por_que": "Impuestos sin vueltas tiene 8 videos pero apenas 185 vistas promedio y 1 solo guardado total. Los videos que mejor rindieron tocaron descuentos reales en el recibo (273 y 282 vistas) frente a trámites densos de 148 o 33 vistas. Hay que obligar a abrir con el número exacto que pierde el laburante o monotributista.",
       "id": 38,
       "fecha": "2026-12-04",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-04",
-      "aplica_el": "2026-12-06"
+      "aplica_el": "2026-12-06",
+      "aplicada_el": "2026-12-06",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "deshacer_cambio",
@@ -703,7 +706,9 @@
       "por_que": "La Plata secreta promedia 897 vistas, pero sus mejores videos son 'El mito de Disney' (1424 vistas) y 'La casa de Le Corbusier' (1106 vistas). Los videos de datos institucionales caen por debajo de las mil vistas.",
       "id": 40,
       "fecha": "2026-12-05",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-06",
+      "aplica_el": "2026-12-08"
     }
   ]
 }

@@ -1,30 +1,45 @@
 {
-  "fecha": "2026-11-29",
+  "fecha": "2026-12-06",
   "items": [
     {
-      "fecha": "2026-11-25",
+      "fecha": "2026-11-29",
       "turno": 2,
-      "titulo": "El cofre escondido bajo Plaza Moreno"
+      "titulo": "Tiras de tela vendiendo millones"
     },
     {
-      "fecha": "2026-11-26",
-      "turno": 2,
-      "titulo": "Te vacían la cuenta con un llamado"
-    },
-    {
-      "fecha": "2026-11-27",
+      "fecha": "2026-11-29",
       "turno": 1,
-      "titulo": "Monotributo: ARCA te devuelve plata"
+      "titulo": "Perdió 1300 millones en un día"
     },
     {
-      "fecha": "2026-11-28",
-      "turno": 2,
-      "titulo": "Tiró 181 millones a la basura"
-    },
-    {
-      "fecha": "2026-11-28",
+      "fecha": "2026-11-30",
       "turno": 1,
-      "titulo": "De una cochera a cien mil millones"
+      "titulo": "Nassim Taleb y el truco del cisne negro"
+    },
+    {
+      "fecha": "2026-12-01",
+      "turno": 1,
+      "titulo": "¿La 2da al 50 o el 3x2?"
+    },
+    {
+      "fecha": "2026-12-03",
+      "turno": 1,
+      "titulo": "Perdió 1300 millones de dólares"
+    },
+    {
+      "fecha": "2026-12-04",
+      "turno": 1,
+      "titulo": "¿Monotributo o Responsable Inscripto? La diferencia real"
+    },
+    {
+      "fecha": "2026-12-04",
+      "turno": 2,
+      "titulo": "De Munro a mil millones de dólares"
+    },
+    {
+      "fecha": "2026-12-05",
+      "turno": 1,
+      "titulo": "Frená antes de gastar"
     }
   ]
 }
