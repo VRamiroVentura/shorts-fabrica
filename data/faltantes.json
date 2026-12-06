@@ -2711,5 +2711,63 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-06",
+    "turno": 1,
+    "serie": "historias",
+    "titulo": "La promo que les costó millones",
+    "escenas": [
+      {
+        "escena": "En mil novecientos ochenta y uno necesitaban plata rápida.",
+        "busqueda": [
+          "vintage stock market",
+          "hands counting money"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Pensaron que se iba a usar poco. Pero Steve Rothstein metió más de diez mil vuelos.",
+        "busqueda": [
+          "businessman walking airport",
+          "flight tracker map"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Iba a almorzar a París y a la noche volvía a Chicago.",
+        "busqueda": [
+          "paris eiffel tower street",
+          "airplane landing runway"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Se lo cancelaron en dos mil ocho por meter nombres truchos en las reservas.",
+        "busqueda": [
+          "magnifying glass document",
+          "lawyers in office"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Cobrar tarifa fija por algo que a vos te genera costos variables infinitos siempre sale mal.",
+        "busqueda": [
+          "hands signing contract",
+          "calculator close up"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que siempre busca alguna avivada.",
+        "busqueda": [
+          "hand holding phone sharing",
+          "friends laughing phone"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
