@@ -2700,63 +2700,39 @@
     "fecha": "2026-12-06",
     "turno": 2,
     "serie": "negocios_virales",
-    "titulo": "¿Un local que vende una sola cosa?",
+    "titulo": "El negocio de un solo producto",
     "escenas": [
       {
-        "escena": "No tienen ropa, ni café de especialidad, ni tecnología.",
+        "escena": "Parece una locura pero la estructura de costos baja un montón.",
         "busqueda": [
-          "empty shelves",
-          "store interior"
+          "calculator on desk",
+          "counting money"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Hacen un solo producto y no tiran mercadería porque compran justo.",
+        "busqueda": [
+          "chef cooking food",
+          "kitchen prep"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Y la gente deja plata posta por probar eso.",
+        "escena": "El secreto no es el producto, es la velocidad para que la gente entre y salga.",
         "busqueda": [
-          "hand holding money",
-          "paying with card"
+          "clock ticking",
+          "fast movement"
         ],
-        "se_uso": "una pieza animada"
+        "se_uso": "un clip repetido"
       },
       {
-        "escena": "Compran al por mayor y no tiran nada cuando baja la persiana.",
+        "escena": "¿Te pondrías un negocio así con los alquileres y los costos de acá?",
         "busqueda": [
-          "grocery shopping",
-          "box of goods"
+          "argentina pesos",
+          "wallet with cash"
         ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Hacen diferencia por volumen y por lo viral que se vuelve en las redes.",
-        "busqueda": [
-          "smartphone recording video",
-          "social media feed"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "¿Funcionaría esto con los alquileres que pagamos acá?",
-        "busqueda": [
-          "storefront with rent sign",
-          "calculator on desk"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Acá el alquiler te mata y los insumos suben todo el tiempo.",
-        "busqueda": [
-          "rising graph",
-          "store keys"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "¿Lo abrirías o te parece una locura total?",
-        "busqueda": [
-          "person thinking",
-          "question mark"
-        ],
-        "se_uso": "un clip aproximado"
+        "se_uso": "un clip repetido"
       }
     ],
     "dibujitos": [],
