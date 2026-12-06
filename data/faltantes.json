@@ -2648,72 +2648,6 @@
   },
   {
     "fecha": "2026-12-06",
-    "turno": 2,
-    "serie": "negocios_virales",
-    "titulo": "¿Fila larga en el local?",
-    "escenas": [
-      {
-        "escena": "Ves un local explotado de gente y pensás que se llenan de plata.",
-        "busqueda": [
-          "busy restaurant dining room",
-          "crowded cafe"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Pero que esté lleno no significa que sea rentable.",
-        "busqueda": [
-          "stressed restaurant manager",
-          "calculator on desk"
-        ],
-        "se_uso": "una postal de Argentina"
-      },
-      {
-        "escena": "Cliente que espera es cliente que perdés.",
-        "busqueda": [
-          "pedestrians walking away street",
-          "hand checking wristwatch"
-        ],
-        "se_uso": "un cartel de reserva"
-      },
-      {
-        "escena": "Acá en Argentina el costo fijo te come si no movés la mercadería.",
-        "busqueda": [
-          "argentine pesos",
-          "hands counting money"
-        ],
-        "se_uso": "un clip repetido"
-      },
-      {
-        "escena": "Factura mucho más un despacho rápido al paso que una mesa clavada dos horas.",
-        "busqueda": [
-          "takeaway food handoff",
-          "card payment terminal"
-        ],
-        "se_uso": "un clip repetido"
-      },
-      {
-        "escena": "La clave de los gastronómicos que ganan guita posta es rotar la mesa.",
-        "busqueda": [
-          "waiter cleaning table fast",
-          "hands paying with card"
-        ],
-        "se_uso": "un cartel de reserva"
-      },
-      {
-        "escena": "¿Vos hacés fila para comer o te vas a otro lado?",
-        "busqueda": [
-          "people waiting on sidewalk",
-          "Buenos Aires street"
-        ],
-        "se_uso": "un clip repetido"
-      }
-    ],
-    "dibujitos": [],
-    "material": []
-  },
-  {
-    "fecha": "2026-12-06",
     "turno": 1,
     "serie": "historias",
     "titulo": "Perdió 10 mil millones en un día",
@@ -2755,6 +2689,72 @@
         "busqueda": [
           "saving box",
           "alcancia"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
+  },
+  {
+    "fecha": "2026-12-06",
+    "turno": 2,
+    "serie": "negocios_virales",
+    "titulo": "¿Un local que vende una sola cosa?",
+    "escenas": [
+      {
+        "escena": "No tienen ropa, ni café de especialidad, ni tecnología.",
+        "busqueda": [
+          "empty shelves",
+          "store interior"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Y la gente deja plata posta por probar eso.",
+        "busqueda": [
+          "hand holding money",
+          "paying with card"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Compran al por mayor y no tiran nada cuando baja la persiana.",
+        "busqueda": [
+          "grocery shopping",
+          "box of goods"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Hacen diferencia por volumen y por lo viral que se vuelve en las redes.",
+        "busqueda": [
+          "smartphone recording video",
+          "social media feed"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "¿Funcionaría esto con los alquileres que pagamos acá?",
+        "busqueda": [
+          "storefront with rent sign",
+          "calculator on desk"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Acá el alquiler te mata y los insumos suben todo el tiempo.",
+        "busqueda": [
+          "rising graph",
+          "store keys"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "¿Lo abrirías o te parece una locura total?",
+        "busqueda": [
+          "person thinking",
+          "question mark"
         ],
         "se_uso": "un clip aproximado"
       }
