@@ -2716,55 +2716,47 @@
     "fecha": "2026-12-06",
     "turno": 1,
     "serie": "historias",
-    "titulo": "La promo que les costó millones",
+    "titulo": "Perdió 10 mil millones en un día",
     "escenas": [
       {
-        "escena": "En mil novecientos ochenta y uno necesitaban plata rápida.",
+        "escena": "El dueño de una empresa gigante pensaba que jamás le iba a pasar nada.",
         "busqueda": [
-          "vintage stock market",
-          "hands counting money"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Pensaron que se iba a usar poco. Pero Steve Rothstein metió más de diez mil vuelos.",
-        "busqueda": [
-          "businessman walking airport",
-          "flight tracker map"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Iba a almorzar a París y a la noche volvía a Chicago.",
-        "busqueda": [
-          "paris eiffel tower street",
-          "airplane landing runway"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Se lo cancelaron en dos mil ocho por meter nombres truchos en las reservas.",
-        "busqueda": [
-          "magnifying glass document",
-          "lawyers in office"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Cobrar tarifa fija por algo que a vos te genera costos variables infinitos siempre sale mal.",
-        "busqueda": [
-          "hands signing contract",
-          "calculator close up"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Mandáselo a ese amigo que siempre busca alguna avivada.",
-        "busqueda": [
-          "hand holding phone sharing",
-          "friends laughing phone"
+          "business man working",
+          "modern office building"
         ],
         "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Apenas sopló el viento en contra, no hubo colchón que aguantara.",
+        "busqueda": [
+          "empty wallet",
+          "hands paying with card"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Bastó un solo rumor para que salieran todos rajando a retirar los fondos.",
+        "busqueda": [
+          "people running",
+          "smartphone screen"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Ahí entendió tarde que nunca hay que dejar las cuentas al límite.",
+        "busqueda": [
+          "notebook and pen",
+          "calculator on desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Guardalo para acordarte de tener siempre un resto por si se pone picante.",
+        "busqueda": [
+          "saving box",
+          "alcancia"
+        ],
+        "se_uso": "un clip aproximado"
       }
     ],
     "dibujitos": [],
