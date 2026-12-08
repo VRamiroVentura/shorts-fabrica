@@ -1632,5 +1632,33 @@
     },
     "guion": "Viste esos locales que venden una sola cosa y tienen cuadras de fila. Parece una locura pero la estructura de costos baja un montón. Hacen un solo producto y no tiran mercadería porque compran justo. El secreto no es el producto, es la velocidad para que la gente entre y salga. ¿Te pondrías un negocio así con los alquileres y los costos de acá?",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-08",
+    "turno": 2,
+    "hora": "20:02",
+    "serie": "datos",
+    "titulo": "¿Cuánto rinde la plata en la región?",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18144780664626925"
+      },
+      "instagram_carrusel": {
+        "ok": true,
+        "id": "18116256158630389"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "htF54C0FUuw"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2354311912023600"
+      }
+    },
+    "guion": "Argentina tiene seis veces la tasa de Chile. Fijate lo que pagan hoy los bancos centrales de la región. Chile rinde cinco por ciento anual y Perú cinco coma veinticinco. Brasil paga once coma veinticinco y Argentina treinta y dos. De afuera pensás que acá te hacés rico en dos meses. Pero una tasa tan alta solo intenta empatarle a los precios. Allá ganan poco en el papel, pero la moneda no se derri",
+    "tema_id": ""
   }
 ]
