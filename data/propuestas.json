@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1353 vistas promedio (2 videos) → después 1310 (4 videos): quedó igual"
+      "balance": "antes 1353 vistas promedio (2 videos) → después 1078 (5 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1169 (3 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 914 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1509 (2 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1056 (3 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -198,7 +198,7 @@
       "aplica_el": "2026-11-08",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1086 vistas promedio (2 videos) → después 143 (2 videos): empeoró"
+      "balance": "antes 1086 vistas promedio (2 videos) → después 212 (3 videos): empeoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1602 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
+      "balance": "antes 1602 vistas promedio (4 videos) → después 562 (3 videos): empeoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -398,7 +398,7 @@
       "aplica_el": "2026-11-19",
       "aplicada_el": "2026-11-19",
       "como": "automática (sin respuesta)",
-      "balance": "antes 773 vistas promedio (3 videos) → después 139 (1 videos): empeoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 245 (2 videos): empeoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -437,7 +437,7 @@
       "aplica_el": "2026-11-22",
       "aplicada_el": "2026-11-22",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1602 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
+      "balance": "antes 1602 vistas promedio (4 videos) → después 562 (3 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -496,7 +496,7 @@
       "aplica_el": "2026-11-25",
       "aplicada_el": "2026-11-25",
       "como": "automática (sin respuesta)",
-      "balance": "antes 4405 vistas promedio (4 videos) → después 1308 (2 videos): empeoró"
+      "balance": "antes 4406 vistas promedio (4 videos) → después 1308 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -568,12 +568,14 @@
       "por_que": "Historias de plata es la segunda serie más vista (1587 promedio, videos de hasta 2693 y 1910 vistas) y acumula 11 guardados y 10 compartidos. El formato carrusel fomenta retención y guardados en contenidos narrativos con datos y negocios ocultos.",
       "id": 32,
       "fecha": "2026-11-26",
-      "estado": "aplicada",
+      "estado": "deshecha",
       "enviada_el": "2026-11-27",
       "aplica_el": "2026-11-29",
       "aplicada_el": "2026-11-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1602 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
+      "balance": "antes 1602 vistas promedio (4 videos) → después 768 (2 videos): empeoró",
+      "deshecha_el": "2026-12-08",
+      "por": "#39"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -632,7 +634,7 @@
       "aplica_el": "2026-12-03",
       "aplicada_el": "2026-12-03",
       "como": "automática (sin respuesta)",
-      "balance": "antes 3785 vistas promedio (5 videos) → después 1310 (1 videos): empeoró"
+      "balance": "antes 3786 vistas promedio (5 videos) → después 1310 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -692,9 +694,11 @@
       "por_que": "El cambio #32 empeoró el rendimiento: pasó de 1600 vistas promedio (4 videos) a 766 vistas promedio (2 videos). Sacar el carrusel devolverá a la serie a su formato original de video único que rendía más del doble.",
       "id": 39,
       "fecha": "2026-12-05",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-05",
-      "aplica_el": "2026-12-07"
+      "aplica_el": "2026-12-07",
+      "aplicada_el": "2026-12-08",
+      "como": "automática (sin respuesta)"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -706,9 +710,12 @@
       "por_que": "La Plata secreta promedia 897 vistas, pero sus mejores videos son 'El mito de Disney' (1424 vistas) y 'La casa de Le Corbusier' (1106 vistas). Los videos de datos institucionales caen por debajo de las mil vistas.",
       "id": 40,
       "fecha": "2026-12-05",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-06",
-      "aplica_el": "2026-12-08"
+      "aplica_el": "2026-12-08",
+      "aplicada_el": "2026-12-08",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "deshacer_cambio",
@@ -719,7 +726,9 @@
       "por_que": "El cambio #28 bajó el promedio de la serie de 4405 a 1308 vistas en los últimos 2 videos (de 4405 a 1308 vistas promedio). Volver a video directo recuperará la tracción de su formato original.",
       "id": 41,
       "fecha": "2026-12-07",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-08",
+      "aplica_el": "2026-12-10"
     }
   ]
 }

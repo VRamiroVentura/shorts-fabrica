@@ -33,11 +33,17 @@
     ],
     "autor": [
       "Destacar las reglas y trucos mentales de autores consagrados aplicados a la economía personal. Priorizar ganchos desafiantes que incentiven a guardar el contenido."
+    ],
+    "laplata": [
+      "Abrí siempre con una leyenda urbana, mito o túnel secreto de La Plata antes de revelar la verdad histórica. Destacá el misterio visual de la arquitectura masónica o fundacional en las primeras dos escenas. Cerrá invitando al vecino a comentar si conocía el lugar o la historia."
     ]
   },
   "carrusel_series": [
     "monotributo",
-    "capitulos"
+    "datos",
+    "laplata",
+    "economia",
+    "argentino_que"
   ],
   "horarios": {
     "5": "15:30",
