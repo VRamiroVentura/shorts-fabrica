@@ -1,5 +1,5 @@
 {
-  "proximo_id": 41,
+  "proximo_id": 42,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -35,7 +35,7 @@
       "aplica_el": "2026-10-30",
       "aplicada_el": "2026-10-30",
       "como": "automática (sin respuesta)",
-      "balance": "antes 93 vistas promedio (2 videos) → después 186 (5 videos): mejoró"
+      "balance": "antes 93 vistas promedio (2 videos) → después 188 (5 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1353 vistas promedio (2 videos) → después 1309 (4 videos): quedó igual"
+      "balance": "antes 1353 vistas promedio (2 videos) → después 1310 (4 videos): quedó igual"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -69,7 +69,7 @@
       "aplica_el": "2026-11-01",
       "aplicada_el": "2026-11-01",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1025 vistas promedio (2 videos) → después 4532 (4 videos): mejoró"
+      "balance": "antes 1025 vistas promedio (2 videos) → después 4547 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -124,7 +124,7 @@
       "aplica_el": "2026-11-04",
       "aplicada_el": "2026-11-04",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1479 vistas promedio (3 videos) → después 4532 (4 videos): mejoró"
+      "balance": "antes 1479 vistas promedio (3 videos) → después 4547 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 153 vistas promedio (2 videos) → después 3194 (3 videos): mejoró"
+      "balance": "antes 153 vistas promedio (2 videos) → después 3214 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1167 (3 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1169 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1506 (2 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1509 (2 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 3845 (3 videos): mejoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 3865 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1601 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
+      "balance": "antes 1602 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -345,7 +345,7 @@
       "aplica_el": "2026-11-16",
       "aplicada_el": "2026-11-16",
       "como": "automática (sin respuesta)",
-      "balance": "antes 773 vistas promedio (3 videos) → después 1307 (2 videos): mejoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 1308 (2 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -437,7 +437,7 @@
       "aplica_el": "2026-11-22",
       "aplicada_el": "2026-11-22",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1601 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
+      "balance": "antes 1602 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -473,7 +473,7 @@
       "aplica_el": "2026-11-24",
       "aplicada_el": "2026-11-24",
       "como": "automática (sin respuesta)",
-      "balance": "antes 151 vistas promedio (5 videos) → después 181 (2 videos): mejoró"
+      "balance": "antes 151 vistas promedio (5 videos) → después 187 (2 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -496,7 +496,7 @@
       "aplica_el": "2026-11-25",
       "aplicada_el": "2026-11-25",
       "como": "automática (sin respuesta)",
-      "balance": "antes 4391 vistas promedio (4 videos) → después 1307 (2 videos): empeoró"
+      "balance": "antes 4405 vistas promedio (4 videos) → después 1308 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -573,7 +573,7 @@
       "aplica_el": "2026-11-29",
       "aplicada_el": "2026-11-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1601 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
+      "balance": "antes 1602 vistas promedio (4 videos) → después 768 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -632,7 +632,7 @@
       "aplica_el": "2026-12-03",
       "aplicada_el": "2026-12-03",
       "como": "automática (sin respuesta)",
-      "balance": "antes 3774 vistas promedio (5 videos) → después 1309 (1 videos): empeoró"
+      "balance": "antes 3785 vistas promedio (5 videos) → después 1310 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -664,7 +664,7 @@
       "aplica_el": "2026-12-05",
       "aplicada_el": "2026-12-05",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 420 vistas promedio (4 videos) → después 195 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -709,6 +709,17 @@
       "estado": "enviada",
       "enviada_el": "2026-12-06",
       "aplica_el": "2026-12-08"
+    },
+    {
+      "tipo": "deshacer_cambio",
+      "params": {
+        "id": 28
+      },
+      "titulo": "Desactivar carrusel en El argentino que...",
+      "por_que": "El cambio #28 bajó el promedio de la serie de 4405 a 1308 vistas en los últimos 2 videos (de 4405 a 1308 vistas promedio). Volver a video directo recuperará la tracción de su formato original.",
+      "id": 41,
+      "fecha": "2026-12-07",
+      "estado": "pendiente"
     }
   ]
 }

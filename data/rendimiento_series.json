@@ -1,89 +1,96 @@
 {
-  "fecha": "2026-11-30",
+  "fecha": "2026-12-07",
   "series": {
-    "paso_de_verdad": {
-      "posts": 2,
-      "vistas": 1740,
-      "guardados": 2,
-      "compartidos": 3,
-      "comentarios": 0
-    },
-    "historias": {
-      "posts": 3,
-      "vistas": 4751,
-      "guardados": 7,
-      "compartidos": 7,
-      "comentarios": 1
-    },
     "negocios_virales": {
       "posts": 3,
-      "vistas": 2250,
-      "guardados": 2,
-      "compartidos": 1,
-      "comentarios": 0
-    },
-    "viral": {
-      "posts": 1,
-      "vistas": 162,
+      "vistas": 638,
       "guardados": 0,
       "compartidos": 0,
       "comentarios": 0
     },
+    "historias": {
+      "posts": 4,
+      "vistas": 3658,
+      "guardados": 4,
+      "compartidos": 1,
+      "comentarios": 1
+    },
     "plata": {
-      "posts": 2,
-      "vistas": 420,
+      "posts": 1,
+      "vistas": 218,
       "guardados": 0,
       "compartidos": 0,
       "comentarios": 0
     },
     "datos": {
-      "posts": 2,
-      "vistas": 1873,
+      "posts": 1,
+      "vistas": 234,
       "guardados": 0,
+      "compartidos": 0,
+      "comentarios": 0
+    },
+    "laplata": {
+      "posts": 2,
+      "vistas": 1955,
+      "guardados": 2,
       "compartidos": 1,
       "comentarios": 0
     },
     "economia": {
-      "posts": 3,
-      "vistas": 672,
-      "guardados": 1,
-      "compartidos": 12,
+      "posts": 1,
+      "vistas": 141,
+      "guardados": 0,
+      "compartidos": 0,
       "comentarios": 0
     },
-    "laplata": {
-      "posts": 3,
-      "vistas": 3061,
-      "guardados": 2,
-      "compartidos": 2,
-      "comentarios": 1
-    },
     "estafas": {
+      "posts": 2,
+      "vistas": 395,
+      "guardados": 0,
+      "compartidos": 0,
+      "comentarios": 0
+    },
+    "argentino_que": {
       "posts": 3,
-      "vistas": 550,
+      "vistas": 11596,
+      "guardados": 21,
+      "compartidos": 13,
+      "comentarios": 9
+    },
+    "monotributo": {
+      "posts": 2,
+      "vistas": 323,
+      "guardados": 0,
+      "compartidos": 0,
+      "comentarios": 0
+    },
+    "paso_de_verdad": {
+      "posts": 1,
+      "vistas": 169,
       "guardados": 0,
       "compartidos": 0,
       "comentarios": 0
     },
     "autor": {
       "posts": 2,
-      "vistas": 354,
-      "guardados": 2,
+      "vistas": 1507,
+      "guardados": 13,
       "compartidos": 2,
       "comentarios": 0
     },
-    "monotributo": {
-      "posts": 3,
-      "vistas": 527,
-      "guardados": 1,
+    "plata_diaria": {
+      "posts": 1,
+      "vistas": 800,
+      "guardados": 0,
       "compartidos": 0,
       "comentarios": 0
     },
-    "argentino_que": {
-      "posts": 3,
-      "vistas": 16699,
-      "guardados": 25,
-      "compartidos": 18,
-      "comentarios": 7
+    "capitulos": {
+      "posts": 1,
+      "vistas": 200,
+      "guardados": 0,
+      "compartidos": 1,
+      "comentarios": 0
     }
   }
 }

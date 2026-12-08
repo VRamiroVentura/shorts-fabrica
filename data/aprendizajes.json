@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-05",
+  "fecha": "2026-12-07",
   "mejores": [
-    "El argentino que hizo USD 1200M (8876 vistas)",
+    "El argentino que hizo USD 1200M (8980 vistas)",
     "El argentino que cobró 750 millones (6593 vistas)",
     "El negocio oculto de McDonald's (2693 vistas)"
   ],
@@ -11,31 +11,31 @@
     "¿Por qué el café te cuesta el doble? (3 vistas)"
   ],
   "patrones": [
-    "Historias de origen empresarial o fracasos millonarios (como Mercado Libre o Nick Leeson) retienen audiencias elevadas en canales faceless.",
-    "El choque generacional o de consumo ('Gen Z arruinando negocios' o 'Delusional about food') genera altos ratios de compartidos y comentarios por debate polarizante.",
-    "El análisis macro de Argentina (como en VisualEconomik o Memorias de Tiburón) genera sobre-rendimientos de 4x a 8x sobre la media habitual."
+    "Historias de éxito/fracaso de empresarios o estafas locales con gancho narrativo claro (alto retention).",
+    "Comparaciones cuantitativas directas (promos 3x2 vs 50% en la 2da) aplicadas al bolsillo cotidiano.",
+    "Conceptos macro/libros traducidos a dilemas diarios mediante analogías simples."
   ],
   "analisis": {
     "patrones": [
-      "Historias de origen empresarial o fracasos millonarios (como Mercado Libre o Nick Leeson) retienen audiencias elevadas en canales faceless.",
-      "El choque generacional o de consumo ('Gen Z arruinando negocios' o 'Delusional about food') genera altos ratios de compartidos y comentarios por debate polarizante.",
-      "El análisis macro de Argentina (como en VisualEconomik o Memorias de Tiburón) genera sobre-rendimientos de 4x a 8x sobre la media habitual.",
-      "Titulares basados en desmitificar o revelar trampas 'ocultas' (ej. herencias, impuestos no contados o trampas de deuda) aumentan la tasa de guardados.",
-      "Simplificación visual y narrativa de conceptos densos (protocols/mecanismos) funciona mejor cuando la llamada a la acción es prescriptiva ('Antes de 2027')."
+      "Historias de éxito/fracaso de empresarios o estafas locales con gancho narrativo claro (alto retention).",
+      "Comparaciones cuantitativas directas (promos 3x2 vs 50% en la 2da) aplicadas al bolsillo cotidiano.",
+      "Conceptos macro/libros traducidos a dilemas diarios mediante analogías simples.",
+      "Titulares catastróficos o contraintuitivos sobre empresas globales o celebridades del ecosistema tech/finanzas.",
+      "Interés alto en tributación/regulaciones locales cuando pegan directo al sueldo o bolsillo."
     ],
     "formatos_que_rinden": [
-      "Casos de Éxito Local: Narrativa storytelling rápida de empresarios o empresas argentinas ('El argentino que...').",
-      "Desglose de Errores Financieros: Explicación de fallos históricos de dinero con moraleja aplicable al bolsillo diario.",
-      "Alertas de Consumo y Negocios: Análisis de tendencias globales adaptadas al contexto de costos o rebusque local.",
-      "Explicador de Crisis / Contexto Macro: Formato analítico que conecta decisiones de política económica con el poder adquisitivo diario.",
-      "Lecciones de Libros Financieros aplicadas a la coyuntura argentina (ej. Taleb o Morgan Housel contra la inflación/devaluación)."
+      "Storytelling de emprendedores/negocios locales ('El argentino que...').",
+      "Desglose de promos de supermercado y trucos de ahorro real ('Plata de todos los días').",
+      "Micro-documental urbano o histórico económico ('La Plata secreta').",
+      "Resumen ultra-accionable de libros de finanzas enfocado en hábitos ('Un libro en 60 segundos').",
+      "Análisis de estafas o colapsos financieros reales narrados como thriller."
     ],
     "estructuras_virales": [
-      "Gancho de Curiosidad/Conflicto -> Historia de Escalada -> Punto de Quiebre (Catástrofe/Éxito) -> Lección Práctica para Argentina -> CTA de Guardar/Compartir.",
-      "Afirmación Contraintuitiva -> Datos de Respaldo -> Caso Real de Negocio -> Impacto en tu Dinero -> Pregunta para Comentarios.",
-      "Gancho de Alerta/Peligro -> Paso a Paso de la Estafa o Trampa -> La Grieta Sistémica -> Cómo Protegerte -> CTA Enviar a Familiar.",
-      "Premisa de Libro/Teoría -> Contexto de Realidad Argentina -> Comparativa Antes/Después -> Aplicación Única -> Cierre Directo.",
-      "Número impactante de Pérdida/Ganancia -> Revelación del Personaje -> Evento Inesperado -> Principio Financiero Clave -> Moraleja."
+      "Gancho de resultado/curiosidad + Desarrollo narrativo con conflicto + Lección/Matemática simple + CTA de guardado.",
+      "Mito o error común en góndola/compras + Demostración matemática en pantalla + Conclusión clara de ahorro.",
+      "Pregunta contraintuitiva + Historia real de fracaso/éxito + Punto de quiebre + Moraleja para la vida diaria.",
+      "Noticia/Dato local chocante + Explicación sin términos técnicos + Impacto directo en el bolsillo.",
+      "Dilema ético/financiero de marca famosa + Cómo hicieron la plata + Gancho final para compartir con amigos."
     ]
   }
 }
