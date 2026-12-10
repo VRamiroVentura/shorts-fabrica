@@ -2795,5 +2795,87 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-10",
+    "turno": 2,
+    "serie": "estafas",
+    "titulo": "Robó dos mil millones",
+    "escenas": [
+      {
+        "escena": "Hablamos de Wirecard, la estrella tecnológica alemana que prometía procesar pagos.",
+        "busqueda": [
+          "laptop typing keyboard",
+          "credit card swipe"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Su gran negocio era mostrar balances con ingresos de bancos en Filipinas.",
+        "busqueda": [
+          "financial charts documents",
+          "office desk setup"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Y claro, todos les creían porque los auditores firmaban sin revisar nada real.",
+        "busqueda": [
+          "businessman signing contract",
+          "hand stamp paper"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Hasta que un par de periodistas empezaron a mirar los números y ataron cabos.",
+        "busqueda": [
+          "newspaper printing press",
+          "person reading news phone"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Resulta que los fondos de reserva eran papeles truchos armados con fotoshop.",
+        "busqueda": [
+          "shredding documents",
+          "person stressed office"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El director de operaciones se armó las valijas, se subió a un avión privado y hoy sigue prófugo.",
+        "busqueda": [
+          "private jet takeoff",
+          "airport runway night"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Los que pusieron guita perdieron casi todo en cuestión de horas.",
+        "busqueda": [
+          "stock market crash chart",
+          "frustrated person desk"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Si un negocio te esconde dónde tiene la plata, no le sueltes un mango.",
+        "busqueda": [
+          "wallet with cash",
+          "piggy bank broken"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que confía en cualquier cosa que brilla.",
+        "busqueda": [
+          "hand holding phone",
+          "person texting friends"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]

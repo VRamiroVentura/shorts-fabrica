@@ -1660,5 +1660,29 @@
     },
     "guion": "Argentina tiene seis veces la tasa de Chile. Fijate lo que pagan hoy los bancos centrales de la región. Chile rinde cinco por ciento anual y Perú cinco coma veinticinco. Brasil paga once coma veinticinco y Argentina treinta y dos. De afuera pensás que acá te hacés rico en dos meses. Pero una tasa tan alta solo intenta empatarle a los precios. Allá ganan poco en el papel, pero la moneda no se derri",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-10",
+    "turno": 2,
+    "hora": "16:02",
+    "serie": "estafas",
+    "titulo": "Robó dos mil millones",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18028327148944878"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "to-faeYh-Wg"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2793457781071096"
+      }
+    },
+    "guion": "Dos mil millones de dólares nunca existieron. Una empresa los inventó en los papeles. Hablamos de Wirecard, la estrella tecnológica alemana que prometía procesar pagos. Su gran negocio era mostrar balances con ingresos de bancos en Filipinas. Y claro, todos les creían porque los auditores firmaban sin revisar nada real. Hasta que un par de periodistas empezaron a mirar los números y ataron cabos. ",
+    "tema_id": ""
   }
 ]
