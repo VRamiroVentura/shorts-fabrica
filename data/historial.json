@@ -1684,5 +1684,29 @@
     },
     "guion": "Dos mil millones de dólares nunca existieron. Una empresa los inventó en los papeles. Hablamos de Wirecard, la estrella tecnológica alemana que prometía procesar pagos. Su gran negocio era mostrar balances con ingresos de bancos en Filipinas. Y claro, todos les creían porque los auditores firmaban sin revisar nada real. Hasta que un par de periodistas empezaron a mirar los números y ataron cabos. ",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-10",
+    "turno": 1,
+    "hora": "16:30",
+    "serie": "historias",
+    "titulo": "El negocio oculto de McDonald's",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17993558991102490"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "J2vYVkxTD8U"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1868451750960186"
+      }
+    },
+    "guion": "McDonald's factura miles de millones, pero no vive de la comida. Cualquiera pensaría que el negocio es vender hamburguesas y papas fritas sin parar. La realidad es que son una de las empresas inmobiliarias más grandes del planeta. Compran la esquina más cotizada de cada ciudad y levantan el local ellos mismos. Después viene el franquiciado y le paga a la marca un alquiler todos los meses. Cobran e",
+    "tema_id": ""
   }
 ]

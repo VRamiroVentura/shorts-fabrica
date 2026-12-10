@@ -2877,5 +2877,71 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-10",
+    "turno": 1,
+    "serie": "historias",
+    "titulo": "El negocio oculto de McDonald's",
+    "escenas": [
+      {
+        "escena": "Cualquiera pensaría que el negocio es vender hamburguesas y papas fritas sin parar.",
+        "busqueda": [
+          "fast food tray",
+          "kitchen fryers"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "La realidad es que son una de las empresas inmobiliarias más grandes del planeta.",
+        "busqueda": [
+          "city buildings",
+          "commercial real estate"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Compran la esquina más cotizada de cada ciudad y levantan el local ellos mismos.",
+        "busqueda": [
+          "busy street corner",
+          "aerial city view"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Después viene el franquiciado y le paga a la marca un alquiler todos los meses.",
+        "busqueda": [
+          "signing contract",
+          "store keys"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Si un mes no entra nadie al local, el alquiler se tiene que pagar igual.",
+        "busqueda": [
+          "empty restaurant tables",
+          "empty street"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Usaron las hamburguesas como anzuelo para adueñarse de la mejor tierra del mundo.",
+        "busqueda": [
+          "skyline view",
+          "corporate headquarters"
+        ],
+        "se_uso": "un clip de relleno"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que siempre se pide el combo grande.",
+        "busqueda": [
+          "sharing phone screen",
+          "friends eating"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
