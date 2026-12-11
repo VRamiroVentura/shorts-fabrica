@@ -2954,5 +2954,66 @@
     "material": [
       "recibo de haber previsional argentino"
     ]
+  },
+  {
+    "fecha": "2026-12-11",
+    "turno": 2,
+    "serie": "argentino_que",
+    "titulo": "El argentino de los 3000 millones",
+    "escenas": [
+      {
+        "escena": "En mil novecientos noventa y nueve sacar un pasaje era un dolor de cabeza: ibas a una agencia física y hacías cola para comparar precios.",
+        "busqueda": [
+          "travel agency office",
+          "people waiting in line"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Al principio las aerolíneas ni les atendían el teléfono.",
+        "busqueda": [
+          "business handshake rejected",
+          "closed door office"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "¿Y sabés qué hicieron?",
+        "busqueda": [
+          "hand holding phone",
+          "man thinking"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "En dos mil diecisiete salieron a cotizar en Wall Street y tocaron un valor récord de más de tres mil millones de dólares.",
+        "busqueda": [
+          "stock market display",
+          "bank building exterior"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "La posta es que no inventaron los viajes: le sacaron el quilombo a pagar y comparar.",
+        "busqueda": [
+          "hands holding phone",
+          "mobile banking app"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a quien está por arrancar un proyecto.",
+        "busqueda": [
+          "hand holding phone",
+          "sharing message phone"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "clip de la fachada histórica de Wall Street",
+      "clip de una pantalla vieja de computadora con Windows 98"
+    ]
   }
 ]
