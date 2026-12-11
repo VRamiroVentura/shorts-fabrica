@@ -69,7 +69,7 @@
       "aplica_el": "2026-11-01",
       "aplicada_el": "2026-11-01",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1025 vistas promedio (2 videos) → después 4561 (4 videos): mejoró"
+      "balance": "antes 1025 vistas promedio (2 videos) → después 4563 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -124,7 +124,7 @@
       "aplica_el": "2026-11-04",
       "aplicada_el": "2026-11-04",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1479 vistas promedio (3 videos) → después 4561 (4 videos): mejoró"
+      "balance": "antes 1479 vistas promedio (3 videos) → después 4563 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 153 vistas promedio (2 videos) → después 3234 (3 videos): mejoró"
+      "balance": "antes 153 vistas promedio (2 videos) → después 3235 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1059 (3 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1060 (3 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 3884 (3 videos): mejoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 3886 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -309,7 +309,7 @@
       "aplica_el": "2026-11-13",
       "aplicada_el": "2026-11-13",
       "como": "automática (sin respuesta)",
-      "balance": "antes 936 vistas promedio (2 videos) → después 1438 (1 videos): mejoró"
+      "balance": "antes 936 vistas promedio (2 videos) → después 1440 (1 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -636,7 +636,7 @@
       "aplica_el": "2026-12-03",
       "aplicada_el": "2026-12-03",
       "como": "automática (sin respuesta)",
-      "balance": "antes 3797 vistas promedio (5 videos) → después 1311 (1 videos): empeoró"
+      "balance": "antes 3798 vistas promedio (5 videos) → después 1311 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -759,7 +759,9 @@
       "por_que": "El único video viral de la serie ('¿Un negocio con un solo plato?') logró 1973 vistas publicado a las 14:03 hs. Las 14 h promedian 514 vistas frente a 394 de las 16 h, y mantiene 6 horas de separación con el turno 1.",
       "id": 43,
       "fecha": "2026-12-10",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-11",
+      "aplica_el": "2026-12-13"
     }
   ]
 }
