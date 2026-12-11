@@ -1708,5 +1708,35 @@
     },
     "guion": "McDonald's factura miles de millones, pero no vive de la comida. Cualquiera pensaría que el negocio es vender hamburguesas y papas fritas sin parar. La realidad es que son una de las empresas inmobiliarias más grandes del planeta. Compran la esquina más cotizada de cada ciudad y levantan el local ellos mismos. Después viene el franquiciado y le paga a la marca un alquiler todos los meses. Cobran e",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-11",
+    "turno": 1,
+    "hora": "15:31",
+    "serie": "monotributo",
+    "titulo": "Ganancias en jubilados: nuevo fallo",
+    "fuentes": [
+      "portal:corte-suprema-fallo-aramouni-impuesto-ganancias-jubilados-diciembre-2026"
+    ],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18184411084451866"
+      },
+      "instagram_carrusel": {
+        "ok": true,
+        "id": "18658015975058527"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "HeKY8HPcDUk"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "29818008757818387"
+      }
+    },
+    "guion": "A muchos jubilados les siguen sacando Ganancias todos los meses y está mal. La Corte Suprema acaba de ratificar que ese descuento es inconstitucional. Salió en el fallo Aramouni y ratifica la conocida doctrina García. Aplica para jubilados con vulnerabilidad por edad avanzada o temas de salud. Los jueces marcaron que la ancianidad tiene protección por tratados internacionales. No te pueden descont",
+    "tema_id": ""
   }
 ]
