@@ -3060,5 +3060,87 @@
       "clip de vasitos de postre apilados",
       "dibujito de tarjeta de millas vip"
     ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "turno": 1,
+    "serie": "autor",
+    "titulo": "La trampa mental que te hace perder plata",
+    "escenas": [
+      {
+        "escena": "Su idea clave es que perder nos duele muchísimo más que ganar.",
+        "busqueda": [
+          "sad man looking at wallet",
+          "empty wallet"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Con la tarjeta de crédito esto se ve clarísimo.",
+        "busqueda": [
+          "hands paying with card",
+          "credit card payment"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Comprás en cuotas y el dolor de pagar no lo sentís hoy.",
+        "busqueda": [
+          "person typing on laptop",
+          "online shopping"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Sentís que la plata sigue ahí, pero la deuda ya arrancó.",
+        "busqueda": [
+          "calculator on desk",
+          "counting money"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Con una inversión en rojo te pasa exactamente lo mismo.",
+        "busqueda": [
+          "stock chart falling",
+          "financial chart down"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Te quedás esperando recuperar solo para no asumir que perdiste.",
+        "busqueda": [
+          "man stress at computer",
+          "person waiting"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Aunque parada en otro lado esa plata funcionaría mejor.",
+        "busqueda": [
+          "argentine pesos",
+          "us dollar bills"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Ese miedo a perder te hace tomar decisiones bastante malas.",
+        "busqueda": [
+          "person stressed looking at phone",
+          "headache man"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "La posta es ponerte reglas frías antes de usar la tarjeta o mover guita.",
+        "busqueda": [
+          "writing on notepad",
+          "checklist notebook"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]

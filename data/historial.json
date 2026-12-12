@@ -1788,5 +1788,29 @@
     },
     "guion": "David Phillips sacó un millón doscientas mil millas de vuelo gastando tres mil dólares. En mayo de mil novecientos noventa y nueve vio una promo en el súper. Una marca de pudín regalaba cien millas por cada código de barras. Cada vasito salía veinticinco centavos y en la aerolínea salían diez veces más. Vació diez supermercados y cargó doce mil vasitos en el auto. El tema es que la promo vencía pr",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-12",
+    "turno": 1,
+    "hora": "13:21",
+    "serie": "autor",
+    "titulo": "La trampa mental que te hace perder plata",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17927903238443502"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "hjgBIPzA9E8"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1146010324875780"
+      }
+    },
+    "guion": "Daniel Kahneman ganó un Nobel por explicar por qué regalás la plata. Su idea clave es que perder nos duele muchísimo más que ganar. Con la tarjeta de crédito esto se ve clarísimo. Comprás en cuotas y el dolor de pagar no lo sentís hoy. Sentís que la plata sigue ahí, pero la deuda ya arrancó. Con una inversión en rojo te pasa exactamente lo mismo. Te quedás esperando recuperar solo para no asumir q",
+    "tema_id": ""
   }
 ]
