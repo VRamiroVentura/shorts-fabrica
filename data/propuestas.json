@@ -1,5 +1,5 @@
 {
-  "proximo_id": 44,
+  "proximo_id": 46,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1353 vistas promedio (2 videos) → después 1080 (5 videos): empeoró"
+      "balance": "antes 1353 vistas promedio (2 videos) → después 962 (6 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 153 vistas promedio (2 videos) → después 3235 (3 videos): mejoró"
+      "balance": "antes 153 vistas promedio (2 videos) → después 2519 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 917 (4 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 807 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 3886 (3 videos): mejoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 3887 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1605 vistas promedio (4 videos) → después 562 (3 videos): empeoró"
+      "balance": "antes 1605 vistas promedio (4 videos) → después 514 (4 videos): empeoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -345,7 +345,7 @@
       "aplica_el": "2026-11-16",
       "aplicada_el": "2026-11-16",
       "como": "automática (sin respuesta)",
-      "balance": "antes 773 vistas promedio (3 videos) → después 1308 (2 videos): mejoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 1309 (2 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -432,12 +432,14 @@
       "por_que": "En la serie 'El argentino que...', arrancar el gancho citando cifras en dólares exactas y millonarias (cambio #4) disparó el promedio de vistas de 1024 a 7536 por video. Citar la cifra concreta en el primer segundo maximiza el enganche.",
       "id": 25,
       "fecha": "2026-11-20",
-      "estado": "aplicada",
+      "estado": "deshecha",
       "enviada_el": "2026-11-20",
       "aplica_el": "2026-11-22",
       "aplicada_el": "2026-11-22",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1605 vistas promedio (4 videos) → después 562 (3 videos): empeoró"
+      "balance": "antes 1605 vistas promedio (4 videos) → después 562 (3 videos): empeoró",
+      "deshecha_el": "2026-12-12",
+      "por": "#42"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -454,7 +456,7 @@
       "aplica_el": "2026-11-23",
       "aplicada_el": "2026-11-23",
       "como": "automática (sin respuesta)",
-      "balance": "antes 242 vistas promedio (4 videos) → después 136 (1 videos): empeoró"
+      "balance": "antes 242 vistas promedio (4 videos) → después 683 (2 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -473,7 +475,7 @@
       "aplica_el": "2026-11-24",
       "aplicada_el": "2026-11-24",
       "como": "automática (sin respuesta)",
-      "balance": "antes 151 vistas promedio (5 videos) → después 188 (2 videos): mejoró"
+      "balance": "antes 151 vistas promedio (5 videos) → después 189 (2 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -636,7 +638,7 @@
       "aplica_el": "2026-12-03",
       "aplicada_el": "2026-12-03",
       "como": "automática (sin respuesta)",
-      "balance": "antes 3798 vistas promedio (5 videos) → después 1311 (1 videos): empeoró"
+      "balance": "antes 3798 vistas promedio (5 videos) → después 1312 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -743,9 +745,11 @@
       "por_que": "El cambio #25 empeoró la serie con 3 videos posteriores (cayó de 1605 a 562 vistas promedio), replicando la caída que ya mostraba el cambio #16; conviene volver a la intriga y modelos de negocio ocultos que rindieron más de 2000 vistas.",
       "id": 42,
       "fecha": "2026-12-10",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-10",
-      "aplica_el": "2026-12-12"
+      "aplica_el": "2026-12-12",
+      "aplicada_el": "2026-12-12",
+      "como": "automática (sin respuesta)"
     },
     {
       "tipo": "cambiar_horario",
@@ -762,6 +766,34 @@
       "estado": "enviada",
       "enviada_el": "2026-12-11",
       "aplica_el": "2026-12-13"
+    },
+    {
+      "tipo": "cambiar_horario",
+      "params": {
+        "dia": "6",
+        "hora": "20:00",
+        "turno": 1,
+        "antes": "18:30"
+      },
+      "titulo": "Pasar el turno 1 del sábado al horario estelar de las 20:00",
+      "por_que": "Las 20:00 hs promedian 1439 vistas en 11 videos y los mejores videos de la cuenta explotaron pasadas las 20 hs (9043 y 6594 vistas). Moverlo de las 18:30 a las 20:00 mantiene más de 4 horas respecto al turno 2 (13:00) y maximiza el alcance.",
+      "id": 44,
+      "fecha": "2026-12-12",
+      "estado": "enviada",
+      "enviada_el": "2026-12-12",
+      "aplica_el": "2026-12-14"
+    },
+    {
+      "tipo": "ajustar_prompt_serie",
+      "params": {
+        "serie": "negocios_virales",
+        "texto": "Arrancá con una pregunta contraintuitiva sobre cómo factura un negocio insólito de un solo producto. Mostrá en pantalla el desglose exacto de costos, precio de venta y margen neto en pesos/dólares. Cerrá invitando a comentar si pagarían por eso."
+      },
+      "titulo": "Enfocar Negocios virales en comparaciones de costo y margen",
+      "por_que": "La serie promedia 562 vistas y cayó a pisos de 139 y 148 vistas cuando habla de productos genéricos, mientras que su mejor video ('¿Un negocio con un solo plato?') logró 1973 vistas desglosando la matemática detrás del modelo.",
+      "id": 45,
+      "fecha": "2026-12-12",
+      "estado": "pendiente"
     }
   ]
 }
