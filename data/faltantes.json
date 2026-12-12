@@ -3015,5 +3015,50 @@
       "clip de la fachada histórica de Wall Street",
       "clip de una pantalla vieja de computadora con Windows 98"
     ]
+  },
+  {
+    "fecha": "2026-12-12",
+    "turno": 2,
+    "serie": "paso_de_verdad",
+    "titulo": "Sacó 1 millón de millas con pudín",
+    "escenas": [
+      {
+        "escena": "Cada vasito salía veinticinco centavos y en la aerolínea salían diez veces más.",
+        "busqueda": [
+          "airline ticket counter",
+          "airport terminal departures"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Vació diez supermercados y cargó doce mil vasitos en el auto.",
+        "busqueda": [
+          "warehouse boxes stacked",
+          "car trunk loaded boxes"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Los voluntarios lo ayudaron a pelar los códigos a tiempo.",
+        "busqueda": [
+          "group people peeling stickers",
+          "hands sorting envelopes"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Pegó categoría VIP vitalicia y viaja gratis de por vida.",
+        "busqueda": [
+          "first class airplane seat",
+          "luxury travel airport"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "clip de vasitos de postre apilados",
+      "dibujito de tarjeta de millas vip"
+    ]
   }
 ]
