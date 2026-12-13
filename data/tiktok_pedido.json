@@ -1,45 +1,50 @@
 {
-  "fecha": "2026-12-06",
+  "fecha": "2026-12-13",
   "items": [
     {
-      "fecha": "2026-11-29",
+      "fecha": "2026-12-06",
+      "turno": 1,
+      "titulo": "Perdió 10 mil millones en un día"
+    },
+    {
+      "fecha": "2026-12-06",
       "turno": 2,
-      "titulo": "Tiras de tela vendiendo millones"
+      "titulo": "El negocio de un solo producto"
     },
     {
-      "fecha": "2026-11-29",
-      "turno": 1,
-      "titulo": "Perdió 1300 millones en un día"
-    },
-    {
-      "fecha": "2026-11-30",
-      "turno": 1,
-      "titulo": "Nassim Taleb y el truco del cisne negro"
-    },
-    {
-      "fecha": "2026-12-01",
-      "turno": 1,
-      "titulo": "¿La 2da al 50 o el 3x2?"
-    },
-    {
-      "fecha": "2026-12-03",
-      "turno": 1,
-      "titulo": "Perdió 1300 millones de dólares"
-    },
-    {
-      "fecha": "2026-12-04",
-      "turno": 1,
-      "titulo": "¿Monotributo o Responsable Inscripto? La diferencia real"
-    },
-    {
-      "fecha": "2026-12-04",
+      "fecha": "2026-12-08",
       "turno": 2,
-      "titulo": "De Munro a mil millones de dólares"
+      "titulo": "¿Cuánto rinde la plata en la región?"
     },
     {
-      "fecha": "2026-12-05",
+      "fecha": "2026-12-10",
+      "turno": 2,
+      "titulo": "Robó dos mil millones"
+    },
+    {
+      "fecha": "2026-12-10",
       "turno": 1,
-      "titulo": "Frená antes de gastar"
+      "titulo": "El negocio oculto de McDonald's"
+    },
+    {
+      "fecha": "2026-12-11",
+      "turno": 1,
+      "titulo": "Ganancias en jubilados: nuevo fallo"
+    },
+    {
+      "fecha": "2026-12-11",
+      "turno": 2,
+      "titulo": "El argentino de los 3000 millones"
+    },
+    {
+      "fecha": "2026-12-12",
+      "turno": 2,
+      "titulo": "Sacó 1 millón de millas con pudín"
+    },
+    {
+      "fecha": "2026-12-12",
+      "turno": 1,
+      "titulo": "La trampa mental que te hace perder plata"
     }
   ]
 }

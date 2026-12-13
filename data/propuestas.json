@@ -16,7 +16,7 @@
       "aplica_el": "2026-10-29",
       "aplicada_el": "2026-10-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 156 vistas promedio (3 videos) → después 203 (5 videos): mejoró"
+      "balance": "antes 156 vistas promedio (3 videos) → después 196 (6 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -35,7 +35,7 @@
       "aplica_el": "2026-10-30",
       "aplicada_el": "2026-10-30",
       "como": "automática (sin respuesta)",
-      "balance": "antes 93 vistas promedio (2 videos) → después 189 (5 videos): mejoró"
+      "balance": "antes 93 vistas promedio (2 videos) → después 184 (6 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -69,7 +69,7 @@
       "aplica_el": "2026-11-01",
       "aplicada_el": "2026-11-01",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1025 vistas promedio (2 videos) → después 4563 (4 videos): mejoró"
+      "balance": "antes 1025 vistas promedio (2 videos) → después 3682 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -88,7 +88,7 @@
       "aplica_el": "2026-11-02",
       "aplicada_el": "2026-11-02",
       "como": "automática (sin respuesta)",
-      "balance": "antes 141 vistas promedio (1 videos) → después 1314 (1 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 1315 (1 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -124,7 +124,7 @@
       "aplica_el": "2026-11-04",
       "aplicada_el": "2026-11-04",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1479 vistas promedio (3 videos) → después 4563 (4 videos): mejoró"
+      "balance": "antes 1479 vistas promedio (3 videos) → después 3682 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 3887 (3 videos): mejoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 2954 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -326,7 +326,7 @@
       "aplica_el": "2026-11-14",
       "aplicada_el": "2026-11-14",
       "como": "automática (sin respuesta)",
-      "balance": "antes 187 vistas promedio (7 videos) → después 175 (1 videos): quedó igual"
+      "balance": "antes 187 vistas promedio (7 videos) → después 168 (2 videos): quedó igual"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -345,7 +345,7 @@
       "aplica_el": "2026-11-16",
       "aplicada_el": "2026-11-16",
       "como": "automática (sin respuesta)",
-      "balance": "antes 773 vistas promedio (3 videos) → después 1309 (2 videos): mejoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 924 (3 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -475,7 +475,7 @@
       "aplica_el": "2026-11-24",
       "aplicada_el": "2026-11-24",
       "como": "automática (sin respuesta)",
-      "balance": "antes 151 vistas promedio (5 videos) → después 189 (2 videos): mejoró"
+      "balance": "antes 151 vistas promedio (5 videos) → después 180 (3 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -534,7 +534,7 @@
       "aplica_el": "2026-11-27",
       "aplicada_el": "2026-11-27",
       "como": "automática (sin respuesta)",
-      "balance": "antes 187 vistas promedio (7 videos) → después 175 (1 videos): quedó igual"
+      "balance": "antes 187 vistas promedio (7 videos) → después 168 (2 videos): quedó igual"
     },
     {
       "tipo": "cambiar_horario",
@@ -553,7 +553,7 @@
       "aplica_el": "2026-11-28",
       "aplicada_el": "2026-11-28",
       "como": "automática (sin respuesta)",
-      "balance": "antes 141 vistas promedio (1 videos) → después 1314 (1 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 1315 (1 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -638,7 +638,7 @@
       "aplica_el": "2026-12-03",
       "aplicada_el": "2026-12-03",
       "como": "automática (sin respuesta)",
-      "balance": "antes 3798 vistas promedio (5 videos) → después 1312 (1 videos): empeoró"
+      "balance": "antes 3798 vistas promedio (5 videos) → después 733 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -687,7 +687,7 @@
       "aplica_el": "2026-12-06",
       "aplicada_el": "2026-12-06",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 185 vistas promedio (8 videos) → después 162 (1 videos): quedó igual"
     },
     {
       "tipo": "deshacer_cambio",
@@ -763,9 +763,12 @@
       "por_que": "El único video viral de la serie ('¿Un negocio con un solo plato?') logró 1973 vistas publicado a las 14:03 hs. Las 14 h promedian 514 vistas frente a 394 de las 16 h, y mantiene 6 horas de separación con el turno 1.",
       "id": 43,
       "fecha": "2026-12-10",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-11",
-      "aplica_el": "2026-12-13"
+      "aplica_el": "2026-12-13",
+      "aplicada_el": "2026-12-13",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "cambiar_horario",
@@ -793,7 +796,9 @@
       "por_que": "La serie promedia 562 vistas y cayó a pisos de 139 y 148 vistas cuando habla de productos genéricos, mientras que su mejor video ('¿Un negocio con un solo plato?') logró 1973 vistas desglosando la matemática detrás del modelo.",
       "id": 45,
       "fecha": "2026-12-12",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-13",
+      "aplica_el": "2026-12-15"
     }
   ]
 }
