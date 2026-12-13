@@ -1839,5 +1839,29 @@
     },
     "guion": "En Seúl hay un local con tres cuadras de cola que rechaza abrir franquicias. Venden un solo plato, juntan millones de wones por mes y cualquiera les diría que abran cien sucursales ya mismo. Pero los dueños prefieren quedarse con ese único local propio. La cuenta que hacen es re simple. Con una franquicia cobrás una tajada chica de las ventas y te pasás el día lidiando con cien encargados. Si uno ",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-13",
+    "turno": 1,
+    "hora": "14:17",
+    "serie": "historias",
+    "titulo": "La quiebra de 600 mil millones",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18118556675172721"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "FN1QX3YhHAQ"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1796045228150326"
+      }
+    },
+    "guion": "Tenían seiscientos mil millones de dólares en deuda. Lehman Brothers era el cuarto banco de inversión de Estados Unidos. El negocio de ellos era pedir plata prestada todo el tiempo. Por cada dólar propio que tenían en la caja, debían treinta. Esa plata la metían en paquetes de hipotecas. Se las daban a gente que claramente no las iba a poder pagar. Mientras el valor de las propiedades subía, era u",
+    "tema_id": ""
   }
 ]
