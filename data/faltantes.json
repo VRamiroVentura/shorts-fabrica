@@ -3142,5 +3142,47 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-13",
+    "turno": 2,
+    "serie": "negocios_virales",
+    "titulo": "¿Por qué no franquician si explota?",
+    "escenas": [
+      {
+        "escena": "Venden un solo plato, juntan millones de wones por mes y cualquiera les diría que abran cien sucursales ya mismo.",
+        "busqueda": [
+          "chef plating food",
+          "cash register till"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Pero los dueños prefieren quedarse con ese único local propio.",
+        "busqueda": [
+          "shop owner smiling",
+          "small restaurant counter"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "La cuenta que hacen es re simple.",
+        "busqueda": [
+          "calculator on desk",
+          "pen writing numbers"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Contame en los comentarios cómo lo harías vos: ¿franquiciarías o cuidarías el boliche?",
+        "busqueda": [
+          "hand holding phone",
+          "chat typing screen"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
