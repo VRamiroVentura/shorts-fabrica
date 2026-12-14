@@ -3258,5 +3258,65 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-14",
+    "turno": 2,
+    "serie": "negocios_virales",
+    "titulo": "El negocio de romper teles",
+    "escenas": [
+      {
+        "escena": "Son los famosos cuartos de ira que están en Estados Unidos.",
+        "busqueda": [
+          "empty room interior",
+          "protective gear mask"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "La gente hace cola para sacarse el estrés y reventar impresoras viejas.",
+        "busqueda": [
+          "people queuing line",
+          "stressed person head in hands"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Parece un negocio redondo pero mirá bien los números.",
+        "busqueda": [
+          "calculator on desk",
+          "worried person looking laptop"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "El secreto no está en vender la experiencia.",
+        "busqueda": [
+          "person thinking desk",
+          "hands typing notebook"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Un vidrio volando mal y te comés un juicio gigante.",
+        "busqueda": [
+          "gavel judge table",
+          "hands holding head"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "¿Abrirías un lugar así acá en Argentina?",
+        "busqueda": [
+          "Buenos Aires street",
+          "people walking sidewalk"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "clip de cuarto de ira con bate rompiendo televisor"
+    ]
   }
 ]
