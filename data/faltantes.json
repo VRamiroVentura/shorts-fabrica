@@ -3318,5 +3318,71 @@
     "material": [
       "clip de cuarto de ira con bate rompiendo televisor"
     ]
+  },
+  {
+    "fecha": "2026-12-14",
+    "turno": 1,
+    "serie": "autor",
+    "titulo": "Los primeros mil dólares",
+    "escenas": [
+      {
+        "escena": "Es como juntar para cambiar las cubiertas del auto.",
+        "busqueda": [
+          "car tires",
+          "mechanic workshop"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Cuesta un montón arrancar, pero una vez que los tenés, el juego cambia.",
+        "busqueda": [
+          "wallet with cash",
+          "hands holding money"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Pero antes de hacer eso, fijate en qué más podés poner la guita.",
+        "busqueda": [
+          "reading a book",
+          "person studying"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Invertir en tu propia cabeza rinde más que cualquier papel.",
+        "busqueda": [
+          "focused person",
+          "studying at desk"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "A mí me pasó de gastar en pavadas en vez de aprender algo útil para el laburo.",
+        "busqueda": [
+          "person thinking",
+          "looking at phone"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Al final del día, lo que sabés hacer es lo único que la inflación no te puede tocar.",
+        "busqueda": [
+          "confused person",
+          "looking at bills"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Guardalo para cuando cobres y pensá bien tus próximos pasos.",
+        "busqueda": [
+          "saving money",
+          "piggy bank"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
