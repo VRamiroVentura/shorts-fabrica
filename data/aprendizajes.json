@@ -1,41 +1,41 @@
 {
-  "fecha": "2026-12-14",
+  "fecha": "2026-12-15",
   "mejores": [
+    "El argentino que hizo USD 1200M (9044 vistas)",
     "El argentino que cobró 750 millones (6594 vistas)",
-    "El negocio oculto de McDonald's (2693 vistas)",
-    "En un bar de La Plata armaron este negocio (2048 vistas)"
+    "El negocio oculto de McDonald's (2693 vistas)"
   ],
   "peores": [
-    "La trampa mental que te hace perder plata (0 vistas)",
-    "Sacó 1 millón de millas con pudín (0 vistas)",
-    "El argentino de los 3000 millones (0 vistas)"
+    "El mito de Disney en La Plata (1 vistas)",
+    "Vendió su web en 540 millones (2 vistas)",
+    "¿Por qué el café te cuesta el doble? (3 vistas)"
   ],
   "patrones": [
-    "Historias de éxito/fracaso de empresarios o estafas locales con gancho narrativo claro (alto retention).",
-    "Comparaciones cuantitativas directas (promos 3x2 vs 50% en la 2da) aplicadas al bolsillo cotidiano.",
-    "Conceptos macro/libros traducidos a dilemas diarios mediante analogías simples."
+    "Contraste fuerte entre una acción cotidiana y un resultado financiero extremo (ej. comprar vasitos de postre vs. viajar gratis de por vida).",
+    "Uso de métricas de 'la persona promedio' para generar identificación o shock (el modelo Humphrey Yang).",
+    "Ganchos basados en el miedo a la pérdida o al engaño ('Te están gasleando', 'El impuesto que nadie te cuenta')."
   ],
   "analisis": {
     "patrones": [
-      "Historias de éxito/fracaso de empresarios o estafas locales con gancho narrativo claro (alto retention).",
-      "Comparaciones cuantitativas directas (promos 3x2 vs 50% en la 2da) aplicadas al bolsillo cotidiano.",
-      "Conceptos macro/libros traducidos a dilemas diarios mediante analogías simples.",
-      "Titulares catastróficos o contraintuitivos sobre empresas globales o celebridades del ecosistema tech/finanzas.",
-      "Interés alto en tributación/regulaciones locales cuando pegan directo al sueldo o bolsillo."
+      "Contraste fuerte entre una acción cotidiana y un resultado financiero extremo (ej. comprar vasitos de postre vs. viajar gratis de por vida).",
+      "Uso de métricas de 'la persona promedio' para generar identificación o shock (el modelo Humphrey Yang).",
+      "Ganchos basados en el miedo a la pérdida o al engaño ('Te están gasleando', 'El impuesto que nadie te cuenta').",
+      "Anclaje geográfico específico (mencionar Chile, Argentina o EE.UU. en el título aumenta el CTR).",
+      "Revelación de la verdadera naturaleza de un negocio conocido (McDonald's como inmobiliaria, los bancos y el clima)."
     ],
     "formatos_que_rinden": [
-      "Storytelling de emprendedores/negocios locales ('El argentino que...').",
-      "Desglose de promos de supermercado y trucos de ahorro real ('Plata de todos los días').",
-      "Micro-documental urbano o histórico económico ('La Plata secreta').",
-      "Resumen ultra-accionable de libros de finanzas enfocado en hábitos ('Un libro en 60 segundos').",
-      "Análisis de estafas o colapsos financieros reales narrados como thriller."
+      "Listas de estadísticas impactantes (Stats of the average person).",
+      "Hacks de ahorro o consumo probados en cámara (The Chipotle Hack).",
+      "Resúmenes visuales de libros clásicos con lecciones aplicables a la billetera argentina.",
+      "Explicadores de crisis locales con tono de urgencia y gráficos claros.",
+      "Comparativas de rendimiento entre países (Argentina vs. el resto)."
     ],
     "estructuras_virales": [
-      "Gancho de resultado/curiosidad + Desarrollo narrativo con conflicto + Lección/Matemática simple + CTA de guardado.",
-      "Mito o error común en góndola/compras + Demostración matemática en pantalla + Conclusión clara de ahorro.",
-      "Pregunta contraintuitiva + Historia real de fracaso/éxito + Punto de quiebre + Moraleja para la vida diaria.",
-      "Noticia/Dato local chocante + Explicación sin términos técnicos + Impacto directo en el bolsillo.",
-      "Dilema ético/financiero de marca famosa + Cómo hicieron la plata + Gancho final para compartir con amigos."
+      "El secreto de los X mejor pagados: Gancho + El mito que creen todos + La realidad que aplican ellos.",
+      "Por qué X no despega: Problema histórico + Dato actual demoledor + Conclusión pesimista/optimista.",
+      "La empresa de X es más tonta de lo que pensás: Crítica a un gigante + Los números reales + El riesgo de colapso.",
+      "Hice X cosa absurda y gané X: El experimento + El proceso tedioso + El beneficio financiero final.",
+      "No es lo que parece: Lo que ves (comida/vuelo) vs. Lo que es (inmobiliaria/deuda)."
     ]
   }
 }

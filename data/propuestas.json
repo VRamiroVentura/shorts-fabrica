@@ -1,5 +1,5 @@
 {
-  "proximo_id": 49,
+  "proximo_id": 52,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -16,7 +16,7 @@
       "aplica_el": "2026-10-29",
       "aplicada_el": "2026-10-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 96 vistas promedio (3 videos) → después 39 (6 videos): empeoró"
+      "balance": "antes 156 vistas promedio (3 videos) → después 196 (6 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -35,7 +35,7 @@
       "aplica_el": "2026-10-30",
       "aplicada_el": "2026-10-30",
       "como": "automática (sin respuesta)",
-      "balance": "antes 22 vistas promedio (2 videos) → después 62 (6 videos): mejoró"
+      "balance": "antes 93 vistas promedio (2 videos) → después 185 (6 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1353 vistas promedio (2 videos) → después 463 (6 videos): empeoró"
+      "balance": "antes 1353 vistas promedio (2 videos) → después 1021 (7 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -69,7 +69,7 @@
       "aplica_el": "2026-11-01",
       "aplicada_el": "2026-11-01",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1025 vistas promedio (2 videos) → después 1320 (5 videos): mejoró"
+      "balance": "antes 1025 vistas promedio (2 videos) → después 3682 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -88,7 +88,7 @@
       "aplica_el": "2026-11-02",
       "aplicada_el": "2026-11-02",
       "como": "automática (sin respuesta)",
-      "balance": "antes 0 vistas promedio (1 videos) → después 10 (1 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 1315 (1 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -105,7 +105,7 @@
       "aplica_el": "2026-11-03",
       "aplicada_el": "2026-11-03",
       "como": "automática (sin respuesta)",
-      "balance": "antes 137 vistas promedio (1 videos) → después 54 (3 videos): empeoró"
+      "balance": "antes 137 vistas promedio (1 videos) → después 224 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -124,7 +124,7 @@
       "aplica_el": "2026-11-04",
       "aplicada_el": "2026-11-04",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1479 vistas promedio (3 videos) → después 1320 (5 videos): quedó igual"
+      "balance": "antes 1479 vistas promedio (3 videos) → después 3682 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 32 vistas promedio (2 videos) → después 45 (4 videos): mejoró"
+      "balance": "antes 153 vistas promedio (2 videos) → después 2519 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 2 vistas promedio (3 videos) → después 210 (5 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 902 (6 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 2 vistas promedio (3 videos) → después 349 (3 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1139 (4 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -198,7 +198,7 @@
       "aplica_el": "2026-11-08",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 2 vistas promedio (2 videos) → después 165 (3 videos): mejoró"
+      "balance": "antes 1086 vistas promedio (2 videos) → después 501 (4 videos): empeoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 73 vistas promedio (3 videos) → después 2 (4 videos): empeoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 2954 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1110 vistas promedio (4 videos) → después 262 (4 videos): empeoró"
+      "balance": "antes 1605 vistas promedio (4 videos) → después 686 (5 videos): empeoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -309,7 +309,7 @@
       "aplica_el": "2026-11-13",
       "aplicada_el": "2026-11-13",
       "como": "automática (sin respuesta)",
-      "balance": "antes 3 vistas promedio (2 videos) → después 4 (1 videos): mejoró"
+      "balance": "antes 937 vistas promedio (2 videos) → después 1441 (1 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -326,7 +326,7 @@
       "aplica_el": "2026-11-14",
       "aplicada_el": "2026-11-14",
       "como": "automática (sin respuesta)",
-      "balance": "antes 71 vistas promedio (7 videos) → después 12 (2 videos): empeoró"
+      "balance": "antes 187 vistas promedio (7 videos) → después 169 (2 videos): quedó igual"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -345,7 +345,7 @@
       "aplica_el": "2026-11-16",
       "aplicada_el": "2026-11-16",
       "como": "automática (sin respuesta)",
-      "balance": "antes 2 vistas promedio (3 videos) → después 1 (3 videos): empeoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 924 (3 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -366,7 +366,7 @@
       "aplica_el": "2026-11-17",
       "aplicada_el": "2026-11-17",
       "como": "automática (sin respuesta)",
-      "balance": "antes 278 vistas promedio (4 videos) → después 0 (1 videos): empeoró"
+      "balance": "antes 875 vistas promedio (4 videos) → después 984 (1 videos): quedó igual"
     },
     {
       "tipo": "carrusel_siempre",
@@ -398,7 +398,7 @@
       "aplica_el": "2026-11-19",
       "aplicada_el": "2026-11-19",
       "como": "automática (sin respuesta)",
-      "balance": "antes 2 vistas promedio (3 videos) → después 246 (2 videos): mejoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 618 (3 videos): empeoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -456,7 +456,7 @@
       "aplica_el": "2026-11-23",
       "aplicada_el": "2026-11-23",
       "como": "automática (sin respuesta)",
-      "balance": "antes 53 vistas promedio (4 videos) → después 1 (2 videos): empeoró"
+      "balance": "antes 242 vistas promedio (4 videos) → después 684 (2 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -475,7 +475,7 @@
       "aplica_el": "2026-11-24",
       "aplicada_el": "2026-11-24",
       "como": "automática (sin respuesta)",
-      "balance": "antes 45 vistas promedio (5 videos) → después 63 (3 videos): mejoró"
+      "balance": "antes 151 vistas promedio (5 videos) → después 180 (3 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -517,7 +517,7 @@
       "aplica_el": "2026-11-26",
       "aplicada_el": "2026-11-26",
       "como": "automática (sin respuesta)",
-      "balance": "antes 874 vistas promedio (2 videos) → después 84 (2 videos): empeoró"
+      "balance": "antes 874 vistas promedio (2 videos) → después 149 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -534,7 +534,7 @@
       "aplica_el": "2026-11-27",
       "aplicada_el": "2026-11-27",
       "como": "automática (sin respuesta)",
-      "balance": "antes 71 vistas promedio (7 videos) → después 12 (2 videos): empeoró"
+      "balance": "antes 187 vistas promedio (7 videos) → después 169 (2 videos): quedó igual"
     },
     {
       "tipo": "cambiar_horario",
@@ -553,7 +553,7 @@
       "aplica_el": "2026-11-28",
       "aplicada_el": "2026-11-28",
       "como": "automática (sin respuesta)",
-      "balance": "antes 0 vistas promedio (1 videos) → después 10 (1 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 1315 (1 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -621,7 +621,7 @@
       "aplica_el": "2026-12-01",
       "aplicada_el": "2026-12-01",
       "como": "automática (sin respuesta)",
-      "balance": "antes 639 vistas promedio (3 videos) → después 0 (1 videos): empeoró"
+      "balance": "antes 639 vistas promedio (3 videos) → después 129 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -638,7 +638,7 @@
       "aplica_el": "2026-12-03",
       "aplicada_el": "2026-12-03",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1730 vistas promedio (5 videos) → después 1 (2 videos): empeoró"
+      "balance": "antes 3799 vistas promedio (5 videos) → después 733 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -670,7 +670,7 @@
       "aplica_el": "2026-12-05",
       "aplicada_el": "2026-12-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 57 vistas promedio (4 videos) → después 0 (2 videos): empeoró"
+      "balance": "antes 421 vistas promedio (4 videos) → después 172 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -687,7 +687,7 @@
       "aplica_el": "2026-12-06",
       "aplicada_el": "2026-12-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 65 vistas promedio (8 videos) → después 1 (1 videos): empeoró"
+      "balance": "antes 185 vistas promedio (8 videos) → después 164 (1 videos): quedó igual"
     },
     {
       "tipo": "deshacer_cambio",
@@ -768,7 +768,7 @@
       "aplica_el": "2026-12-13",
       "aplicada_el": "2026-12-13",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 562 vistas promedio (5 videos) → después 1364 (1 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -825,7 +825,7 @@
       "por_que": "El cambio #26 tiene 2 videos posteriores y las métricas se desplomaron de 53 vistas promedio a 1 vista, con videos recientes de 2 y 0 vistas.",
       "id": 47,
       "fecha": "2026-12-14",
-      "estado": "pendiente"
+      "estado": "reemplazada"
     },
     {
       "tipo": "deshacer_cambio",
@@ -836,6 +836,45 @@
       "por_que": "El cambio #29 tiene 2 videos posteriores y el rendimiento cayó de 874 a 84 vistas promedio, alejándose de los picos de 1573 vistas que lograba con el estilo narrativo previo.",
       "id": 48,
       "fecha": "2026-12-14",
+      "estado": "reemplazada"
+    },
+    {
+      "tipo": "nueva_serie",
+      "params": {
+        "clave": "argentina_vs",
+        "nombre": "Argentina vs El Mundo",
+        "turno": 2,
+        "dia": "2",
+        "prompt": "Serie de comparativas de costo de vida y economía real entre Argentina y otros países. El objetivo es generar shock por la diferencia de precios o salarios. Escena 1: Gancho visual fuerte comparando un producto cotidiano (café, zapatillas, iPhone) y su precio en Argentina vs otro país. Escenas 2 y 3: Mostrar cuántas horas de trabajo promedio se necesitan en cada país para comprar ese mismo objeto, usando gráficos de barras simples. Desarrollo: Explicar brevemente el factor impositivo o inflacionario que causa la distorsión. Giro: Mostrar un dato contraintuitivo (algo que acá es más barato pero de difícil acceso). Cierre: Pregunta a la audiencia si sienten que su sueldo rinde más o menos que el mes pasado. Reglas: Usar siempre el peso argentino blue como referencia para la conversión. Hashtags: #economia #argentina #precios #inflacion #comparativa #bolsillo",
+        "antes": "datos"
+      },
+      "titulo": "Implementar serie de comparativas de costo país",
+      "por_que": "La serie 'La plata en datos' rinde 1105 vistas y sus mejores videos son comparativas ('Nafta más cara que en los vecinos', 1640 vistas). Replicar el modelo de éxito de comparativa regional que funciona en la competencia.",
+      "id": 49,
+      "fecha": "2026-12-15",
+      "estado": "pendiente"
+    },
+    {
+      "tipo": "ajustar_prompt_serie",
+      "params": {
+        "serie": "monotributo",
+        "texto": "Usar ganchos basados en el miedo al bloqueo de cuenta o pérdida de categoría (ej: 'Lo que ARCA sabe de vos'). Enfocar el cierre en el ahorro exacto en pesos que el usuario recupera con el trámite mencionado."
+      },
+      "titulo": "Enfoque de identificación en Monotributo",
+      "por_que": "La serie 'Impuestos sin vueltas' tiene un rendimiento bajo (183 vistas). El balance #1 mostró que mejorar ganchos ayudó, pero el enfoque en multas (#30) quedó igual. Necesitamos anclaje geográfico y miedo a la pérdida como en la competencia.",
+      "id": 50,
+      "fecha": "2026-12-15",
+      "estado": "pendiente"
+    },
+    {
+      "tipo": "deshacer_cambio",
+      "params": {
+        "id": 34
+      },
+      "titulo": "Quitar carrusel de Esto pasó de verdad",
+      "por_que": "El balance de cambios #34 indica que tras activar el carrusel la serie cayó de 639 vistas promedio a solo 129. Es una caída drástica del 80% que debe revertirse inmediatamente.",
+      "id": 51,
+      "fecha": "2026-12-15",
       "estado": "pendiente"
     }
   ]

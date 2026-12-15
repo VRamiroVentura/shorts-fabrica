@@ -1,80 +1,59 @@
 {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-15",
   "series": {
-    "negocios_virales": {
-      "posts": 3,
-      "vistas": 638,
-      "guardados": 0,
-      "compartidos": 0,
-      "comentarios": 0
-    },
-    "historias": {
-      "posts": 4,
-      "vistas": 3658,
-      "guardados": 4,
-      "compartidos": 1,
-      "comentarios": 1
-    },
-    "plata": {
-      "posts": 1,
-      "vistas": 218,
-      "guardados": 0,
-      "compartidos": 0,
-      "comentarios": 0
-    },
-    "datos": {
-      "posts": 1,
-      "vistas": 234,
-      "guardados": 0,
-      "compartidos": 0,
-      "comentarios": 0
-    },
     "laplata": {
-      "posts": 2,
-      "vistas": 1955,
-      "guardados": 2,
-      "compartidos": 1,
-      "comentarios": 0
-    },
-    "economia": {
       "posts": 1,
-      "vistas": 141,
+      "vistas": 984,
       "guardados": 0,
       "compartidos": 0,
       "comentarios": 0
     },
     "estafas": {
       "posts": 2,
-      "vistas": 395,
+      "vistas": 1368,
+      "guardados": 2,
+      "compartidos": 0,
+      "comentarios": 0
+    },
+    "monotributo": {
+      "posts": 2,
+      "vistas": 339,
+      "guardados": 0,
+      "compartidos": 0,
+      "comentarios": 0
+    },
+    "paso_de_verdad": {
+      "posts": 2,
+      "vistas": 298,
       "guardados": 0,
       "compartidos": 0,
       "comentarios": 0
     },
     "argentino_que": {
       "posts": 3,
-      "vistas": 11596,
-      "guardados": 21,
-      "compartidos": 13,
-      "comentarios": 9
+      "vistas": 2773,
+      "guardados": 3,
+      "compartidos": 1,
+      "comentarios": 1
     },
-    "monotributo": {
-      "posts": 2,
-      "vistas": 323,
-      "guardados": 0,
+    "negocios_virales": {
+      "posts": 4,
+      "vistas": 2007,
+      "guardados": 2,
       "compartidos": 0,
       "comentarios": 0
     },
-    "paso_de_verdad": {
-      "posts": 1,
-      "vistas": 169,
-      "guardados": 0,
-      "compartidos": 0,
+    "historias": {
+      "posts": 5,
+      "vistas": 3431,
+      "guardados": 1,
+      "compartidos": 1,
       "comentarios": 0
     },
     "autor": {
-      "posts": 2,
-      "vistas": 1507,
-      "guardados": 13,
+      "posts": 4,
+      "vistas": 1787,
+      "guardados": 14,
       "compartidos": 2,
       "comentarios": 0
     },
@@ -87,10 +66,17 @@
     },
     "capitulos": {
       "posts": 1,
-      "vistas": 200,
+      "vistas": 203,
       "guardados": 0,
       "compartidos": 1,
       "comentarios": 0
+    },
+    "datos": {
+      "posts": 1,
+      "vistas": 1441,
+      "guardados": 0,
+      "compartidos": 2,
+      "comentarios": 1
     }
   }
 }
