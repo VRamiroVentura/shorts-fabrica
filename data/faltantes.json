@@ -3389,53 +3389,61 @@
     "fecha": "2026-12-15",
     "turno": 1,
     "serie": "plata_diaria",
-    "titulo": "El truco del súper para que gastes más",
+    "titulo": "¿Cuotas o al contado?",
     "escenas": [
       {
-        "escena": "Tranquilo, no sos vos: está todo armado para que pase.",
+        "escena": "La mayoría agarra el descuento al toque porque le quema la plata.",
         "busqueda": [
-          "supermarket shelves",
-          "customer looking at shelves"
+          "person looking at phone worried",
+          "man thinking"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "De contado soltás noventa mil de una y te quedás sin un mango.",
+        "busqueda": [
+          "cash transaction counter",
+          "hands counting money"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "En cuotas pagás dieciséis mil seiscientos por mes.",
+        "busqueda": [
+          "calculator on desk",
+          "receipt printer"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Te hacen cruzar todas las góndolas para que vayas agarrando cosas.",
+        "escena": "Fijate la diferencia.",
         "busqueda": [
-          "walking supermarket aisle",
-          "grocery store POV"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Las opciones más baratas casi siempre están en el estante de abajo.",
-        "busqueda": [
-          "low supermarket shelf",
-          "crouching in grocery store"
+          "hand holding phone",
+          "laptop typing"
         ],
         "se_uso": "un clip aproximado"
       },
       {
-        "escena": "Hacé la prueba la próxima: andá con lista anotada y agarrá canasta.",
+        "escena": "Si dejás esos noventa mil en la billetera rindiendo día a día...",
         "busqueda": [
-          "hand holding shopping list",
-          "grocery basket"
+          "hands tapping mobile app",
+          "screen phone banking"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "El chango grande parece vacío y te tienta a llenarlo.",
+        "escena": "A los seis meses, sumando lo que te dio la cuenta, terminás pagando menos que de contado.",
         "busqueda": [
-          "putting item in basket",
-          "hand holding basket"
+          "happy customer shopping",
+          "card payment terminal"
         ],
-        "se_uso": "un clip de relleno"
+        "se_uso": "una pieza animada"
       },
       {
-        "escena": "Mandáselo a quien siempre compra de más.",
+        "escena": "Mandáselo a quien siempre duda frente al posnet.",
         "busqueda": [
-          "hand holding phone",
-          "messaging on smartphone"
+          "sharing screen on phone",
+          "hands holding smartphone"
         ],
         "se_uso": "un clip repetido"
       }
