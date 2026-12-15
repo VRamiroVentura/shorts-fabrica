@@ -1937,5 +1937,33 @@
     },
     "guion": "Te ofrecen diez por ciento menos en efectivo o seis cuotas sin interés. La mayoría agarra el descuento al toque porque le quema la plata. Hagamos los números con algo de cien mil pesos. De contado soltás noventa mil de una y te quedás sin un mango. En cuotas pagás dieciséis mil seiscientos por mes. Fijate la diferencia. Si dejás esos noventa mil en la billetera rindiendo día a día... Vas pagando c",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-15",
+    "turno": 2,
+    "hora": "17:11",
+    "serie": "datos",
+    "titulo": "Inflación: Argentina vs la región",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18105788036430077"
+      },
+      "instagram_carrusel": {
+        "ok": true,
+        "id": "18353206051282885"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "3bxRB4vbv7Y"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "29912293371728795"
+      }
+    },
+    "guion": "Perú cerró el año con uno coma cinco por ciento de inflación. Sí, en doce meses. Ecuador tuvo uno coma seis y Chile cerró en tres coma cinco anual. Brasil acumuló cuatro coma cinco por ciento en todo el año. Acá en Argentina esa suba entera la tenemos en un solo mes. Lo que a un vecino le cambia en tres años, a vos te cambia en doce meses. Argentina cerró el año arriba del ciento diecisiete por ci",
+    "tema_id": ""
   }
 ]

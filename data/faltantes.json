@@ -3450,5 +3450,55 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-15",
+    "turno": 2,
+    "serie": "datos",
+    "titulo": "Inflación: Argentina vs la región",
+    "escenas": [
+      {
+        "escena": "Ecuador tuvo uno coma seis y Chile cerró en tres coma cinco anual.",
+        "busqueda": [
+          "coffee shop counter",
+          "receipt printer"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Brasil acumuló cuatro coma cinco por ciento en todo el año.",
+        "busqueda": [
+          "gas station pump",
+          "car refueling"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Acá en Argentina esa suba entera la tenemos en un solo mes.",
+        "busqueda": [
+          "supermarket cart",
+          "Buenos Aires street"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Mandá lo del mes a una billetera que te dé rendimiento diario aunque sea para el café.",
+        "busqueda": [
+          "hand holding phone",
+          "billetera virtual"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "¿Qué número del ranking te sorprendió más?",
+        "busqueda": [
+          "typing on phone",
+          "hands holding phone"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
