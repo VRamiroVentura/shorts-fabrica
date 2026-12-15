@@ -799,9 +799,12 @@
       "por_que": "La serie promedia 562 vistas y cayó a pisos de 139 y 148 vistas cuando habla de productos genéricos, mientras que su mejor video ('¿Un negocio con un solo plato?') logró 1973 vistas desglosando la matemática detrás del modelo.",
       "id": 45,
       "fecha": "2026-12-12",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-13",
-      "aplica_el": "2026-12-15"
+      "aplica_el": "2026-12-15",
+      "aplicada_el": "2026-12-15",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "deshacer_cambio",
@@ -852,7 +855,9 @@
       "por_que": "La serie 'La plata en datos' rinde 1105 vistas y sus mejores videos son comparativas ('Nafta más cara que en los vecinos', 1640 vistas). Replicar el modelo de éxito de comparativa regional que funciona en la competencia.",
       "id": 49,
       "fecha": "2026-12-15",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-15",
+      "aplica_el": "2026-12-17"
     },
     {
       "tipo": "ajustar_prompt_serie",
