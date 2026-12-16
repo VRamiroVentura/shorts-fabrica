@@ -304,6 +304,7 @@ def validar(d):
         "escenas": escenas,
         "carrusel": carrusel[:10],
         "palabras": palabras,
+        **({"proximo": d["proximo"]} if isinstance(d.get("proximo"), dict) else {}),
         "estilo_visual": _estilo(d),
         "dibujitos_faltantes": sorted(set(DIBUJITOS_FALTANTES)),
         "material_que_faltaria": [str(x).strip()[:120] for x in (d.get("material_que_faltaria") or [])
@@ -441,7 +442,12 @@ def escribir(serie, fuentes, titulos_previos):
     except Exception as e:  # noqa
         util.log("La revisión falló, uso el borrador:", util.ocultar(e))
         final = borrador
-    return _ajustar_largo(sistema, final, int(serie.get("palabras_max") or LARGO_MAX))
+    if borrador.get("proximo") and not final.get("proximo"):
+        final["proximo"] = borrador["proximo"]  # el anuncio del próximo capítulo no se pierde en la revisión
+    salida = _ajustar_largo(sistema, final, int(serie.get("palabras_max") or LARGO_MAX))
+    if final.get("proximo") and not salida.get("proximo"):
+        salida["proximo"] = final["proximo"]
+    return salida
 
 
 def aplicar_cambios(serie, contenido, cambios):

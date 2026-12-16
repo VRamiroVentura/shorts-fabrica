@@ -460,6 +460,10 @@ def generar(simulado=False):
     util.log("Serie de hoy:", serie["nombre"], f"(turno {turno})")
 
     historial = util.leer_json("data/historial.json", [])
+    from . import sagas
+    info_saga = None
+    if not tema:  # series numeradas: número, historia prometida y anuncio del próximo capítulo
+        serie, info_saga = sagas.preparar(cfg, clave_serie, serie, historial, turno)
     usados = {f for h in historial for f in h.get("fuentes", [])}
     titulos = [h["titulo"] for h in reversed(historial)]
 
@@ -543,6 +547,7 @@ def generar(simulado=False):
             clave_serie, serie = otra_clave, _serie(cfg, otra_clave)
             nuevo, nota2 = repetidos.controlar(escritor.escribir(serie, [], titulos), historial, _medir, _reescribir)
             nota_repetido += f" Como seguía repetido, salió «{serie['nombre']}» en su lugar. " + nota2
+            info_saga = None
         if nuevo is not contenido:
             fuentes = []  # el tema nuevo no sale de las fuentes del día: quedan libres para otro video
             contenido = nuevo
@@ -563,6 +568,11 @@ def generar(simulado=False):
         except Exception as e:  # noqa
             util.log("No pude preparar la animación de la serie; sale con clips:", util.ocultar(e))
 
+    if info_saga:
+        serie = sagas.nombre(serie, info_saga)
+        if not simulado:
+            sagas.anotar(clave_serie, contenido, info_saga, fecha)
+
     nombre_carpeta = _carpeta(fecha, turno)
     if SALIDA.exists():
         shutil.rmtree(SALIDA)
@@ -582,6 +592,8 @@ def generar(simulado=False):
         publicacion["tema_id"] = tema["id"]
     if nota_repetido:
         publicacion["control_repetidos"] = nota_repetido
+    if info_saga:
+        publicacion["capitulo_serie"] = info_saga["numero"]
     util.guardar_json("out/publicacion.json", publicacion)
     if not simulado:
         _anotar_sitio(anteriores, publicacion)
@@ -592,6 +604,12 @@ def _guion_capitulo(cfg, tema, cambios=""):
     """Escribe (o corrige) el guion de un capítulo, lo anima y lo guarda en data/guiones/."""
     from . import capitulos, escritor
     serie = _serie_con_tema(_serie(cfg, "capitulos"), tema)
+    serie["prompt"] += (
+        "\n- Es el único video contable de la semana: tiene que ser el mejor. La primera frase engancha por el bolsillo "
+        "de quien mira (lo que gana, pierde o se ahorra), con una situación concreta de gente común, nunca con el trámite."
+        "\n- Cada escena aporta algo útil; nada de relleno ni de aclaraciones de más."
+        "\n- El carrusel es una guía para guardar: portada con la promesa, una idea por placa, ejemplos simples, y la "
+        "última placa invita a guardarlo y compartirlo con alguien a quien le sirva.")
     previo = capitulos.contenido_guardado(tema["id"])
     if cambios and previo:
         contenido = escritor.aplicar_cambios(serie, previo, cambios)

@@ -142,6 +142,8 @@ def validar(cfg, p, posts=None, lista=None):
     protegidas = set(cfg.get("series_protegidas", ["monotributo"]))
     minimo = int(cfg.get("mejoras_min_posts", 3))
     enfriar = int(cfg.get("mejoras_dias_entre_cambios", 7))
+    if tipo in ("cambiar_serie_dia", "nueva_serie", "cambiar_horario") and cfg.get("grilla_fija"):
+        return False, "la grilla está fija (config grilla_fija): series y horarios los decide el dueño de la cuenta"
     if tipo in ("cambiar_serie_dia", "nueva_serie", "cambiar_horario"):
         x["turno"], x["dia"] = int(x.get("turno", 1)), str(x.get("dia", ""))
         if x["turno"] not in (1, 2) or x["dia"] not in DIAS:

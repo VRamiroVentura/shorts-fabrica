@@ -42,6 +42,8 @@ def config():
             if k not in ("series", "_ayuda"):
                 c.setdefault(k, v)
     # cambios aprobados (o aplicados solos) desde las sugerencias de mejora: van encima de todo y se pueden deshacer
+    for k in ("plan_semanal", "plan_semanal_2", "horarios", "horarios_2"):
+        c["_" + k] = dict(c.get(k) or {})
     aj = leer_json("data/ajustes.json", {}) or {}
     if aj:
         series = dict(c.get("series") or {})
@@ -54,6 +56,15 @@ def config():
                 c[k] = {**(c.get(k) or {}), **cambios}
         if "carrusel_series" in aj:
             c["carrusel_series"] = aj["carrusel_series"]
+    # candado: por más que la automejora cambie data/ajustes.json, el carrusel sale solo en las series permitidas
+    permitidas = c.get("carrusel_permitidas")
+    if permitidas:
+        c["carrusel_series"] = [s for s in (c.get("carrusel_series") or []) if s in permitidas] or list(permitidas)
+    # grilla fija: lo que decidió el dueño de la cuenta no lo pisa la automejora
+    if c.get("grilla_fija") and aj:
+        for k in ("plan_semanal", "plan_semanal_2", "horarios", "horarios_2"):
+            if c.get("_" + k):
+                c[k] = c["_" + k]
         c["_prompts_extra"] = aj.get("prompts_extra") or {}
     return c
 

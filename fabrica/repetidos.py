@@ -115,8 +115,14 @@ def decidir(contenido, historial, medir):
     if not previos:
         return False, "", []
     bloqueo = (util.ahora() - util.timedelta(days=int(c.get("dias_bloqueo", 7)))).strftime("%Y-%m-%d")
-    idx, idea = iguales(contenido, previos)
-    idx = sorted(set(idx) | set(misma_cifra(contenido, previos, bloqueo)))
+    try:
+        idx, idea = iguales(contenido, previos)
+    except Exception as e:  # noqa  (si la IA que compara falla, igual se frena por cifra o título idéntico)
+        util.log("Control de repetidos: la comparación con IA falló, sigo con cifra y título:", util.ocultar(e))
+        idx, idea = [], ""
+    mismo = (contenido.get("titulo") or "").strip().lower()
+    idx = sorted(set(idx) | set(misma_cifra(contenido, previos, bloqueo))
+                 | {i for i, h in enumerate(previos) if mismo and (h.get("titulo") or "").strip().lower() == mismo})
     if not idx:
         return False, "", []
     parecidos = [previos[i] for i in idx]
