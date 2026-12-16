@@ -1965,5 +1965,35 @@
     },
     "guion": "Perú cerró el año con uno coma cinco por ciento de inflación. Sí, en doce meses. Ecuador tuvo uno coma seis y Chile cerró en tres coma cinco anual. Brasil acumuló cuatro coma cinco por ciento en todo el año. Acá en Argentina esa suba entera la tenemos en un solo mes. Lo que a un vecino le cambia en tres años, a vos te cambia en doce meses. Argentina cerró el año arriba del ciento diecisiete por ci",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-16",
+    "turno": 1,
+    "hora": "20:01",
+    "serie": "capitulos",
+    "titulo": "¿Qué es el monotributo? Lo primero que tenés que saber",
+    "fuentes": [
+      "tema:mdc-1"
+    ],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17917757217575202"
+      },
+      "instagram_carrusel": {
+        "ok": true,
+        "id": "18136788913831948"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "NkOEz-DA7pE"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1698169245427107"
+      }
+    },
+    "guion": "Capítulo uno: ¿sos independiente o pensás en hacerte monotributista? Esto es lo primero que tenés que saber. El monotributo es la forma más simple de pagar impuestos: una sola cuota por mes. Esa cuota junta todo: el IVA, Ganancias, tu jubilación y tu obra social. Puede entrar cualquiera que trabaje por su cuenta o venda productos. Lo que manda es cuánto facturás por año. Hay categorías según lo qu",
+    "tema_id": "mdc-1"
   }
 ]
