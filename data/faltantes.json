@@ -3500,5 +3500,79 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-16",
+    "turno": 2,
+    "serie": "historias",
+    "titulo": "El pase de avión ilimitado",
+    "escenas": [
+      {
+        "escena": "Necesitaban plata rápida para salir de un mal momento y les pareció un ofertón.",
+        "busqueda": [
+          "dollar bills stacked",
+          "hand holding cash"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Pero un tipo llamado Steve Rothstein compró el suyo y voló más de diez mil veces.",
+        "busqueda": [
+          "man in airport walking",
+          "passport stamp"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "El tipo reservaba un asiento solo para ir a cenar a París o ver un partido el fin de semana.",
+        "busqueda": [
+          "eiffel tower paris",
+          "airplane window view"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Terminó haciéndole perder a la empresa más de un millón de dólares al año.",
+        "busqueda": [
+          "financial chart going down",
+          "calculator close up"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Le terminaron cancelando el pase en 2008 tras llevarlos a juicio. El error fue cobrar una cifra fija por un gasto que no tiene techo.",
+        "busqueda": [
+          "person writing notes",
+          "thinking man at desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a tu amigo que quiere armar un emprendimiento.",
+        "busqueda": [
+          "hand holding smartphone",
+          "typing on phone"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mañana te cuento el caso del restaurante que quebró por dar comida libre.",
+        "busqueda": [
+          "fast food tray",
+          "restaurant empty seats"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Seguime para no perdértelo.",
+        "busqueda": [
+          "person clicking subscribe button",
+          "smartphone screen"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
