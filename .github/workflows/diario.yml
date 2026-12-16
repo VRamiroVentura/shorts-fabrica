@@ -152,12 +152,12 @@ jobs:
         run: python -m fabrica.main online --base-url "${{ steps.deployment.outputs.page_url }}"
 
       - name: Mandarte el video para revisar
-        if: ${{ github.event_name == 'schedule' }}
+        if: ${{ github.event_name == 'schedule' || inputs.encadenado }}
         run: python -m fabrica.main listo --base-url "${{ steps.deployment.outputs.page_url }}"
 
       - name: Esperar la hora o tu respuesta (puede tardar unas horas, es normal)
         id: espera1
-        if: ${{ github.event_name == 'schedule' }}
+        if: ${{ github.event_name == 'schedule' || inputs.encadenado }}
         run: python -m fabrica.main esperar
 
       # ---- Vuelta 2: rehacer con tus cambios (si los pediste desde «Revisar video») ----
