@@ -570,8 +570,6 @@ def generar(simulado=False):
 
     if info_saga:
         serie = sagas.nombre(serie, info_saga)
-        if not simulado:
-            sagas.anotar(clave_serie, contenido, info_saga, fecha)
 
     nombre_carpeta = _carpeta(fecha, turno)
     if SALIDA.exists():
@@ -594,6 +592,9 @@ def generar(simulado=False):
         publicacion["control_repetidos"] = nota_repetido
     if info_saga:
         publicacion["capitulo_serie"] = info_saga["numero"]
+        # el anuncio del próximo capítulo se guarda recién cuando el video sale (en publicar)
+        publicacion["saga"] = {"clave": clave_serie, "info": info_saga,
+                               "proximo": contenido.get("proximo") if isinstance(contenido.get("proximo"), dict) else None}
     util.guardar_json("out/publicacion.json", publicacion)
     if not simulado:
         _anotar_sitio(anteriores, publicacion)
@@ -769,8 +770,12 @@ def publicar(base_url):
     historial = util.leer_json("data/historial.json", [])
     historial.append({"fecha": p["fecha"], "turno": p.get("turno", 1), "hora": util.ahora().strftime("%H:%M"),
                       "serie": p["serie"], "titulo": p["titulo"], "fuentes": p["fuentes"], "resultados": resultados,
-                      "guion": p.get("guion", "")[:400], "tema_id": p.get("tema_id", "")})
+                      "guion": p.get("guion", "")[:400], "tema_id": p.get("tema_id", ""),
+                      **({"capitulo_serie": p["capitulo_serie"]} if p.get("capitulo_serie") else {})})
     util.guardar_json("data/historial.json", historial[-400:])
+    if p.get("saga") and any(r.get("ok") for r in resultados.values()):
+        from . import sagas  # el video salió: recién ahora queda anunciado el próximo capítulo
+        sagas.anotar(p["saga"]["clave"], {"proximo": p["saga"].get("proximo")}, p["saga"]["info"], p["fecha"])
     _marcar_tema(p, resultados)
     _registro(p, resultados, base)
     _mail_diario(p, resultados, base)
