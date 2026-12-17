@@ -3614,51 +3614,55 @@
   {
     "fecha": "2026-12-17",
     "turno": 1,
-    "serie": "argentino_que",
-    "titulo": "De 5000 dólares a USD 2000 millones",
+    "serie": "autor",
+    "titulo": "El filtro de Buffett para no tirar guita",
     "escenas": [
       {
-        "escena": "Fijate la jugada: las grandes tech no podían cobrar publicidad acá por no tener estructura local.",
+        "escena": "Parece una frase de póster, pero acá es una técnica de supervivencia.",
         "busqueda": [
-          "laptop screen typing",
-          "social media dashboard"
-        ],
-        "se_uso": "una postal de Argentina"
-      },
-      {
-        "escena": "Les ofreció ser su cobrador exclusivo y armó el caño por donde pasa esa guita.",
-        "busqueda": [
-          "cash flow motion",
-          "bank transfer app"
+          "city street",
+          "walking people"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Su empresa, Aleph, terminó valiendo dos mil millones a pura comisión y sin pedir inversores por diez años.",
+        "escena": "Si costaran el doble, ni las mirarías porque sabés que son de plástico y te duran un mes.",
         "busqueda": [
-          "stock chart growth",
-          "financial graph screen"
+          "broken shoe",
+          "trash can"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Ahí te das cuenta de que el valor es bajísimo, aunque el precio sea tentador.",
+        "busqueda": [
+          "hand holding money",
+          "thinking face"
         ],
         "se_uso": "un clip aproximado"
       },
       {
-        "escena": "Si vas a emprender, resolvele un quilombo operativo al que ya tiene la plata.",
+        "escena": "Porque el valor que te da es real. Yo lo aplico para no llenar la casa de porquerías.",
         "busqueda": [
-          "lightbulb idea office",
-          "writing notebook"
+          "cluttered room",
+          "cleaning up"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Mandáselo a alguien que esté por arrancar un negocio y seguinos.",
+        "escena": "La próxima vez que veas una oferta, hacé la cuenta mental del doble. Si dudás, no es por ahí.",
         "busqueda": [
-          "sharing video phone",
-          "hands holding phone"
+          "calculator on desk",
+          "paying phone"
         ],
         "se_uso": "un clip repetido"
       }
     ],
     "dibujitos": [],
-    "material": []
+    "material": [
+      "dibujito de Warren Buffett",
+      "clip de un local de Todo por 2 Pesos moderno",
+      "ilustración de un filtro de café pero con billetes"
+    ]
   }
 ]
