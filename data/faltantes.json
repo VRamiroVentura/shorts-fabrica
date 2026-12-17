@@ -3610,5 +3610,55 @@
     "material": [
       "clip de tribuna de cancha argentina sin copyright"
     ]
+  },
+  {
+    "fecha": "2026-12-17",
+    "turno": 1,
+    "serie": "argentino_que",
+    "titulo": "De 5000 dólares a USD 2000 millones",
+    "escenas": [
+      {
+        "escena": "Fijate la jugada: las grandes tech no podían cobrar publicidad acá por no tener estructura local.",
+        "busqueda": [
+          "laptop screen typing",
+          "social media dashboard"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Les ofreció ser su cobrador exclusivo y armó el caño por donde pasa esa guita.",
+        "busqueda": [
+          "cash flow motion",
+          "bank transfer app"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Su empresa, Aleph, terminó valiendo dos mil millones a pura comisión y sin pedir inversores por diez años.",
+        "busqueda": [
+          "stock chart growth",
+          "financial graph screen"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Si vas a emprender, resolvele un quilombo operativo al que ya tiene la plata.",
+        "busqueda": [
+          "lightbulb idea office",
+          "writing notebook"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a alguien que esté por arrancar un negocio y seguinos.",
+        "busqueda": [
+          "sharing video phone",
+          "hands holding phone"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
