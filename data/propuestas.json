@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1353 vistas promedio (2 videos) → después 1021 (7 videos): empeoró"
+      "balance": "antes 1353 vistas promedio (2 videos) → después 1022 (7 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 2954 (4 videos): mejoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 2955 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1605 vistas promedio (4 videos) → después 687 (5 videos): empeoró"
+      "balance": "antes 1606 vistas promedio (4 videos) → después 687 (5 videos): empeoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -309,7 +309,7 @@
       "aplica_el": "2026-11-13",
       "aplicada_el": "2026-11-13",
       "como": "automática (sin respuesta)",
-      "balance": "antes 937 vistas promedio (2 videos) → después 1447 (1 videos): mejoró"
+      "balance": "antes 937 vistas promedio (2 videos) → después 872 (2 videos): quedó igual"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -345,7 +345,7 @@
       "aplica_el": "2026-11-16",
       "aplicada_el": "2026-11-16",
       "como": "automática (sin respuesta)",
-      "balance": "antes 773 vistas promedio (3 videos) → después 924 (3 videos): mejoró"
+      "balance": "antes 773 vistas promedio (3 videos) → después 925 (3 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -456,7 +456,7 @@
       "aplica_el": "2026-11-23",
       "aplicada_el": "2026-11-23",
       "como": "automática (sin respuesta)",
-      "balance": "antes 242 vistas promedio (4 videos) → después 684 (2 videos): mejoró"
+      "balance": "antes 242 vistas promedio (4 videos) → después 685 (2 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -859,9 +859,10 @@
       "por_que": "La serie 'La plata en datos' rinde 1105 vistas y sus mejores videos son comparativas ('Nafta más cara que en los vecinos', 1640 vistas). Replicar el modelo de éxito de comparativa regional que funciona en la competencia.",
       "id": 49,
       "fecha": "2026-12-15",
-      "estado": "enviada",
+      "estado": "descartada",
       "enviada_el": "2026-12-15",
-      "aplica_el": "2026-12-17"
+      "aplica_el": "2026-12-17",
+      "motivo": "la grilla está fija (config grilla_fija): series y horarios los decide el dueño de la cuenta"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -886,7 +887,9 @@
       "por_que": "El balance de cambios #34 indica que tras activar el carrusel la serie cayó de 639 vistas promedio a solo 129. Es una caída drástica del 80% que debe revertirse inmediatamente.",
       "id": 51,
       "fecha": "2026-12-15",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-17",
+      "aplica_el": "2026-12-19"
     }
   ]
 }
