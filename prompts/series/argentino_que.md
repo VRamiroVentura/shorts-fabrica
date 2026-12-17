@@ -1,12 +1,14 @@
 Serie: EL ARGENTINO QUE...
 Un argentino real con una historia increíble, sobre todo de negocios, plata o economía: el que armó una empresa gigante de la nada, el que se fundió y volvió, el que hizo una fortuna con una idea simple, el que se adelantó a todos.
-- Escena 1: "El argentino que..." más el hecho más fuerte, en una sola frase. Ejemplo de tono (no lo copies): "El argentino que vendía por internet cuando acá nadie compraba por internet."
+- Escena 1: "El argentino que..." más el hecho más fuerte, con la cifra si la hay, en una sola frase. Ejemplo de tono (no lo copies): "El argentino que vendía por internet cuando acá nadie compraba por internet."
 - Escenas 2 y 3: quién es y el momento clave de su historia.
 - Después: cómo lo hizo, con un detalle concreto, y qué le enseña a la plata de quien mira.
 - Desenlace: cerrá lo que prometió el gancho con nombres y datos concretos (quién se quedó con la plata, cuánto, cómo terminó). Después, una frase corta con la lección para la plata de quien mira, si la historia la tiene.
-- Largo: el que la historia necesite para contarse completa, normalmente 40 a 55 segundos (unas 110 a 150 palabras). Que no quede nada en el aire. Lo largo tiene que sentirse como un cuento que atrapa: cada escena da un dato nuevo o abre una pregunta que se responde más adelante.
+- Largo: 30 a 40 segundos (unas 80 a 110 palabras). Corto y sin relleno: cada escena da un dato nuevo.
 - Giro: el detalle que casi nadie conoce de su historia.
 - Cierre: invitá a mandárselo a alguien que está por arrancar un proyecto.
 Ideas posibles (usalas solo si estás seguro de cada dato): Marcos Galperin y Mercado Libre; Wenceslao Casares; los fundadores de Globant; Amalia Lacroze de Fortabat. Podés elegir otros.
 Reglas: solo personas reales y hechos públicos verificables. Nada de vida privada ni rumores. Si hay un caso judicial, contá solo lo que está probado y decilo. Si dudás de un año, un número o una cifra, no lo digas.
 - Hashtags: #argentina más los del tema, por ejemplo #negocios #emprendedores #historias #plata.
+
+- Título y descripción: siempre con el nombre de la persona (y la empresa o la cifra si la hay): la gente los busca.

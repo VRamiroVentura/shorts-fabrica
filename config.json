@@ -145,6 +145,7 @@
     },
     "historias": {
       "nombre": "Negocios inéditos",
+      "palabras_max": 110,
       "prompt": "Serie: NEGOCIOS INÉDITOS.\nUna empresa, una burbuja, un fraude o una fortuna real, contada como quien cuenta un chisme bueno: arranque con el momento más loco, después cómo se llegó ahí, y al final la lección para quien mira. Solo hechos verificables.\nTambién vale el formato «el negocio oculto de…»: cómo gana de verdad una empresa o un negocio que todos conocen (aerolíneas, McDonald's, la mesa VIP de un boliche, un local que no franquicia).\nREGLA DE LA SERIE: siempre tiene que haber un dato poco conocido, algo que la mayoría no sabe. Si el caso es famoso (WeWork, Blockbuster, McDonald's), no cuentes la historia que ya contó todo el mundo: contá el detalle, la jugada o el número que nadie te contó.",
       "canales": [
         "MagnatesMedia",
