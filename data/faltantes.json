@@ -3574,5 +3574,41 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-17",
+    "turno": 2,
+    "serie": "plata_futbol",
+    "titulo": "El peor negocio de River",
+    "escenas": [
+      {
+        "escena": "Pero River no cobró todo eso. Meses antes vendió la mitad del pase.",
+        "busqueda": [
+          "hands shaking business",
+          "meeting room table"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Al toque cayó el Madrid y esos tipos se llevaron seis millones de euros limpios.",
+        "busqueda": [
+          "calculator on desk",
+          "stock chart screen"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a ese amigo de River que todavía se acuerda.",
+        "busqueda": [
+          "hand holding phone",
+          "typing text message"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "clip de tribuna de cancha argentina sin copyright"
+    ]
   }
 ]
