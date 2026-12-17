@@ -66,7 +66,7 @@ jobs:
     timeout-minutes: 350   # puede quedar esperando hasta 5 horas la hora exacta de publicar
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}
     env:
       SERIE: ${{ inputs.serie }}
       TURNO: ${{ needs.reloj.outputs.turno }}
@@ -146,14 +146,23 @@ jobs:
           path: out/sitio
 
       - id: deployment
+        continue-on-error: true   # a veces GitHub tarda en ver el paquete recién subido: se reintenta abajo
+        uses: actions/deploy-pages@v4
+
+      - name: Esperar un poco antes de reintentar la página
+        if: ${{ steps.deployment.outcome == 'failure' }}
+        run: sleep 60
+
+      - id: deployment_b
+        if: ${{ steps.deployment.outcome == 'failure' }}
         uses: actions/deploy-pages@v4
 
       - name: Esperar a que los archivos estén online
-        run: python -m fabrica.main online --base-url "${{ steps.deployment.outputs.page_url }}"
+        run: python -m fabrica.main online --base-url "${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}"
 
       - name: Mandarte el video para revisar
         if: ${{ github.event_name == 'schedule' || inputs.encadenado }}
-        run: python -m fabrica.main listo --base-url "${{ steps.deployment.outputs.page_url }}"
+        run: python -m fabrica.main listo --base-url "${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}"
 
       - name: Esperar la hora o tu respuesta (puede tardar unas horas, es normal)
         id: espera1
@@ -179,11 +188,11 @@ jobs:
 
       - name: Esperar a que la versión 2 esté online
         if: ${{ steps.espera1.outputs.decision == 'cambios' }}
-        run: python -m fabrica.main online --base-url "${{ steps.deployment.outputs.page_url }}"
+        run: python -m fabrica.main online --base-url "${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}"
 
       - name: Mandarte la versión 2 para revisar
         if: ${{ steps.espera1.outputs.decision == 'cambios' }}
-        run: python -m fabrica.main listo --base-url "${{ steps.deployment.outputs.page_url }}"
+        run: python -m fabrica.main listo --base-url "${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}"
 
       - name: Esperar la hora o tu respuesta (versión 2)
         id: espera2
@@ -209,11 +218,11 @@ jobs:
 
       - name: Esperar a que la versión 3 esté online
         if: ${{ steps.espera2.outputs.decision == 'cambios' }}
-        run: python -m fabrica.main online --base-url "${{ steps.deployment.outputs.page_url }}"
+        run: python -m fabrica.main online --base-url "${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}"
 
       - name: Mandarte la versión 3 para revisar
         if: ${{ steps.espera2.outputs.decision == 'cambios' }}
-        run: python -m fabrica.main listo --base-url "${{ steps.deployment.outputs.page_url }}"
+        run: python -m fabrica.main listo --base-url "${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}"
 
       - name: Esperar la hora o tu respuesta (versión 3)
         id: espera3
@@ -222,11 +231,11 @@ jobs:
 
       - name: Publicar en las redes (o no, si pediste que hoy no salga)
         if: ${{ github.event_name == 'schedule' || inputs.publicar }}
-        run: python -m fabrica.main publicar --base-url "${{ steps.deployment.outputs.page_url }}"
+        run: python -m fabrica.main publicar --base-url "${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}"
 
       - name: Resumen (sin publicar)
         if: ${{ github.event_name == 'workflow_dispatch' && !inputs.publicar }}
-        run: python -m fabrica.main resumen --base-url "${{ steps.deployment.outputs.page_url }}"
+        run: python -m fabrica.main resumen --base-url "${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}"
 
       - name: Guardar historial
         if: always()
