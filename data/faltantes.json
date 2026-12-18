@@ -3717,5 +3717,65 @@
       "foto historica de la estacion 19 de noviembre la plata",
       "clip del interior del pasaje dardo rocha la plata"
     ]
+  },
+  {
+    "fecha": "2026-12-18",
+    "turno": 1,
+    "serie": "historias",
+    "titulo": "Red Lobster: la promo que los fundió",
+    "escenas": [
+      {
+        "escena": "La cadena Red Lobster puso camarones ilimitados fijos en la carta.",
+        "busqueda": [
+          "restaurant dining room",
+          "waiter serving food"
+        ],
+        "se_uso": "un clip de relleno"
+      },
+      {
+        "escena": "Pensaron que la gente se clavaba dos platos y pedía tragos caros.",
+        "busqueda": [
+          "people eating dinner",
+          "crowded restaurant"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Pésima idea. Se sentaban horas y liquidaban bandejas enteras.",
+        "busqueda": [
+          "eating food quickly",
+          "empty dirty plates"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El costo de la mercadería se les fue a las nubes en dos patadas.",
+        "busqueda": [
+          "kitchen cooking food",
+          "restaurant kitchen prep"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Tener el negocio lleno no sirve si regalás tu costo.",
+        "busqueda": [
+          "businessman thinking stressed",
+          "hand writing notes"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo al que tiene un comercio y cobra al bulto.",
+        "busqueda": [
+          "hand holding phone",
+          "scrolling on phone"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "dibujito de un plato hondo o bandeja de comida"
+    ]
   }
 ]
