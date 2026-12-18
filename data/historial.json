@@ -2043,5 +2043,30 @@
     },
     "guion": "Warren Buffett dice que el precio es lo que pagás y el valor es lo que recibís. Parece una frase de póster, pero acá es una técnica de supervivencia. Él usa un truco mental: si algo no lo comprarías al doble de precio, no lo compres ahora. Fijate cuando ves esas zapatillas en oferta, que están re baratas. Si costaran el doble, ni las mirarías porque sabés que son de plástico y te duran un mes. Ahí",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-18",
+    "turno": 2,
+    "hora": "14:02",
+    "serie": "laplata",
+    "titulo": "El tren oculto de La Plata",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17972864580214883"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "v7rvmuEaZTQ"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "923445410858821"
+      }
+    },
+    "guion": "En mil ochocientos ochenta y siete, los trenes a vapor frenaban adentro de este palacio. Hablo del Pasaje Dardo Rocha, en pleno centro de La Plata. Hoy vas a ver teatro o muestras, pero nació como la Estación 19 de Noviembre. Las vías cruzaban la nave central techada y dejaban a los pasajeros ahí mismo. Años después, un incendio dañó los techos y mudaron la cabecera a 1 y 44. De ahí quedó el mito ",
+    "tema_id": "",
+    "capitulo_serie": 6
   }
 ]

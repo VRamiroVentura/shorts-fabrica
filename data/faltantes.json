@@ -3664,5 +3664,58 @@
       "clip de un local de Todo por 2 Pesos moderno",
       "ilustración de un filtro de café pero con billetes"
     ]
+  },
+  {
+    "fecha": "2026-12-18",
+    "turno": 2,
+    "serie": "laplata",
+    "titulo": "El tren oculto de La Plata",
+    "escenas": [
+      {
+        "escena": "Las vías cruzaban la nave central techada y dejaban a los pasajeros ahí mismo.",
+        "busqueda": [
+          "steam engine tracks",
+          "vintage train platform"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "De ahí quedó el mito de los túneles secretos que cruzan la ciudad.",
+        "busqueda": [
+          "dark underground tunnel",
+          "stone cellar"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Existían, sí, pero eran pasadizos para mover encomiendas, correo y plata bajo tierra sin cortar el tránsito.",
+        "busqueda": [
+          "wooden crate storage",
+          "vintage postal wagon"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "¿Sabías esto? Mandáselo a algún platense a ver si tenía el dato.",
+        "busqueda": [
+          "hand holding phone",
+          "texting on smartphone"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El martes te cuento la historia del chalet arriba del edificio en la 9 de Julio. Seguime.",
+        "busqueda": [
+          "rooftop house city view",
+          "buenos aires roof aerial"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "foto historica de la estacion 19 de noviembre la plata",
+      "clip del interior del pasaje dardo rocha la plata"
+    ]
   }
 ]
