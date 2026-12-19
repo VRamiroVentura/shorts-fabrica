@@ -2096,5 +2096,29 @@
     "guion": "Once millones de dólares perdió Red Lobster por dejar comer camarones sin límite. Pusieron camarones libres por veinte dólares. Pensaron que la gente iba a compensar pidiendo tragos caros. Pero se sentaban tres horas a pedir plato tras plato. El costo de la comida se comió la ganancia y las mesas no rotaban. Terminaron derecho en la quiebra. Vender un montón sin margen no es crecer: es fundirte má",
     "tema_id": "",
     "capitulo_serie": 10
+  },
+  {
+    "fecha": "2026-12-19",
+    "turno": 2,
+    "hora": "14:01",
+    "serie": "autor",
+    "titulo": "¿Conviene comprar un auto usado?",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18446516824183274"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "hS6n0IRNIU8"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1238155475205491"
+      }
+    },
+    "guion": "Benjamin Graham repetía que un auto no es una inversión, es un gasto con ruedas. Lo sacás de la concesionaria y ya te bajaron el precio de reventa de un plumazo. Es plata que tirás apenas salís a la calle, bah, casi siempre. Acá en Argentina se siente el doble entre la patente, el seguro y el service. El que compra usado deja que otro pague esa caída fuerte del principio. Mandáselo al amigo que es",
+    "tema_id": ""
   }
 ]

@@ -3753,5 +3753,55 @@
     "material": [
       "dibujito de un camaron"
     ]
+  },
+  {
+    "fecha": "2026-12-19",
+    "turno": 2,
+    "serie": "autor",
+    "titulo": "¿Conviene comprar un auto usado?",
+    "escenas": [
+      {
+        "escena": "Lo sacás de la concesionaria y ya te bajaron el precio de reventa de un plumazo.",
+        "busqueda": [
+          "driving car street",
+          "car dashboard"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Es plata que tirás apenas salís a la calle, bah, casi siempre.",
+        "busqueda": [
+          "burning money",
+          "argentine pesos"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Acá en Argentina se siente el doble entre la patente, el seguro y el service.",
+        "busqueda": [
+          "car insurance papers",
+          "calculator on desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "El que compra usado deja que otro pague esa caída fuerte del principio.",
+        "busqueda": [
+          "used car lot",
+          "secondhand car"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo al amigo que está por cambiar el auto.",
+        "busqueda": [
+          "smartphone sharing",
+          "person looking at phone"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
