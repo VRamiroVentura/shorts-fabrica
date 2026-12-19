@@ -3807,67 +3807,78 @@
   {
     "fecha": "2026-12-19",
     "turno": 1,
-    "serie": "autor",
-    "titulo": "El precio oculto de la plata",
+    "serie": "argentino_que",
+    "titulo": "De La Plata a Wall Street: USD 2000M",
     "escenas": [
       {
-        "escena": "Y no hablo de lo que sale la leche en el súper.",
+        "escena": "Estaba tomando una cerveza con tres amigos en dos mil tres, en plena crisis.",
         "busqueda": [
-          "supermarket aisle",
-          "shopping cart"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Creés que el costo son solo los millones que ponés arriba de la mesa.",
-        "busqueda": [
-          "counting argentine pesos",
-          "stack of money"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Pero Housel te avisa que hay otra parte que no sale en el ticket.",
-        "busqueda": [
-          "receipt printer",
-          "looking at receipt"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Mucha gente confunde el valor de las cosas con lo que salen.",
-        "busqueda": [
-          "calculator on desk",
-          "person calculating"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Y ahí es donde te terminás quedando sin un mango sin darte cuenta.",
-        "busqueda": [
-          "empty wallet",
-          "person looking sad"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Por eso yo prefiero vivir un poco más tranquilo antes que andar ostentando.",
-        "busqueda": [
-          "drinking mate at home",
-          "relaxed person"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Fijate bien qué estás dispuesto a pagar antes de meterte en algo.",
-        "busqueda": [
-          "notebook writing",
-          "pen on paper"
+          "people drinking beer",
+          "bar counter"
         ],
         "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Pusieron la guita entre los cuatro y arrancaron Globant.",
+        "busqueda": [
+          "wallet with cash",
+          "us dollar bills"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "El volantazo fue ir a buscar a los más grandes, como Google y Disney.",
+        "busqueda": [
+          "person looking at phone stressed",
+          "office desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Demostraron que el talento de acá podía competir con cualquiera.",
+        "busqueda": [
+          "argentine flag",
+          "buenos aires skyline"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Años después entraron a cotizar en la Bolsa de Nueva York.",
+        "busqueda": [
+          "stock market screen",
+          "wall street sign"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Pensá en grande, tu mercado no es solo tu barrio.",
+        "busqueda": [
+          "world map globe",
+          "hands holding globe"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que está por arrancar un proyecto.",
+        "busqueda": [
+          "hand holding phone",
+          "messaging on phone"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El lunes te cuento otra historia. Seguime para no perdértela.",
+        "busqueda": [
+          "calendar page flipping",
+          "clock ticking"
+        ],
+        "se_uso": "una pieza animada"
       }
     ],
     "dibujitos": [],
-    "material": []
+    "material": [
+      "clip de la fachada de Globant en Argentina",
+      "foto de los cuatro fundadores en sus inicios"
+    ]
   }
 ]

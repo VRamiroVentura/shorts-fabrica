@@ -2120,5 +2120,30 @@
     },
     "guion": "Benjamin Graham repetía que un auto no es una inversión, es un gasto con ruedas. Lo sacás de la concesionaria y ya te bajaron el precio de reventa de un plumazo. Es plata que tirás apenas salís a la calle, bah, casi siempre. Acá en Argentina se siente el doble entre la patente, el seguro y el service. El que compra usado deja que otro pague esa caída fuerte del principio. Mandáselo al amigo que es",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-19",
+    "turno": 1,
+    "hora": "20:10",
+    "serie": "argentino_que",
+    "titulo": "De La Plata a Wall Street: USD 2000M",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18064823072555889"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "IQ9s8LsN-1E"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2992084311154941"
+      }
+    },
+    "guion": "Martín Migoya puso cinco mil dólares en un bar de La Plata y terminó armado una empresa de dos mil millones. Estaba tomando una cerveza con tres amigos en dos mil tres, en plena crisis. Querían venderle software al mundo desde acá. Todos les decían que afuera no les iban a dar bola. Pusieron la guita entre los cuatro y arrancaron Globant. El volantazo fue ir a buscar a los más grandes, como Google",
+    "tema_id": "",
+    "capitulo_serie": 8
   }
 ]
