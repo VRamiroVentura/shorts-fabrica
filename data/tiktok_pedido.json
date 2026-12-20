@@ -1,50 +1,70 @@
 {
-  "fecha": "2026-12-13",
+  "fecha": "2026-12-20",
   "items": [
     {
-      "fecha": "2026-12-06",
+      "fecha": "2026-12-13",
+      "turno": 2,
+      "titulo": "¿Por qué no franquician si explota?"
+    },
+    {
+      "fecha": "2026-12-13",
       "turno": 1,
-      "titulo": "Perdió 10 mil millones en un día"
+      "titulo": "La quiebra de 600 mil millones"
     },
     {
-      "fecha": "2026-12-06",
+      "fecha": "2026-12-14",
       "turno": 2,
-      "titulo": "El negocio de un solo producto"
+      "titulo": "El negocio de romper teles"
     },
     {
-      "fecha": "2026-12-08",
-      "turno": 2,
-      "titulo": "¿Cuánto rinde la plata en la región?"
-    },
-    {
-      "fecha": "2026-12-10",
-      "turno": 2,
-      "titulo": "Robó dos mil millones"
-    },
-    {
-      "fecha": "2026-12-10",
+      "fecha": "2026-12-14",
       "turno": 1,
-      "titulo": "El negocio oculto de McDonald's"
+      "titulo": "Los primeros mil dólares"
     },
     {
-      "fecha": "2026-12-11",
+      "fecha": "2026-12-15",
       "turno": 1,
-      "titulo": "Ganancias en jubilados: nuevo fallo"
+      "titulo": "¿Cuotas o al contado?"
     },
     {
-      "fecha": "2026-12-11",
+      "fecha": "2026-12-15",
       "turno": 2,
-      "titulo": "El argentino de los 3000 millones"
+      "titulo": "Inflación: Argentina vs la región"
     },
     {
-      "fecha": "2026-12-12",
-      "turno": 2,
-      "titulo": "Sacó 1 millón de millas con pudín"
-    },
-    {
-      "fecha": "2026-12-12",
+      "fecha": "2026-12-16",
       "turno": 1,
-      "titulo": "La trampa mental que te hace perder plata"
+      "titulo": "¿Qué es el monotributo? Lo primero que tenés que saber"
+    },
+    {
+      "fecha": "2026-12-17",
+      "turno": 2,
+      "titulo": "El peor negocio de River"
+    },
+    {
+      "fecha": "2026-12-17",
+      "turno": 1,
+      "titulo": "El filtro de Buffett para no tirar guita"
+    },
+    {
+      "fecha": "2026-12-18",
+      "turno": 2,
+      "titulo": "El tren oculto de La Plata"
+    },
+    {
+      "fecha": "2026-12-18",
+      "turno": 1,
+      "titulo": "Red Lobster: la quiebra por camarones"
+    },
+    {
+      "fecha": "2026-12-19",
+      "turno": 2,
+      "titulo": "¿Conviene comprar un auto usado?"
+    },
+    {
+      "fecha": "2026-12-19",
+      "turno": 1,
+      "titulo": "De La Plata a Wall Street: USD 2000M"
     }
   ]
 }
