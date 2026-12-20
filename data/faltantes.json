@@ -3946,5 +3946,73 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-20",
+    "turno": 1,
+    "serie": "historias",
+    "titulo": "El argentino que rechazó USD 3M",
+    "escenas": [
+      {
+        "escena": "A fines de los noventa tenía veintipocos años y había armado Patagon.",
+        "busqueda": [
+          "old television monitor",
+          "laptop 90s vintage"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Era la primera web para operar en bolsa.",
+        "busqueda": [
+          "young man office laptop",
+          "argentine pesos"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Le tiraron la oferta en la mesa para comprársela ahí mismo.",
+        "busqueda": [
+          "tv studio camera",
+          "handshake business deal"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Cualquiera firmaba, pero dijo que no: sabía lo que valía la banca digital.",
+        "busqueda": [
+          "man shocked face",
+          "signing contract paper"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Poco después, Banco Santander le compró Patagon por quinientos cuarenta millones de dólares.",
+        "busqueda": [
+          "online banking app screen",
+          "bank building exterior"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Ojo con vender barato por la ansiedad del momento.",
+        "busqueda": [
+          "wallet with cash",
+          "counting money hands"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a tu amigo emprendedor.",
+        "busqueda": [
+          "bank logo building",
+          "handshake contracts desk"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "clip de archivo del programa de tv con Wenceslao Casares"
+    ]
   }
 ]
