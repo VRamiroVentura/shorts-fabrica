@@ -3880,5 +3880,71 @@
       "clip de la fachada de Globant en Argentina",
       "foto de los cuatro fundadores en sus inicios"
     ]
+  },
+  {
+    "fecha": "2026-12-20",
+    "turno": 2,
+    "serie": "plata_futbol",
+    "titulo": "El peor negocio del Barcelona",
+    "escenas": [
+      {
+        "escena": "El tipo no rindió como esperaban y lo mandaron a préstamo.",
+        "busqueda": [
+          "soccer player sitting on bench",
+          "empty soccer field"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Se fue directo al Bayern Múnich.",
+        "busqueda": [
+          "airplane flying in sky",
+          "soccer stadium lights"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Y en cuartos de Champions se cruzaron cara a cara.",
+        "busqueda": [
+          "referee blowing whistle",
+          "soccer ball on grass"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Coutinho entró sobre el final y les clavó dos goles.",
+        "busqueda": [
+          "soccer ball hitting net",
+          "soccer goal celebration"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Pero la parte insólita de la guita viene acá.",
+        "busqueda": [
+          "calculator on desk",
+          "financial audit documents"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Literalmente le pagaron el sueldo al que los dejó afuera.",
+        "busqueda": [
+          "man thinking deeply",
+          "empty office desk"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo a tu amigo hincha del Barsa para amargarle el día.",
+        "busqueda": [
+          "hand holding smartphone",
+          "texting on phone screen"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
