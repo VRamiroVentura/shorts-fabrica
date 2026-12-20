@@ -3951,68 +3951,74 @@
     "fecha": "2026-12-20",
     "turno": 1,
     "serie": "historias",
-    "titulo": "El argentino que rechazó USD 3M",
+    "titulo": "Rechazó 100 millones y ganó el doble",
     "escenas": [
       {
-        "escena": "A fines de los noventa tenía veintipocos años y había armado Patagon.",
+        "escena": "Año noventa y nueve. Tenía veintipico y había creado Patagon.",
         "busqueda": [
-          "old television monitor",
-          "laptop 90s vintage"
+          "vintage computer screen",
+          "typing on keyboard"
         ],
         "se_uso": "una postal de Argentina"
       },
       {
-        "escena": "Era la primera web para operar en bolsa.",
+        "escena": "Era el primer portal para operar en bolsa por internet en la región.",
         "busqueda": [
-          "young man office laptop",
-          "argentine pesos"
+          "stock charts monitor",
+          "office desk working"
         ],
-        "se_uso": "un clip aproximado"
+        "se_uso": "un clip repetido"
       },
       {
-        "escena": "Le tiraron la oferta en la mesa para comprársela ahí mismo.",
+        "escena": "Cualquiera agarraba el viaje, pero Wenceslao dijo que no.",
         "busqueda": [
-          "tv studio camera",
-          "handshake business deal"
+          "man shaking head",
+          "thoughtful businessman"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Cualquiera firmaba, pero dijo que no: sabía lo que valía la banca digital.",
+        "escena": "Vio que los bancos tradicionales estaban desesperados por subirse a internet.",
         "busqueda": [
-          "man shocked face",
-          "signing contract paper"
+          "bank building facade",
+          "people walking into bank"
         ],
         "se_uso": "un clip aproximado"
       },
       {
-        "escena": "Poco después, Banco Santander le compró Patagon por quinientos cuarenta millones de dólares.",
+        "escena": "Meses después apareció el Santander.",
         "busqueda": [
-          "online banking app screen",
-          "bank building exterior"
-        ],
-        "se_uso": "un cartel de reserva"
-      },
-      {
-        "escena": "Ojo con vender barato por la ansiedad del momento.",
-        "busqueda": [
-          "wallet with cash",
-          "counting money hands"
+          "boardroom meeting discussion",
+          "corporate executives"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Mandáselo a tu amigo emprendedor.",
+        "escena": "Paciencia y entender la urgencia del que tenés enfrente.",
         "busqueda": [
-          "bank logo building",
-          "handshake contracts desk"
+          "confident entrepreneur smiling",
+          "laptop closing"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que está armando su proyecto.",
+        "busqueda": [
+          "hand holding phone",
+          "sending text message"
         ],
         "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mañana te cuento la empresa argentina que salvó a Mercado Libre. Seguime.",
+        "busqueda": [
+          "delivery warehouse boxes",
+          "hand holding smartphone screen"
+        ],
+        "se_uso": "una postal de Argentina"
       }
     ],
     "dibujitos": [],
-    "material": [
-      "clip de archivo del programa de tv con Wenceslao Casares"
-    ]
+    "material": []
   }
 ]
