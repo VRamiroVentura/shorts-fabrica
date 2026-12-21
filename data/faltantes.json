@@ -4020,5 +4020,47 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-21",
+    "turno": 2,
+    "serie": "historias",
+    "titulo": "El truco logístico de Mercado Libre",
+    "escenas": [
+      {
+        "escena": "Año dos mil. La gente compraba online, pero el correo tardaba semanas y las ventas se caían.",
+        "busqueda": [
+          "retro computer desk",
+          "mail sorting facility"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Cero pesos en camiones o galpones: usaron las sucursales que el correo ya tenía abiertas.",
+        "busqueda": [
+          "empty warehouse",
+          "store entrance retail"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Dejabas la caja en el mostrador y el comprador la retiraba ahí.",
+        "busqueda": [
+          "hand giving package",
+          "cashier counter parcel"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Mañana te cuento la historia del argentino que rechazó quinientos millones. Seguime.",
+        "busqueda": [
+          "hand holding phone",
+          "man smiling outdoors"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
