@@ -925,9 +925,12 @@
       "por_que": "Los videos de esta serie sobre modelos ocultos rompieron el promedio: 'El negocio oculto de McDonald's' logró 2693 vistas y 'El negocio oculto de las aerolíneas' 1733, muy por encima de los 1095 promedio de la serie.",
       "id": 53,
       "fecha": "2026-12-18",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-19",
-      "aplica_el": "2026-12-21"
+      "aplica_el": "2026-12-21",
+      "aplicada_el": "2026-12-21",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "deshacer_cambio",
@@ -964,7 +967,9 @@
       "por_que": "Series de monotributo promedia apenas 160 vistas en 2 videos. Necesita ganchos directos que toquen el bolsillo y expongan la diferencia numérica concreta para retener y generar compartidos.",
       "id": 56,
       "fecha": "2026-12-21",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-21",
+      "aplica_el": "2026-12-23"
     }
   ]
 }
