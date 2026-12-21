@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-21",
   "mejores": [
-    "El argentino que hizo USD 1200M (9050 vistas)",
+    "El argentino que hizo USD 1200M (9051 vistas)",
     "El argentino que cobró 750 millones (6596 vistas)",
     "El negocio oculto de McDonald's (2693 vistas)"
   ],
@@ -11,31 +11,31 @@
     "¿Por qué el café te cuesta el doble? (3 vistas)"
   ],
   "patrones": [
-    "Contraste fuerte entre una acción cotidiana y un resultado financiero extremo (ej. comprar vasitos de postre vs. viajar gratis de por vida).",
-    "Uso de métricas de 'la persona promedio' para generar identificación o shock (el modelo Humphrey Yang).",
-    "Ganchos basados en el miedo a la pérdida o al engaño ('Te están gasleando', 'El impuesto que nadie te cuenta')."
+    "Historias de errores de cálculo financiero y quiebras insólitas (estilo Modern MBA y Zack D. Films) que generan curiosidad inmediata.",
+    "Contenido comparativo de costos cotidianos vs. inflación o decisiones financieras reales (contado vs. cuotas, costo de mantener un auto).",
+    "Ganchos basados en cifras concretas, secretos corporativos o regulaciones ocultas (estilo Humphrey Yang y Camino Financiero)."
   ],
   "analisis": {
     "patrones": [
-      "Contraste fuerte entre una acción cotidiana y un resultado financiero extremo (ej. comprar vasitos de postre vs. viajar gratis de por vida).",
-      "Uso de métricas de 'la persona promedio' para generar identificación o shock (el modelo Humphrey Yang).",
-      "Ganchos basados en el miedo a la pérdida o al engaño ('Te están gasleando', 'El impuesto que nadie te cuenta').",
-      "Anclaje geográfico específico (mencionar Chile, Argentina o EE.UU. en el título aumenta el CTR).",
-      "Revelación de la verdadera naturaleza de un negocio conocido (McDonald's como inmobiliaria, los bancos y el clima)."
+      "Historias de errores de cálculo financiero y quiebras insólitas (estilo Modern MBA y Zack D. Films) que generan curiosidad inmediata.",
+      "Contenido comparativo de costos cotidianos vs. inflación o decisiones financieras reales (contado vs. cuotas, costo de mantener un auto).",
+      "Ganchos basados en cifras concretas, secretos corporativos o regulaciones ocultas (estilo Humphrey Yang y Camino Financiero).",
+      "Historias de éxito o avivadas con anclaje identitario argentino (fútbol, fundadores locales, mitos urbanos).",
+      "Tensión entre 'precio vs. valor': exponer trampas comerciales o hacks de ahorro que la gente común pasa por alto."
     ],
     "formatos_que_rinden": [
-      "Listas de estadísticas impactantes (Stats of the average person).",
-      "Hacks de ahorro o consumo probados en cámara (The Chipotle Hack).",
-      "Resúmenes visuales de libros clásicos con lecciones aplicables a la billetera argentina.",
-      "Explicadores de crisis locales con tono de urgencia y gráficos claros.",
-      "Comparativas de rendimiento entre países (Argentina vs. el resto)."
+      "Dilema financiero cotidiano resuelto en pizarrón o pantalla: '¿Contado con descuento o cuotas en billetera virtual?'.",
+      "Autopsia de un negocio roto: breakdown en 45 segundos de por qué quebró un modelo que parecía perfecto.",
+      "El desglose de plata detrás de un pase o club de fútbol: explicar transferencias y comisiones millonarias.",
+      "Regla o lección de libro aplicada al bolsillo argentino: bajar a tierra conceptos de finanzas clásicas sin tecnicismos.",
+      "Ranking de datos duros con impacto visual: contrastar números argentinos contra la región o el mundo."
     ],
     "estructuras_virales": [
-      "El secreto de los X mejor pagados: Gancho + El mito que creen todos + La realidad que aplican ellos.",
-      "Por qué X no despega: Problema histórico + Dato actual demoledor + Conclusión pesimista/optimista.",
-      "La empresa de X es más tonta de lo que pensás: Crítica a un gigante + Los números reales + El riesgo de colapso.",
-      "Hice X cosa absurda y gané X: El experimento + El proceso tedioso + El beneficio financiero final.",
-      "No es lo que parece: Lo que ves (comida/vuelo) vs. Lo que es (inmobiliaria/deuda)."
+      "Hook contraintuitivo ('Comprar esto nuevo es tirar plata') + Justificación matemática rápida + Regla práctica para zafar.",
+      "Pregunta de identidad/polémica ('El peor negocio de la historia de River') + Giro narrativo + Cierre pidiendo etiquetar al amigo involucrado.",
+      "Dato insólito global ('El tipo que voló gratis 10.000 veces') + El error del modelo de negocio + Moraleja para emprendedores.",
+      "Planteo de situación cotidiana ('Frente al posnet dudás siempre') + Simulación de números reales + Conclusión definitiva.",
+      "Mito urbano o local ('Los túneles secretos de La Plata') + Revelación de la función económica real + Pregunta final a la comunidad."
     ]
   }
 }

@@ -1,23 +1,23 @@
 {
-  "fecha": "2026-12-15",
+  "fecha": "2026-12-21",
   "series": {
     "laplata": {
-      "posts": 1,
-      "vistas": 984,
-      "guardados": 0,
+      "posts": 2,
+      "vistas": 1185,
+      "guardados": 1,
       "compartidos": 0,
       "comentarios": 0
     },
     "estafas": {
       "posts": 2,
-      "vistas": 1368,
+      "vistas": 1371,
       "guardados": 2,
       "compartidos": 0,
       "comentarios": 0
     },
     "monotributo": {
       "posts": 2,
-      "vistas": 339,
+      "vistas": 348,
       "guardados": 0,
       "compartidos": 0,
       "comentarios": 0
@@ -30,53 +30,60 @@
       "comentarios": 0
     },
     "argentino_que": {
-      "posts": 3,
-      "vistas": 2773,
-      "guardados": 3,
+      "posts": 4,
+      "vistas": 4148,
+      "guardados": 4,
       "compartidos": 1,
-      "comentarios": 1
+      "comentarios": 2
     },
     "negocios_virales": {
       "posts": 4,
-      "vistas": 2007,
+      "vistas": 2010,
       "guardados": 2,
       "compartidos": 0,
       "comentarios": 0
     },
     "historias": {
-      "posts": 5,
-      "vistas": 3431,
-      "guardados": 1,
+      "posts": 8,
+      "vistas": 5344,
+      "guardados": 2,
       "compartidos": 1,
       "comentarios": 0
     },
     "autor": {
-      "posts": 4,
-      "vistas": 1787,
-      "guardados": 14,
+      "posts": 6,
+      "vistas": 2157,
+      "guardados": 15,
       "compartidos": 2,
       "comentarios": 0
     },
     "plata_diaria": {
-      "posts": 1,
-      "vistas": 800,
+      "posts": 2,
+      "vistas": 937,
       "guardados": 0,
       "compartidos": 0,
       "comentarios": 0
     },
     "capitulos": {
-      "posts": 1,
-      "vistas": 203,
+      "posts": 2,
+      "vistas": 321,
       "guardados": 0,
       "compartidos": 1,
       "comentarios": 0
     },
     "datos": {
-      "posts": 1,
-      "vistas": 1441,
+      "posts": 2,
+      "vistas": 1752,
       "guardados": 0,
-      "compartidos": 2,
+      "compartidos": 3,
       "comentarios": 1
+    },
+    "plata_futbol": {
+      "posts": 2,
+      "vistas": 2484,
+      "guardados": 2,
+      "compartidos": 2,
+      "comentarios": 0
     }
   }
 }
