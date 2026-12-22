@@ -4237,5 +4237,63 @@
       "foto histórica del Chalet Díaz en 9 de Julio",
       "foto de la mueblería de Rafael Díaz"
     ]
+  },
+  {
+    "fecha": "2026-12-22",
+    "turno": 1,
+    "serie": "historias",
+    "titulo": "Rechazó millones de dólares por Cuevana",
+    "escenas": [
+      {
+        "escena": "Tomás Escobar estudiaba computación en Córdoba y armó la web para ver series.",
+        "busqueda": [
+          "student walking university campus",
+          "typing on laptop keyboard"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "La página explotó en toda Latinoamérica y le cayeron denuncias penales.",
+        "busqueda": [
+          "analytics dashboard screen",
+          "legal papers on desk"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "En el lío le cayeron inversores con maletines de plata para comprarle el sitio.",
+        "busqueda": [
+          "business handshake corporate",
+          "briefcase on table"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Vio el quilombo legal que se venía, rechazó la oferta y cerró la plataforma.",
+        "busqueda": [
+          "man thinking worried laptop",
+          "closing laptop computer"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Prefirió dormir tranquilo antes que pegarse una quemada bárbara.",
+        "busqueda": [
+          "man sleeping peacefully bed",
+          "person smiling looking out window"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Con lo que aprendió después creó startups de tecnología y la juntó bien en regla.",
+        "busqueda": [
+          "modern tech startup office",
+          "group working on computers"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
