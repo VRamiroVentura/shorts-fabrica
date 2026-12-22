@@ -2249,5 +2249,30 @@
     },
     "guion": "El tipo más rico del mundo tiene dos reglas para cuidar la plata. La primera es no perder plata jamás. La segunda, no olvidarte nunca de la primera. Parece una boludez, pero fijate esta cuenta. Acá es re fácil caer en la tentación. Te tienta una opción dudosa o un rendimiento mágico. Ponés tus ahorros buscando salvarte en un mes. Si perdés el treinta por ciento de tus ahorros... ...necesitás ganar",
     "tema_id": ""
+  },
+  {
+    "fecha": "2026-12-22",
+    "turno": 2,
+    "hora": "15:01",
+    "serie": "laplata",
+    "titulo": "Un chalet arriba de un edificio",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18116940242235202"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "5gEoNK4QgeY"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1171077215804447"
+      }
+    },
+    "guion": "En plena avenida 9 de Julio hay un chalet de verdad arriba de un edificio. Muchos flashean que es un adorno o un invento de alguna marca. Pero es una casa de dos pisos con jardín y techo de tejas. La mandó a hacer Rafael Díaz en 1927 para dormir la siesta. Díaz tenía una mueblería enorme abajo y vivía re lejos, en Banfield. Para no hacerse el viaje al mediodía, se armó el refugio en la terraza. Ho",
+    "tema_id": "",
+    "capitulo_serie": 7
   }
 ]
