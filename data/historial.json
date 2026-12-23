@@ -2330,5 +2330,31 @@
     "guion": "Treinta mil biromes le salvaron las papas a los ingleses en la Segunda Guerra. Ladislao Biro la inventó acá, en Argentina. Pero al principio nadie se la quería comprar porque era cara. Hasta que aparecieron los aviadores británicos con un problemón: en altura, las plumas reventaban por la presión y arruinaban los mapas. La bolilla de Biro no perdía una sola gota. Le encargaron treinta mil de una y",
     "tema_id": "",
     "capitulo_serie": 14
+  },
+  {
+    "fecha": "2026-12-23",
+    "turno": 1,
+    "hora": "20:01",
+    "serie": "capitulos",
+    "titulo": "Lo que pagás en el monotributo (y lo que te llevás a cambio)",
+    "fuentes": [
+      "tema:mdc-2"
+    ],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18058051070816172"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "v0panPQbWDY"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "2325595908015127"
+      }
+    },
+    "guion": "Capítulo dos: ¿sabías que tu cuota del monotributo no es solo impuesto? Tiene tres partes: el impuesto, tu jubilación y tu obra social. O sea, con la misma cuota sumás años para jubilarte y tenés cobertura de salud. En pantalla tenés lo que paga la categoría más baja y la más alta. Cambia en febrero y agosto. Si además sos empleado, la jubilación y la obra social ya te las cubre tu empleador: solo",
+    "tema_id": "mdc-2"
   }
 ]
