@@ -4295,5 +4295,42 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-23",
+    "turno": 2,
+    "serie": "historias",
+    "titulo": "La birome y los 30 mil aviones",
+    "escenas": [
+      {
+        "escena": "Hasta que aparecieron los aviadores británicos con un problemón: en altura, las plumas reventaban por la presión y arruinaban los mapas.",
+        "busqueda": [
+          "ink spilling on paper",
+          "hands holding flight map"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Fijate cómo cambia todo: tu producto vale por el tamaño del quilombo que le resolvés al otro.",
+        "busqueda": [
+          "two business partners handshake",
+          "confident person walking"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El viernes te cuento la historia del argentino que rechazó quinientos millones. Seguinos.",
+        "busqueda": [
+          "Buenos Aires street",
+          "hand holding phone"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "dibujito de avión de la segunda guerra",
+      "foto histórica de Ladislao Biro con su patente"
+    ]
   }
 ]
