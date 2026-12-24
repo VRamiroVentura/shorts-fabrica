@@ -1,5 +1,5 @@
 {
-  "proximo_id": 59,
+  "proximo_id": 60,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "después: 1030 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 1012 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -88,7 +88,7 @@
       "aplica_el": "2026-11-02",
       "aplicada_el": "2026-11-02",
       "como": "automática (sin respuesta)",
-      "balance": "antes 141 vistas promedio (1 videos) → después 569 (3 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 570 (3 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -124,7 +124,7 @@
       "aplica_el": "2026-11-04",
       "aplicada_el": "2026-11-04",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1733 vistas promedio (1 videos) → después 3301 (6 videos): mejoró"
+      "balance": "después: 3301 vistas promedio (6 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "cambiar_horario",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 952 (9 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 1012 (10 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 2641 (5 videos): mejoró"
+      "balance": "antes 123 vistas promedio (3 videos) → después 2642 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1859 vistas promedio (2 videos) → después 823 (8 videos): empeoró"
+      "balance": "antes 1985 vistas promedio (1 videos) → después 904 (9 videos): empeoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -309,7 +309,7 @@
       "aplica_el": "2026-11-13",
       "aplicada_el": "2026-11-13",
       "como": "automática (sin respuesta)",
-      "balance": "antes 937 vistas promedio (2 videos) → después 876 (2 videos): quedó igual"
+      "balance": "antes 937 vistas promedio (2 videos) → después 877 (2 videos): quedó igual"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -555,7 +555,7 @@
       "aplica_el": "2026-11-28",
       "aplicada_el": "2026-11-28",
       "como": "automática (sin respuesta)",
-      "balance": "antes 141 vistas promedio (1 videos) → después 569 (3 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 570 (3 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -727,7 +727,7 @@
       "aplica_el": "2026-12-08",
       "aplicada_el": "2026-12-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 897 vistas promedio (5 videos) → después 206 (1 videos): empeoró"
+      "balance": "antes 897 vistas promedio (5 videos) → después 177 (2 videos): empeoró"
     },
     {
       "tipo": "deshacer_cambio",
@@ -795,7 +795,7 @@
       "aplica_el": "2026-12-14",
       "aplicada_el": "2026-12-14",
       "como": "automática (sin respuesta)",
-      "balance": "antes 846 vistas promedio (4 videos) → después 1381 (1 videos): mejoró"
+      "balance": "antes 550 vistas promedio (3 videos) → después 1382 (1 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -932,7 +932,7 @@
       "aplica_el": "2026-12-21",
       "aplicada_el": "2026-12-21",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1005 vistas promedio (9 videos) → después 1263 (1 videos): mejoró"
+      "balance": "antes 914 vistas promedio (8 videos) → después 1407 (2 videos): mejoró"
     },
     {
       "tipo": "deshacer_cambio",
@@ -988,9 +988,12 @@
       "por_que": "«Plata y fútbol» rinde excelente con 1245 vistas promedio en sus 2 videos («El peor negocio de River» con 1250 y «Barcelona» con 1241), pero no genera comentarios ni compartidos. Aplicando hooks de debate futbolero podemos disparar la interacción.",
       "id": 57,
       "fecha": "2026-12-22",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-22",
-      "aplica_el": "2026-12-24"
+      "aplica_el": "2026-12-24",
+      "aplicada_el": "2026-12-24",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1005,6 +1008,19 @@
       "estado": "enviada",
       "enviada_el": "2026-12-23",
       "aplica_el": "2026-12-25"
+    },
+    {
+      "tipo": "deshacer_cambio",
+      "params": {
+        "id": 40
+      },
+      "titulo": "Deshacer enfoque de misterios en La Plata secreta",
+      "por_que": "El cambio #40 desplomó la serie de 897 vistas promedio (5 videos) a 177 vistas (2 videos), como el caso de 'Un chalet arriba de un edificio' con 146 vistas.",
+      "id": 59,
+      "fecha": "2026-12-24",
+      "estado": "enviada",
+      "enviada_el": "2026-12-24",
+      "aplica_el": "2026-12-26"
     }
   ]
 }
