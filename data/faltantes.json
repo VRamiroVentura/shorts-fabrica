@@ -4392,5 +4392,103 @@
     "material": [
       "clip de la camiseta del Barcelona en una vidriera"
     ]
+  },
+  {
+    "fecha": "2026-12-24",
+    "turno": 1,
+    "serie": "autor",
+    "titulo": "El error de Taleb con tus ahorros",
+    "escenas": [
+      {
+        "escena": "Poner noventa por ciento en algo seguro como el dólar billete.",
+        "busqueda": [
+          "us dollar bills safe",
+          "cash in safe box"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Y un diez por ciento en cosas de mucho riesgo.",
+        "busqueda": [
+          "hand holding crypto phone",
+          "trading screen charts"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Acá esto sería guardarte los billetes bien protegidos.",
+        "busqueda": [
+          "us dollar bills",
+          "hands counting dollars"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Y con unos pocos pesos probar un emprendimiento propio.",
+        "busqueda": [
+          "hands opening store shop",
+          "small business coffee"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Taleb avisa sobre las opciones supuestamente intermedias.",
+        "busqueda": [
+          "worried man look screen",
+          "receipt paper desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Ese fondo que promete ganar un poquito sin sobresaltos.",
+        "busqueda": [
+          "calculator on desk",
+          "laptop typing hands"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "A mí esto me parece impecable.",
+        "busqueda": [
+          "man drinking mate desk",
+          "mate gourd on table"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Acá lo moderado suele rendir poco y sufrir en las crisis.",
+        "busqueda": [
+          "Buenos Aires street",
+          "city traffic walking"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Con lo seguro dormís tranquilo.",
+        "busqueda": [
+          "hands holding cash safe",
+          "wallet with cash"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Y con la punta chica podés pegar un salto real.",
+        "busqueda": [
+          "smiling person cell phone",
+          "hand holding phone"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo a quien no sabe cómo armar sus ahorros.",
+        "busqueda": [
+          "hand holding phone chat",
+          "friends talking table"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
