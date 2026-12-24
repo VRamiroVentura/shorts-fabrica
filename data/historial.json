@@ -2356,5 +2356,29 @@
     },
     "guion": "Capítulo dos: ¿sabías que tu cuota del monotributo no es solo impuesto? Tiene tres partes: el impuesto, tu jubilación y tu obra social. O sea, con la misma cuota sumás años para jubilarte y tenés cobertura de salud. En pantalla tenés lo que paga la categoría más baja y la más alta. Cambia en febrero y agosto. Si además sos empleado, la jubilación y la obra social ya te las cubre tu empleador: solo",
     "tema_id": "mdc-2"
+  },
+  {
+    "fecha": "2026-12-24",
+    "turno": 2,
+    "hora": "14:25",
+    "serie": "plata_futbol",
+    "titulo": "El contrato de 555 millones de Messi",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "17888624478529458"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "NW4ElXoDxMM"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1544003504266223"
+      }
+    },
+    "guion": "Messi cobraba 380 mil euros por día en el Barcelona. En 2021 se filtró su contrato: 555 millones de euros en cuatro años. Casi la mitad se fue directo en impuestos. Y Leo generaba el triple de lo que cobraba. El quilombo no fue él: le inflaron el sueldo a cualquier suplente. Llegaron a gastar más de lo que entraba solo en salarios. Vino una crisis, bajaron ingresos y colapsaron de una. Si tus cost",
+    "tema_id": ""
   }
 ]

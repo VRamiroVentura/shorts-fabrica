@@ -4332,5 +4332,65 @@
       "dibujito de avión de la segunda guerra",
       "foto histórica de Ladislao Biro con su patente"
     ]
+  },
+  {
+    "fecha": "2026-12-24",
+    "turno": 2,
+    "serie": "plata_futbol",
+    "titulo": "El contrato de 555 millones de Messi",
+    "escenas": [
+      {
+        "escena": "Casi la mitad se fue directo en impuestos.",
+        "busqueda": [
+          "tax form documents",
+          "stamp on paper"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Y Leo generaba el triple de lo que cobraba.",
+        "busqueda": [
+          "soccer fans cheering stadium",
+          "store selling jerseys"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El quilombo no fue él: le inflaron el sueldo a cualquier suplente.",
+        "busqueda": [
+          "empty locker room",
+          "hands signing contract"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Vino una crisis, bajaron ingresos y colapsaron de una.",
+        "busqueda": [
+          "empty office dark",
+          "hands on head worried"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Si tus costos fijos se van al pasto, quiebra cualquiera.",
+        "busqueda": [
+          "person walking away street",
+          "closed office door"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandáselo a tu amigo hincha de Barcelona.",
+        "busqueda": [
+          "hand holding smartphone",
+          "texting on phone"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "clip de la camiseta del Barcelona en una vidriera"
+    ]
   }
 ]

@@ -1,32 +1,5 @@
 [
   {
-    "fecha": "2026-12-16",
-    "carpeta": "2026-12-16-t2",
-    "archivos": [
-      "2026-12-16-t2/video.mp4",
-      "2026-12-16-t2/thumb.jpg",
-      "2026-12-16-t2/placa01.jpg",
-      "2026-12-16-t2/placa02.jpg",
-      "2026-12-16-t2/placa03.jpg",
-      "2026-12-16-t2/placa04.jpg",
-      "2026-12-16-t2/placa05.jpg",
-      "2026-12-16-t2/placa06.jpg"
-    ]
-  },
-  {
-    "fecha": "2026-12-16",
-    "carpeta": "2026-12-16",
-    "archivos": [
-      "2026-12-16/video.mp4",
-      "2026-12-16/thumb.jpg",
-      "2026-12-16/placa01.jpg",
-      "2026-12-16/placa02.jpg",
-      "2026-12-16/placa03.jpg",
-      "2026-12-16/placa04.jpg",
-      "2026-12-16/placa05.jpg"
-    ]
-  },
-  {
     "fecha": "2026-12-17",
     "carpeta": "2026-12-17-t2",
     "archivos": [
@@ -234,6 +207,21 @@
       "2026-12-23/placa04.jpg",
       "2026-12-23/placa05.jpg",
       "2026-12-23/placa06.jpg"
+    ]
+  },
+  {
+    "fecha": "2026-12-24",
+    "carpeta": "2026-12-24-t2",
+    "archivos": [
+      "2026-12-24-t2/video.mp4",
+      "2026-12-24-t2/thumb.jpg",
+      "2026-12-24-t2/placa01.jpg",
+      "2026-12-24-t2/placa02.jpg",
+      "2026-12-24-t2/placa03.jpg",
+      "2026-12-24-t2/placa04.jpg",
+      "2026-12-24-t2/placa05.jpg",
+      "2026-12-24-t2/placa06.jpg",
+      "2026-12-24-t2/placa07.jpg"
     ]
   }
 ]
