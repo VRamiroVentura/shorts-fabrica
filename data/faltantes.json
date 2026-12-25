@@ -4575,5 +4575,55 @@
       "foto de la apertura de la piedra fundamental en 1982",
       "foto de las medallas fundacionales de La Plata"
     ]
+  },
+  {
+    "fecha": "2026-12-25",
+    "turno": 1,
+    "serie": "historias",
+    "titulo": "Rechazó a Yahoo y vendió en 6500M",
+    "escenas": [
+      {
+        "escena": "En dos mil uno armó su primera empresa de software.",
+        "busqueda": [
+          "hands typing keyboard",
+          "office desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Pace dijo que no y prefirió seguir laburando.",
+        "busqueda": [
+          "man thinking office",
+          "hands working notebook"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Años después creó Auth0 para resolver los inicios de sesión en aplicaciones.",
+        "busqueda": [
+          "login screen phone",
+          "hands holding phone"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "A veces vender rápido por calentura te hace perder el negocio de tu vida.",
+        "busqueda": [
+          "hands counting money",
+          "man smiling office"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mañana te cuento el negocio del pochoclo. Seguime.",
+        "busqueda": [
+          "popcorn cinema",
+          "movie theater seats"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]

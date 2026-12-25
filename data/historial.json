@@ -2429,5 +2429,30 @@
     "guion": "A tres metros bajo Plaza Moreno hay un cofre de plomo enterrado. Lo metieron ahí en 1882, el mismo día que fundaron La Plata. Metieron medallas de oro macizo, planos originales y monedas de la época. La orden de Dardo Rocha fue clarísima: abrirlo recién cien años después. Llegó 1982, cavaron con toda la pompa frente a una multitud y se armó un papelón. El agua de las napas se había filtrado adentr",
     "tema_id": "",
     "capitulo_serie": 8
+  },
+  {
+    "fecha": "2026-12-25",
+    "turno": 1,
+    "hora": "20:02",
+    "serie": "historias",
+    "titulo": "Rechazó a Yahoo y vendió en 6500M",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18624203479070219"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "cZDViVv1Sk8"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1626128839379851"
+      }
+    },
+    "guion": "El argentino Eugenio Pace rechazó una oferta millonaria de Yahoo porque querían matar su proyecto. En dos mil uno armó su primera empresa de software. Yahoo le ofreció millones, pero para cerrar el producto. Pace dijo que no y prefirió seguir laburando. Años después creó Auth0 para resolver los inicios de sesión en aplicaciones. En dos mil veintiuno Okta se la compró por seis mil quinientos millon",
+    "tema_id": "",
+    "capitulo_serie": 15
   }
 ]
