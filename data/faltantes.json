@@ -4490,5 +4490,90 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-25",
+    "turno": 2,
+    "serie": "laplata",
+    "titulo": "El cofre oculto de Plaza Moreno",
+    "escenas": [
+      {
+        "escena": "Lo metieron ahí en 1882, el mismo día que fundaron La Plata.",
+        "busqueda": [
+          "old documents on desk",
+          "vintage map"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "La orden de Dardo Rocha fue clarísima: abrirlo recién cien años después.",
+        "busqueda": [
+          "clock ticking",
+          "calendar turning pages"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Llegó 1982, cavaron con toda la pompa frente a una multitud y se armó un papelón.",
+        "busqueda": [
+          "construction worker digging",
+          "people gathered outdoors"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El agua de las napas se había filtrado adentro durante un siglo.",
+        "busqueda": [
+          "water dripping slowly",
+          "puddle on stone ground"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Los pergaminos históricos eran una pasta húmeda totalmente destruida.",
+        "busqueda": [
+          "wet paper ruined",
+          "hands inspecting ruined documents"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Lo único que zafó fueron las medallas y las monedas de metal.",
+        "busqueda": [
+          "hands cleaning coin",
+          "shiny gold coins"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Hoy descansa bajo la piedra fundamental de la plaza hasta el año 2082.",
+        "busqueda": [
+          "stone monument in plaza",
+          "people walking in park"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "¿Te sabías esta anécdota? Mandásela a tu amigo platense.",
+        "busqueda": [
+          "hand holding phone",
+          "hands typing text message"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "El martes te cuento de la cárcel de La Plata convertida en galería comercial. Seguime para no perdértela.",
+        "busqueda": [
+          "shopping mall interior",
+          "historic brick building facade"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "foto de la apertura de la piedra fundamental en 1982",
+      "foto de las medallas fundacionales de La Plata"
+    ]
   }
 ]
