@@ -1,5 +1,5 @@
 {
-  "proximo_id": 60,
+  "proximo_id": 62,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -16,7 +16,7 @@
       "aplica_el": "2026-10-29",
       "aplicada_el": "2026-10-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 156 vistas promedio (3 videos) → después 198 (6 videos): mejoró"
+      "balance": "antes 157 vistas promedio (3 videos) → después 198 (6 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "después: 1012 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 823 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1012 (10 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 823 (10 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 1157 (5 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 950 (4 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1985 vistas promedio (1 videos) → después 904 (9 videos): empeoró"
+      "balance": "después: 823 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "cambiar_horario",
@@ -795,7 +795,7 @@
       "aplica_el": "2026-12-14",
       "aplicada_el": "2026-12-14",
       "como": "automática (sin respuesta)",
-      "balance": "antes 550 vistas promedio (3 videos) → después 1382 (1 videos): mejoró"
+      "balance": "antes 550 vistas promedio (3 videos) → después 1383 (1 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -932,7 +932,7 @@
       "aplica_el": "2026-12-21",
       "aplicada_el": "2026-12-21",
       "como": "automática (sin respuesta)",
-      "balance": "antes 914 vistas promedio (8 videos) → después 1407 (2 videos): mejoró"
+      "balance": "antes 761 vistas promedio (7 videos) → después 969 (3 videos): mejoró"
     },
     {
       "tipo": "deshacer_cambio",
@@ -976,7 +976,7 @@
       "aplica_el": "2026-12-23",
       "aplicada_el": "2026-12-23",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 169 vistas promedio (2 videos) → después 143 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1005,9 +1005,12 @@
       "por_que": "«La plata en datos» funciona muy bien en alcance (906 vistas promedio, con picos de 1640 y 1448 vistas), pero tiene 0 guardados. Un cierre enfocado en resguardo de valor convertirá ese alcance en guardados.",
       "id": 58,
       "fecha": "2026-12-22",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-23",
-      "aplica_el": "2026-12-25"
+      "aplica_el": "2026-12-25",
+      "aplicada_el": "2026-12-25",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "deshacer_cambio",
@@ -1021,6 +1024,32 @@
       "estado": "enviada",
       "enviada_el": "2026-12-24",
       "aplica_el": "2026-12-26"
+    },
+    {
+      "tipo": "ajustar_prompt_serie",
+      "params": {
+        "serie": "monotributo",
+        "texto": "Empezá siempre el gancho mostrando una cifra en pesos que la persona está perdiendo o pagando de más sin saberlo. Explicá en dos pasos sencillos la causa del cobro o retención innecesaria de ARCA/banco. Cerrá con una indicación clara para revisar el recibo o la billetera virtual."
+      },
+      "titulo": "Impuestos sin vueltas: gancho con dinero cobrado de más por ARCA",
+      "por_que": "La serie Impuestos sin vueltas acumula 9 videos con un promedio muy bajo de 184 vistas y solo 1 guardado. En cambio, el balance muestra que los enfoques orientados al bolsillo directo mejoraron el rendimiento general de la cuenta. Enfocamos los ganchos en dinero retenido o cobrado de más.",
+      "id": 60,
+      "fecha": "2026-12-25",
+      "estado": "enviada",
+      "enviada_el": "2026-12-25",
+      "aplica_el": "2026-12-27"
+    },
+    {
+      "tipo": "ajustar_prompt_serie",
+      "params": {
+        "serie": "argentino_que",
+        "texto": "El gancho debe nombrar en los primeros 3 segundos la cifra exacta en millones de dólares generada o cobrada. Estructurá la historia destacando el momento exacto donde la idea local se convirtió en un negocio masivo. Cerrá preguntando si el espectador conocía este caso argentino."
+      },
+      "titulo": "El argentino que...: profundizar en cifras millonarias",
+      "por_que": "Es la serie con mejor rendimiento de la cuenta (2732 vistas promedio, 39 guardados). El cambio #4 demostró que hablar de cifras millonarias elevó el promedio de 1025 a 3301 vistas. Sus tres videos top superan las 2000 y 9000 vistas incluyendo números impactantes.",
+      "id": 61,
+      "fecha": "2026-12-25",
+      "estado": "pendiente"
     }
   ]
 }
