@@ -4691,5 +4691,103 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-26",
+    "turno": 1,
+    "serie": "autor",
+    "titulo": "El socio bipolar de la bolsa",
+    "escenas": [
+      {
+        "escena": "Imaginate que tenés un socio que todos los días te pone precio a tu parte del negocio.",
+        "busqueda": [
+          "two business partners shaking hands",
+          "handshake in office"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "A veces está re entusiasmado y te ofrece una fortuna.",
+        "busqueda": [
+          "happy businessman counting money",
+          "us dollar bills"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Pero al día siguiente se asusta y te quiere vender todo por dos mangos.",
+        "busqueda": [
+          "worried person looking at phone",
+          "stressed person at desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "En la bolsa argentina pasa lo mismo todos los días.",
+        "busqueda": [
+          "buenos aires stock exchange",
+          "financial district street"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Un día una empresa vale un monto y al otro, por un rumor, cae fuerte sin aviso.",
+        "busqueda": [
+          "falling stock chart",
+          "red downward graph"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El secreto que te tira Graham es no hacerle caso a sus locuras.",
+        "busqueda": [
+          "person ignoring phone",
+          "book reading close up"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El tipo está para servirte, no para aconsejarte.",
+        "busqueda": [
+          "calculator on desk",
+          "hands typing on laptop"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Si te vende barato porque está bajón, le comprás.",
+        "busqueda": [
+          "shopping cart in supermarket",
+          "hands holding wallet"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Y si te quiere pagar una locura, le vendés y listo.",
+        "busqueda": [
+          "hand receiving cash",
+          "exchange of money"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El problema es cuando te agarrás el pánico y salís corriendo atrás de sus emociones.",
+        "busqueda": [
+          "people running in street",
+          "crowd panicking"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Guardalo para la próxima vez que veas todo rojo en tu comitente.",
+        "busqueda": [
+          "saving money in piggy bank",
+          "phone screen with portfolio"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
