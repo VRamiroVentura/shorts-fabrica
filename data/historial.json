@@ -2482,5 +2482,30 @@
     "guion": "El pochoclo del cine se vende a un valor muy por encima de lo que cuesta prepararlo. Los cines casi no ganan plata vendiendo entradas: la mayor parte va para las productoras. Con lo que les queda, apenas cubren el alquiler y los costos del lugar. Pero en el mostrador del lobby, el negocio cambia completamente. Hacer un balde gigante cuesta casi nada: maíz, un chorro de aceite y sal. Te lo cobran a",
     "tema_id": "",
     "capitulo_serie": 16
+  },
+  {
+    "fecha": "2026-12-26",
+    "turno": 1,
+    "hora": "20:07",
+    "serie": "argentino_que",
+    "titulo": "Rechazó 300 millones",
+    "fuentes": [],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18420078580088128"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "Rd7dHQR-DJM"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1045216718639756"
+      }
+    },
+    "guion": "Trescientos millones de dólares sobre la mesa y dijo que no. Hablo de David Vélez, el creador de Nubank. Cuando apenas arrancaba, un gigante financiero quiso comprarle todo. Le tiraron esa cifra para quedarse con el banco digital cuando no era nadie. Pero él sabía que el negocio recién empezaba a caminar. Dijo que no, siguió laburando y apostó todo a su idea. Hoy esa empresa vale muchísimo más que",
+    "tema_id": "",
+    "capitulo_serie": 9
   }
 ]
