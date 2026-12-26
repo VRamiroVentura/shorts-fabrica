@@ -2454,5 +2454,33 @@
     "guion": "El argentino Eugenio Pace rechazó una oferta millonaria de Yahoo porque querían matar su proyecto. En dos mil uno armó su primera empresa de software. Yahoo le ofreció millones, pero para cerrar el producto. Pace dijo que no y prefirió seguir laburando. Años después creó Auth0 para resolver los inicios de sesión en aplicaciones. En dos mil veintiuno Okta se la compró por seis mil quinientos millon",
     "tema_id": "",
     "capitulo_serie": 15
+  },
+  {
+    "fecha": "2026-12-26",
+    "turno": 2,
+    "hora": "14:01",
+    "serie": "historias",
+    "titulo": "El negocio oculto del pochoclo",
+    "fuentes": [
+      "xoK4P5Nk62w",
+      "4KNtxkKzb8Y"
+    ],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18124102129803022"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "OmIhltaW1WY"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1887936649064477"
+      }
+    },
+    "guion": "El pochoclo del cine se vende a un valor muy por encima de lo que cuesta prepararlo. Los cines casi no ganan plata vendiendo entradas: la mayor parte va para las productoras. Con lo que les queda, apenas cubren el alquiler y los costos del lugar. Pero en el mostrador del lobby, el negocio cambia completamente. Hacer un balde gigante cuesta casi nada: maíz, un chorro de aceite y sal. Te lo cobran a",
+    "tema_id": "",
+    "capitulo_serie": 16
   }
 ]

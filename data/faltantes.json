@@ -4625,5 +4625,71 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-26",
+    "turno": 2,
+    "serie": "historias",
+    "titulo": "El negocio oculto del pochoclo",
+    "escenas": [
+      {
+        "escena": "Los cines casi no ganan plata vendiendo entradas: la mayor parte va para las productoras.",
+        "busqueda": [
+          "cinema tickets booth",
+          "movie theater entrance"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Con lo que les queda, apenas cubren el alquiler y los costos del lugar.",
+        "busqueda": [
+          "paying bills calculator",
+          "hands counting bills"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Pero en el mostrador del lobby, el negocio cambia completamente.",
+        "busqueda": [
+          "concession stand cinema",
+          "popcorn pouring"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Hacer un balde gigante cuesta casi nada: maíz, un chorro de aceite y sal.",
+        "busqueda": [
+          "corn kernels bowl",
+          "cooking popcorn pan"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Te lo cobran a un precio altísimo y esa ganancia queda entera en la sala.",
+        "busqueda": [
+          "card payment terminal",
+          "hands paying with card"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "En la práctica, las salas son restaurantes que proyectan películas para vender comida.",
+        "busqueda": [
+          "crowd buying snacks",
+          "eating snacks cinema"
+        ],
+        "se_uso": "un clip de relleno"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que no puede ir sin el combo gigante. Seguime que mañana va otro.",
+        "busqueda": [
+          "fast food counter",
+          "walking street city"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
