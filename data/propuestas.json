@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "después: 823 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 824 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 153 vistas promedio (2 videos) → después 2054 (5 videos): mejoró"
+      "balance": "antes 153 vistas promedio (2 videos) → después 1741 (6 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 823 (10 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 824 (10 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 123 vistas promedio (3 videos) → después 2642 (5 videos): mejoró"
+      "balance": "antes 104 vistas promedio (2 videos) → después 2642 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "después: 823 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 824 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "cambiar_horario",
@@ -345,7 +345,7 @@
       "aplica_el": "2026-11-16",
       "aplicada_el": "2026-11-16",
       "como": "automática (sin respuesta)",
-      "balance": "antes 774 vistas promedio (3 videos) → después 1039 (4 videos): mejoró"
+      "balance": "antes 774 vistas promedio (3 videos) → después 1040 (4 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -722,12 +722,14 @@
       "por_que": "La Plata secreta promedia 897 vistas, pero sus mejores videos son 'El mito de Disney' (1424 vistas) y 'La casa de Le Corbusier' (1106 vistas). Los videos de datos institucionales caen por debajo de las mil vistas.",
       "id": 40,
       "fecha": "2026-12-05",
-      "estado": "aplicada",
+      "estado": "deshecha",
       "enviada_el": "2026-12-06",
       "aplica_el": "2026-12-08",
       "aplicada_el": "2026-12-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 897 vistas promedio (5 videos) → después 177 (2 videos): empeoró"
+      "balance": "antes 897 vistas promedio (5 videos) → después 177 (2 videos): empeoró",
+      "deshecha_el": "2026-12-26",
+      "por": "#59"
     },
     {
       "tipo": "deshacer_cambio",
@@ -932,7 +934,7 @@
       "aplica_el": "2026-12-21",
       "aplicada_el": "2026-12-21",
       "como": "automática (sin respuesta)",
-      "balance": "antes 761 vistas promedio (7 videos) → después 969 (3 videos): mejoró"
+      "balance": "antes 761 vistas promedio (7 videos) → después 971 (3 videos): mejoró"
     },
     {
       "tipo": "deshacer_cambio",
@@ -976,7 +978,7 @@
       "aplica_el": "2026-12-23",
       "aplicada_el": "2026-12-23",
       "como": "automática (sin respuesta)",
-      "balance": "antes 169 vistas promedio (2 videos) → después 143 (1 videos): empeoró"
+      "balance": "antes 170 vistas promedio (2 videos) → después 145 (1 videos): quedó igual"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -993,7 +995,7 @@
       "aplica_el": "2026-12-24",
       "aplicada_el": "2026-12-24",
       "como": "automática (sin respuesta)",
-      "balance": "todavía sin videos de 2 días o más para medir"
+      "balance": "antes 1247 vistas promedio (2 videos) → después 170 (1 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1021,9 +1023,11 @@
       "por_que": "El cambio #40 desplomó la serie de 897 vistas promedio (5 videos) a 177 vistas (2 videos), como el caso de 'Un chalet arriba de un edificio' con 146 vistas.",
       "id": 59,
       "fecha": "2026-12-24",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-24",
-      "aplica_el": "2026-12-26"
+      "aplica_el": "2026-12-26",
+      "aplicada_el": "2026-12-26",
+      "como": "automática (sin respuesta)"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1049,7 +1053,9 @@
       "por_que": "Es la serie con mejor rendimiento de la cuenta (2732 vistas promedio, 39 guardados). El cambio #4 demostró que hablar de cifras millonarias elevó el promedio de 1025 a 3301 vistas. Sus tres videos top superan las 2000 y 9000 vistas incluyendo números impactantes.",
       "id": 61,
       "fecha": "2026-12-25",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-26",
+      "aplica_el": "2026-12-28"
     }
   ]
 }
