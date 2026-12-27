@@ -4826,5 +4826,87 @@
       "clip de la camiseta de Boca",
       "foto de Jan Hurtado"
     ]
+  },
+  {
+    "fecha": "2026-12-27",
+    "turno": 1,
+    "serie": "autor",
+    "titulo": "La regla de plata de Babilonia",
+    "escenas": [
+      {
+        "escena": "Es el consejo más famoso del hombre más rico de Babilonia.",
+        "busqueda": [
+          "old book pages",
+          "reading a book"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "¿Suena fácil? Intentá hacerlo este mes con la inflación que hay.",
+        "busqueda": [
+          "person looking stressed at bills",
+          "calculator on desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Cobrás el sueldo, pagás el alquiler y las expensas, y no te queda un peso.",
+        "busqueda": [
+          "empty wallet",
+          "paying bills"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Acá estoy de acuerdo con Clason pero con una trampa.",
+        "busqueda": [
+          "thinking person",
+          "hand on chin"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "No esperes a que sobre plata a fin de mes porque nunca sobra.",
+        "busqueda": [
+          "empty plate",
+          "calendar days"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Tenés que apartar ese diez por ciento apenas te entra la guita.",
+        "busqueda": [
+          "transferring money app",
+          "phone banking"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Vivido con el noventa por ciento restante, duélale a quien le duela.",
+        "busqueda": [
+          "shopping at supermarket",
+          "buying groceries"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Lo que importa no es cuánto ganás, sino cuánto retenés.",
+        "busqueda": [
+          "piggy bank",
+          "saving coins"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Mandá este video a ese amigo que llega siempre ahoracado a fin de mes.",
+        "busqueda": [
+          "sharing phone screen",
+          "friends talking"
+        ],
+        "se_uso": "un clip aproximado"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
