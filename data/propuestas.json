@@ -1,5 +1,5 @@
 {
-  "proximo_id": 62,
+  "proximo_id": 64,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -35,7 +35,7 @@
       "aplica_el": "2026-10-30",
       "aplicada_el": "2026-10-30",
       "como": "automática (sin respuesta)",
-      "balance": "antes 93 vistas promedio (2 videos) → después 256 (7 videos): mejoró"
+      "balance": "antes 93 vistas promedio (2 videos) → después 406 (8 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "después: 824 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 865 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 824 (10 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 865 (10 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 950 (4 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 917 (3 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "después: 824 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 865 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "cambiar_horario",
@@ -477,7 +477,7 @@
       "aplica_el": "2026-11-24",
       "aplicada_el": "2026-11-24",
       "como": "automática (sin respuesta)",
-      "balance": "antes 151 vistas promedio (5 videos) → después 306 (4 videos): mejoró"
+      "balance": "antes 151 vistas promedio (5 videos) → después 536 (5 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -934,7 +934,7 @@
       "aplica_el": "2026-12-21",
       "aplicada_el": "2026-12-21",
       "como": "automática (sin respuesta)",
-      "balance": "antes 761 vistas promedio (7 videos) → después 971 (3 videos): mejoró"
+      "balance": "antes 713 vistas promedio (6 videos) → después 1094 (4 videos): mejoró"
     },
     {
       "tipo": "deshacer_cambio",
@@ -978,7 +978,7 @@
       "aplica_el": "2026-12-23",
       "aplicada_el": "2026-12-23",
       "como": "automática (sin respuesta)",
-      "balance": "antes 170 vistas promedio (2 videos) → después 145 (1 videos): quedó igual"
+      "balance": "antes 170 vistas promedio (2 videos) → después 146 (1 videos): quedó igual"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1039,9 +1039,12 @@
       "por_que": "La serie Impuestos sin vueltas acumula 9 videos con un promedio muy bajo de 184 vistas y solo 1 guardado. En cambio, el balance muestra que los enfoques orientados al bolsillo directo mejoraron el rendimiento general de la cuenta. Enfocamos los ganchos en dinero retenido o cobrado de más.",
       "id": 60,
       "fecha": "2026-12-25",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-25",
-      "aplica_el": "2026-12-27"
+      "aplica_el": "2026-12-27",
+      "aplicada_el": "2026-12-27",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1056,6 +1059,31 @@
       "estado": "enviada",
       "enviada_el": "2026-12-26",
       "aplica_el": "2026-12-28"
+    },
+    {
+      "tipo": "deshacer_cambio",
+      "params": {
+        "id": 29
+      },
+      "titulo": "Deshacer ganchos con cifras exactas en «Esto pasó de verdad»",
+      "por_que": "El cambio #29 hizo caer el rendimiento de la serie de 874 vistas promedio a solo 149 vistas tras 2 videos publicados.",
+      "id": 62,
+      "fecha": "2026-12-27",
+      "estado": "enviada",
+      "enviada_el": "2026-12-27",
+      "aplica_el": "2026-12-29"
+    },
+    {
+      "tipo": "ajustar_prompt_serie",
+      "params": {
+        "serie": "autor",
+        "texto": "Empezá con una regla práctica o dilema de dinero cotidiano del argentino antes de nombrar al autor. Explicá el concepto en 30 segundos con un ejemplo de compra o ahorro real y cerrá preguntando si aplican esa regla."
+      },
+      "titulo": "Enfocar «La idea de...» en dilemas cotidianos del bolsillo",
+      "por_que": "El video de Taleb («El truco del cisne negro») logró 1315 vistas y 11 guardados al bajar un concepto a tierra, mientras que los videos teóricos no superaron las 200 vistas.",
+      "id": 63,
+      "fecha": "2026-12-27",
+      "estado": "pendiente"
     }
   ]
 }

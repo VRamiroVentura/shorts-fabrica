@@ -1,70 +1,75 @@
 {
-  "fecha": "2026-12-20",
+  "fecha": "2026-12-27",
   "items": [
     {
-      "fecha": "2026-12-13",
+      "fecha": "2026-12-20",
       "turno": 2,
-      "titulo": "¿Por qué no franquician si explota?"
+      "titulo": "El peor negocio del Barcelona"
     },
     {
-      "fecha": "2026-12-13",
+      "fecha": "2026-12-20",
       "turno": 1,
-      "titulo": "La quiebra de 600 mil millones"
+      "titulo": "Rechazó 100 millones y ganó el doble"
     },
     {
-      "fecha": "2026-12-14",
+      "fecha": "2026-12-21",
       "turno": 2,
-      "titulo": "El negocio de romper teles"
+      "titulo": "El truco logístico de Mercado Libre"
     },
     {
-      "fecha": "2026-12-14",
+      "fecha": "2026-12-21",
       "turno": 1,
-      "titulo": "Los primeros mil dólares"
+      "titulo": "La regla de Buffett para no perder plata"
     },
     {
-      "fecha": "2026-12-15",
-      "turno": 1,
-      "titulo": "¿Cuotas o al contado?"
-    },
-    {
-      "fecha": "2026-12-15",
+      "fecha": "2026-12-22",
       "turno": 2,
-      "titulo": "Inflación: Argentina vs la región"
+      "titulo": "Un chalet arriba de un edificio"
     },
     {
-      "fecha": "2026-12-16",
+      "fecha": "2026-12-22",
       "turno": 1,
-      "titulo": "¿Qué es el monotributo? Lo primero que tenés que saber"
+      "titulo": "Rechazó millones de dólares por Cuevana"
     },
     {
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-23",
       "turno": 2,
-      "titulo": "El peor negocio de River"
+      "titulo": "La birome y los 30 mil aviones"
     },
     {
-      "fecha": "2026-12-17",
+      "fecha": "2026-12-23",
       "turno": 1,
-      "titulo": "El filtro de Buffett para no tirar guita"
+      "titulo": "Lo que pagás en el monotributo (y lo que te llevás a cambio)"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-24",
       "turno": 2,
-      "titulo": "El tren oculto de La Plata"
+      "titulo": "El contrato de 555 millones de Messi"
     },
     {
-      "fecha": "2026-12-18",
+      "fecha": "2026-12-24",
       "turno": 1,
-      "titulo": "Red Lobster: la quiebra por camarones"
+      "titulo": "El error de Taleb con tus ahorros"
     },
     {
-      "fecha": "2026-12-19",
+      "fecha": "2026-12-25",
       "turno": 2,
-      "titulo": "¿Conviene comprar un auto usado?"
+      "titulo": "El cofre oculto de Plaza Moreno"
     },
     {
-      "fecha": "2026-12-19",
+      "fecha": "2026-12-25",
       "turno": 1,
-      "titulo": "De La Plata a Wall Street: USD 2000M"
+      "titulo": "Rechazó a Yahoo y vendió en 6500M"
+    },
+    {
+      "fecha": "2026-12-26",
+      "turno": 2,
+      "titulo": "El negocio oculto del pochoclo"
+    },
+    {
+      "fecha": "2026-12-26",
+      "turno": 1,
+      "titulo": "Rechazó 300 millones"
     }
   ]
 }
