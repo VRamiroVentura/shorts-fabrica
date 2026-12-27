@@ -4830,83 +4830,47 @@
   {
     "fecha": "2026-12-27",
     "turno": 1,
-    "serie": "autor",
-    "titulo": "La regla de plata de Babilonia",
+    "serie": "historias",
+    "titulo": "El error de los 50 millones",
     "escenas": [
       {
-        "escena": "Es el consejo más famoso del hombre más rico de Babilonia.",
+        "escena": "Fue en el año dos mil. Netflix perdía guita y fue a ver al CEO del gigante del video.",
         "busqueda": [
-          "old book pages",
-          "reading a book"
+          "business meeting",
+          "handshake"
         ],
-        "se_uso": "un clip aproximado"
+        "se_uso": "un clip repetido"
       },
       {
-        "escena": "¿Suena fácil? Intentá hacerlo este mes con la inflación que hay.",
+        "escena": "Blockbuster tenía miles de locales. El tipo se les rio en la cara: no vio venir el streaming.",
         "busqueda": [
-          "person looking stressed at bills",
-          "calculator on desk"
+          "man laughing",
+          "corporate office building"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Si el mercado cambia y vos te quedás cómodo, te pasan por arriba. Posta.",
+        "busqueda": [
+          "earth spinning",
+          "person thinking"
         ],
         "se_uso": "una pieza animada"
       },
       {
-        "escena": "Cobrás el sueldo, pagás el alquiler y las expensas, y no te queda un peso.",
+        "escena": "Mañana te cuento la historia de un argentino que vendió una web por quinientos cuarenta millones. Seguinos.",
         "busqueda": [
-          "empty wallet",
-          "paying bills"
+          "buenos aires city view",
+          "obelisco"
         ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Acá estoy de acuerdo con Clason pero con una trampa.",
-        "busqueda": [
-          "thinking person",
-          "hand on chin"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "No esperes a que sobre plata a fin de mes porque nunca sobra.",
-        "busqueda": [
-          "empty plate",
-          "calendar days"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Tenés que apartar ese diez por ciento apenas te entra la guita.",
-        "busqueda": [
-          "transferring money app",
-          "phone banking"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Vivido con el noventa por ciento restante, duélale a quien le duela.",
-        "busqueda": [
-          "shopping at supermarket",
-          "buying groceries"
-        ],
-        "se_uso": "una pieza animada"
-      },
-      {
-        "escena": "Lo que importa no es cuánto ganás, sino cuánto retenés.",
-        "busqueda": [
-          "piggy bank",
-          "saving coins"
-        ],
-        "se_uso": "un clip aproximado"
-      },
-      {
-        "escena": "Mandá este video a ese amigo que llega siempre ahoracado a fin de mes.",
-        "busqueda": [
-          "sharing phone screen",
-          "friends talking"
-        ],
-        "se_uso": "un clip aproximado"
+        "se_uso": "un clip repetido"
       }
     ],
     "dibujitos": [],
-    "material": []
+    "material": [
+      "Logo antiguo de Netflix",
+      "Fotos de locales de Blockbuster cerrados",
+      "Sobre rojo de Netflix"
+    ]
   }
 ]
