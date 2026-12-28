@@ -1,27 +1,6 @@
 {
-  "fecha": "2026-12-21",
+  "fecha": "2026-12-28",
   "series": {
-    "laplata": {
-      "posts": 2,
-      "vistas": 1185,
-      "guardados": 1,
-      "compartidos": 0,
-      "comentarios": 0
-    },
-    "estafas": {
-      "posts": 2,
-      "vistas": 1371,
-      "guardados": 2,
-      "compartidos": 0,
-      "comentarios": 0
-    },
-    "monotributo": {
-      "posts": 2,
-      "vistas": 348,
-      "guardados": 0,
-      "compartidos": 0,
-      "comentarios": 0
-    },
     "paso_de_verdad": {
       "posts": 2,
       "vistas": 298,
@@ -30,59 +9,80 @@
       "comentarios": 0
     },
     "argentino_que": {
-      "posts": 4,
-      "vistas": 4148,
+      "posts": 5,
+      "vistas": 5437,
       "guardados": 4,
       "compartidos": 1,
       "comentarios": 2
     },
     "negocios_virales": {
       "posts": 4,
-      "vistas": 2010,
+      "vistas": 2014,
       "guardados": 2,
       "compartidos": 0,
       "comentarios": 0
     },
     "historias": {
-      "posts": 8,
-      "vistas": 5344,
-      "guardados": 2,
-      "compartidos": 1,
+      "posts": 13,
+      "vistas": 10318,
+      "guardados": 5,
+      "compartidos": 4,
       "comentarios": 0
     },
     "autor": {
-      "posts": 6,
-      "vistas": 2157,
+      "posts": 8,
+      "vistas": 2611,
       "guardados": 15,
       "compartidos": 2,
       "comentarios": 0
     },
     "plata_diaria": {
       "posts": 2,
-      "vistas": 937,
+      "vistas": 938,
       "guardados": 0,
       "compartidos": 0,
       "comentarios": 0
     },
     "capitulos": {
-      "posts": 2,
-      "vistas": 321,
+      "posts": 3,
+      "vistas": 488,
       "guardados": 0,
       "compartidos": 1,
       "comentarios": 0
     },
     "datos": {
       "posts": 2,
-      "vistas": 1752,
+      "vistas": 1754,
       "guardados": 0,
       "compartidos": 3,
       "comentarios": 1
     },
+    "estafas": {
+      "posts": 1,
+      "vistas": 1236,
+      "guardados": 2,
+      "compartidos": 0,
+      "comentarios": 0
+    },
+    "monotributo": {
+      "posts": 1,
+      "vistas": 173,
+      "guardados": 0,
+      "compartidos": 0,
+      "comentarios": 0
+    },
     "plata_futbol": {
-      "posts": 2,
-      "vistas": 2484,
+      "posts": 4,
+      "vistas": 3042,
       "guardados": 2,
       "compartidos": 2,
+      "comentarios": 1
+    },
+    "laplata": {
+      "posts": 3,
+      "vistas": 1759,
+      "guardados": 5,
+      "compartidos": 0,
       "comentarios": 0
     }
   }

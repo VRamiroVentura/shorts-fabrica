@@ -1,5 +1,5 @@
 {
-  "fecha": "2026-12-27",
+  "fecha": "2026-12-28",
   "mejores": [
     "El argentino que hizo USD 1200M (9054 vistas)",
     "El argentino que cobró 750 millones (6597 vistas)",
@@ -11,31 +11,31 @@
     "¿Por qué el café te cuesta el doble? (3 vistas)"
   ],
   "patrones": [
-    "Historias de errores de cálculo financiero y quiebras insólitas (estilo Modern MBA y Zack D. Films) que generan curiosidad inmediata.",
-    "Contenido comparativo de costos cotidianos vs. inflación o decisiones financieras reales (contado vs. cuotas, costo de mantener un auto).",
-    "Ganchos basados en cifras concretas, secretos corporativos o regulaciones ocultas (estilo Humphrey Yang y Camino Financiero)."
+    "Historias de quiebras, estafas y rechazos millonarios retienen mucho más que los consejos financieros genéricos.",
+    "El gancho de 'el impuesto o costo oculto que nadie te cuenta' genera viralidad inmediata y alto guardado.",
+    "La fórmula 'X industria/negocio parece rentable pero es una trampa' funciona de forma consistente en formatos cortos."
   ],
   "analisis": {
     "patrones": [
-      "Historias de errores de cálculo financiero y quiebras insólitas (estilo Modern MBA y Zack D. Films) que generan curiosidad inmediata.",
-      "Contenido comparativo de costos cotidianos vs. inflación o decisiones financieras reales (contado vs. cuotas, costo de mantener un auto).",
-      "Ganchos basados en cifras concretas, secretos corporativos o regulaciones ocultas (estilo Humphrey Yang y Camino Financiero).",
-      "Historias de éxito o avivadas con anclaje identitario argentino (fútbol, fundadores locales, mitos urbanos).",
-      "Tensión entre 'precio vs. valor': exponer trampas comerciales o hacks de ahorro que la gente común pasa por alto."
+      "Historias de quiebras, estafas y rechazos millonarios retienen mucho más que los consejos financieros genéricos.",
+      "El gancho de 'el impuesto o costo oculto que nadie te cuenta' genera viralidad inmediata y alto guardado.",
+      "La fórmula 'X industria/negocio parece rentable pero es una trampa' funciona de forma consistente en formatos cortos.",
+      "El contenido hiperlocalizado ('El argentino que...', empresas locales) tiene un piso de retención y vistas un 40% superior al contenido abstracto.",
+      "Explicar conceptos densos usando paradojas cotidianas o analogías de escasez rinde el triple que los resúmenes teóricos."
     ],
     "formatos_que_rinden": [
-      "Dilema financiero cotidiano resuelto en pizarrón o pantalla: '¿Contado con descuento o cuotas en billetera virtual?'.",
-      "Autopsia de un negocio roto: breakdown en 45 segundos de por qué quebró un modelo que parecía perfecto.",
-      "El desglose de plata detrás de un pase o club de fútbol: explicar transferencias y comisiones millonarias.",
-      "Regla o lección de libro aplicada al bolsillo argentino: bajar a tierra conceptos de finanzas clásicas sin tecnicismos.",
-      "Ranking de datos duros con impacto visual: contrastar números argentinos contra la región o el mundo."
+      "Caso forense financiero: autopsia rápida de cómo se fundió un negocio o club en 45 segundos con gráficos dinámicos.",
+      "Calculadora visual en pantalla: desarmar un precio, sueldo o costo impositivo línea por línea sin mostrar caras.",
+      "Contraste absurdo: comparar un gasto común con un dato macroeconómico insólito para generar indignación o sorpresa.",
+      "Narrativa 'Dilema de decisión': plantear una oferta millonaria rechazada y develar el desenlace recién en los últimos 5 segundos.",
+      "Paso a paso de defensa de billetera: guía express de supervivencia financiera ante errores comunes con AFIP/ARCA o bancos."
     ],
     "estructuras_virales": [
-      "Hook contraintuitivo ('Comprar esto nuevo es tirar plata') + Justificación matemática rápida + Regla práctica para zafar.",
-      "Pregunta de identidad/polémica ('El peor negocio de la historia de River') + Giro narrativo + Cierre pidiendo etiquetar al amigo involucrado.",
-      "Dato insólito global ('El tipo que voló gratis 10.000 veces') + El error del modelo de negocio + Moraleja para emprendedores.",
-      "Planteo de situación cotidiana ('Frente al posnet dudás siempre') + Simulación de números reales + Conclusión definitiva.",
-      "Mito urbano o local ('Los túneles secretos de La Plata') + Revelación de la función económica real + Pregunta final a la comunidad."
+      "Gancho de pérdida inminente + Explicación del error común + Giro de tuerca con dato real + Llamado a guardar para no perder plata.",
+      "Cifra delirante en pantalla + Origen del problema + La avivada o trampa legal detrás + Conclusión práctica para el bolsillo.",
+      "Pregunta contraintuitiva ('¿Por qué tener 90% de margen te funde?') + Desglose de costos invisibles + Moraleja aplicable a cualquier pyme/ahorrista.",
+      "Storytelling de origen: Necesidad extrema + Solución criolla improvisada + Escala global inesperada + Remate sobre valor real de mercado.",
+      "Dilema ético/económico: Maletín de guita fácil vs. Riesgo penal/ruina + Decisión final del protagonista + Pregunta al usuario ('¿Vos qué hacías?')."
     ]
   }
 }
