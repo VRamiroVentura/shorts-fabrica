@@ -1056,9 +1056,12 @@
       "por_que": "Es la serie con mejor rendimiento de la cuenta (2732 vistas promedio, 39 guardados). El cambio #4 demostró que hablar de cifras millonarias elevó el promedio de 1025 a 3301 vistas. Sus tres videos top superan las 2000 y 9000 vistas incluyendo números impactantes.",
       "id": 61,
       "fecha": "2026-12-25",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-26",
-      "aplica_el": "2026-12-28"
+      "aplica_el": "2026-12-28",
+      "aplicada_el": "2026-12-28",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "deshacer_cambio",
@@ -1095,7 +1098,9 @@
       "por_que": "Los videos de «La Plata secreta» sobre misterios y túneles (el mito de Disney con 1424 vistas, Plaza Moreno con 1401 y Le Corbusier con 1106) superaron ampliamente a las curiosidades menores como el tren o el chalet (148 a 210 vistas).",
       "id": 64,
       "fecha": "2026-12-28",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-28",
+      "aplica_el": "2026-12-30"
     }
   ]
 }
