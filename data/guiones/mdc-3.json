@@ -1,0 +1,217 @@
+{
+  "id": "mdc-3",
+  "titulo": "¿Te conviene el monotributo?",
+  "estado": "para revisar",
+  "actualizado": "2026-12-28 20:15",
+  "_ayuda": "Podés corregir el texto de cada escena (texto_voz = lo que dice la voz; texto_pantalla = lo que se lee). Respetá las comillas y las comas. O usá el workflow «Corregir guion» y escribí los cambios.",
+  "contenido": {
+    "titulo": "¿Te conviene el monotributo?",
+    "descripcion": "Si estás por arrancar a laburar por tu cuenta, esta duda te va a saltar al toque. No a todos les sirve lo mismo. Te cuento cómo funciona para que no te metas a ciegas.",
+    "hashtags": [
+      "#argentina",
+      "#monotributo",
+      "#finanzaspersonales",
+      "#economia",
+      "#plata"
+    ],
+    "miniatura": {
+      "linea1": "¿CONVIENE EL",
+      "linea2": "MONOTRIBUTO?",
+      "emoji": "⚖️",
+      "prompt": "Cute accountant character holding a scale with coins on one side and bills on the other, cartoon style"
+    },
+    "escenas": [
+      {
+        "texto_voz": "Setecientas dieciséis mil lucas por producto: si vendés más caro que eso, el monotributo te queda chico de entrada.",
+        "texto_pantalla": "PRECIO MÁXIMO UNITARIO",
+        "emoji": "🏷️",
+        "prompt": "Price tag with warning badge, cartoon style",
+        "broll": [
+          "retail store counter",
+          "calculator on desk"
+        ]
+      },
+      {
+        "texto_voz": "Para arrancar a laburar por tu cuenta suele ser lo más cómodo.",
+        "texto_pantalla": "Para arrancar suele ser lo más cómodo",
+        "emoji": "👍",
+        "prompt": "Young freelancer smiling at laptop, minimalist cartoon style",
+        "broll": [
+          "laptop typing",
+          "desk work"
+        ]
+      },
+      {
+        "texto_voz": "Pagás una cuota fija mensual que ya te cubre la obra social y los aportes.",
+        "texto_pantalla": "Cuota fija: incluye salud y jubilación",
+        "emoji": "💳",
+        "prompt": "Hand paying a bill on smartphone, cartoon style",
+        "broll": [
+          "hands holding phone",
+          "card payment terminal"
+        ],
+        "grafico": {
+          "tipo": "resaltado",
+          "texto": "CUOTA FIJA",
+          "sello": "SIMPLE",
+          "sello_color": "verde"
+        }
+      },
+      {
+        "texto_voz": "¿Cuándo te deja de servir?",
+        "texto_pantalla": "¿Cuándo deja de servirte?",
+        "emoji": "⚠️",
+        "prompt": "Puzzled face looking at paperwork, cartoon style",
+        "broll": [
+          "person thinking confused",
+          "argentine pesos"
+        ]
+      },
+      {
+        "texto_voz": "Si facturás por encima del tope de la categoría más alta.",
+        "texto_pantalla": "Si pasás el tope anual",
+        "emoji": "📈",
+        "prompt": "Chart showing limit line being crossed, cartoon style",
+        "broll": [
+          "calculator on desk",
+          "receipt printer"
+        ],
+        "grafico": {
+          "tipo": "resaltado",
+          "texto": "TOPE ANUAL",
+          "sello": "LÍMITE",
+          "sello_color": "rojo"
+        }
+      },
+      {
+        "texto_voz": "O si tus clientes son empresas que te exigen factura con IVA.",
+        "texto_pantalla": "Clientes que piden factura con IVA",
+        "emoji": "🏢",
+        "prompt": "Business meeting room with company handshake, cartoon style",
+        "broll": [
+          "corporate office meeting",
+          "handshake business"
+        ]
+      },
+      {
+        "texto_voz": "Los montos se actualizan en febrero y agosto.",
+        "texto_pantalla": "Actualización: febrero y agosto",
+        "emoji": "🗓️",
+        "prompt": "Calendar highlighting months of the year, cartoon style",
+        "broll": [
+          "calendar flip",
+          "Buenos Aires street"
+        ]
+      },
+      {
+        "texto_voz": "Si te quedan dudas, escribinos desde rama contable punto com punto ar. En el próximo: qué factura hacés y a quién.",
+        "texto_pantalla": "Escribinos en ramacontable.com.ar",
+        "emoji": "🤔",
+        "prompt": "Website homepage displayed on mobile screen, cartoon style",
+        "broll": [
+          "laptop typing",
+          "hands holding phone"
+        ]
+      }
+    ],
+    "carrusel": [
+      {
+        "titulo": "¿Te conviene el monotributo?",
+        "cuerpo": "Lo que tenés que mirar antes de anotarte.",
+        "emoji": "⚖️"
+      },
+      {
+        "titulo": "Cuota fija por mes",
+        "cuerpo": "Todos los meses pagás lo mismo y te olvidás de liquidar impuestos raros.",
+        "emoji": "💳"
+      },
+      {
+        "titulo": "Salud y aportes",
+        "cuerpo": "La cuota ya te cubre la obra social y los aportes para jubilarte.",
+        "emoji": "🏥"
+      },
+      {
+        "titulo": "Cuándo no te sirve",
+        "cuerpo": "Si te pasás del tope máximo o si tus clientes te exigen factura con IVA.",
+        "emoji": "⚠️"
+      },
+      {
+        "titulo": "Ojo si vendés cosas",
+        "cuerpo": "El tope anual es igual al de servicios, pero ningún producto puede superar el precio unitario vigente.",
+        "emoji": "📦"
+      },
+      {
+        "titulo": "Montos actualizados",
+        "cuerpo": "Los topes se actualizan en febrero y agosto. Chequeá siempre el valor vigente en ARCA.",
+        "emoji": "🗓️"
+      },
+      {
+        "titulo": "Guardalo para repasar",
+        "cuerpo": "Guardá el posteo para tenerlo a mano cuando cobres o arranques a facturar.",
+        "emoji": "📌"
+      }
+    ],
+    "palabras": 103,
+    "estilo_visual": "cuaderno",
+    "dibujitos_faltantes": [],
+    "material_que_faltaria": [],
+    "animacion": {
+      "serie": {
+        "nombre": "Monotributo de cero",
+        "capitulo": 3,
+        "total": 6
+      },
+      "piezas": [
+        {
+          "tipo": "portada",
+          "titulo": "¿Te conviene?",
+          "icono": "factura"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Para arrancar suele ser lo más cómodo",
+          "icono": "persona"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Cuota fija: incluye salud y jubilación",
+          "icono": "alerta"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "¿Cuándo deja de servirte?",
+          "icono": "moneda"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Si pasás el tope anual",
+          "icono": "casa"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Clientes que piden factura con IVA",
+          "icono": "check"
+        },
+        {
+          "tipo": "titulo",
+          "texto": "Actualización: febrero y agosto",
+          "icono": "caja_fuerte"
+        },
+        {
+          "tipo": "cierre",
+          "texto": "Escribinos en",
+          "web": "ramacontable.com.ar",
+          "proximo": "¿Qué factura hago y a quién?"
+        }
+      ]
+    },
+    "portada_animada": {
+      "tipo": "cero",
+      "capitulo": 3,
+      "total": 6,
+      "tema": "¿Te conviene?",
+      "icono": "lupa",
+      "nicho": ""
+    }
+  }
+}
