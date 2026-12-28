@@ -4872,5 +4872,71 @@
       "Fotos de locales de Blockbuster cerrados",
       "Sobre rojo de Netflix"
     ]
+  },
+  {
+    "fecha": "2026-12-28",
+    "turno": 1,
+    "serie": "autor",
+    "titulo": "El engaño mental que te saca plata",
+    "escenas": [
+      {
+        "escena": "Él explicaba que la mente no evalúa montos reales sino porcentajes.",
+        "busqueda": [
+          "calculator on desk",
+          "hands writing notes"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Si te vas a comprar una remera de veinte mil pesos y la ves a diez mil a tres cuadras, caminás.",
+        "busqueda": [
+          "person walking on street",
+          "clothing store display"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Pero si compras un sillón de dos millones y te descuentan diez mil pesos, ni te movés.",
+        "busqueda": [
+          "living room sofa",
+          "furniture store"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Ahí es donde se te va la guita en agregados del auto, accesorios del celular o el flete.",
+        "busqueda": [
+          "hand holding smartphone",
+          "car keys on desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Kahneman tenía razón: diez mil pesos valen lo mismo comprando un paquete de pastillas o un departamento.",
+        "busqueda": [
+          "modern apartment building",
+          "candy store shelf"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "La próxima vez que hagas una compra grande, medí cada costo extra en billetes y no en porcentaje.",
+        "busqueda": [
+          "receipt printer",
+          "hand making calculation"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Guardalo para acordarte antes de gatillar.",
+        "busqueda": [
+          "hand holding phone",
+          "saving screen"
+        ],
+        "se_uso": "una postal de Argentina"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
