@@ -1,5 +1,5 @@
 {
-  "proximo_id": 65,
+  "proximo_id": 66,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -16,7 +16,7 @@
       "aplica_el": "2026-10-29",
       "aplicada_el": "2026-10-29",
       "como": "automática (sin respuesta)",
-      "balance": "antes 157 vistas promedio (3 videos) → después 198 (6 videos): mejoró"
+      "balance": "antes 159 vistas promedio (3 videos) → después 199 (6 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "después: 874 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 863 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 874 (10 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 863 (10 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 917 (3 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 878 (3 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -198,7 +198,7 @@
       "aplica_el": "2026-11-08",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1086 vistas promedio (2 videos) → después 432 (5 videos): empeoró"
+      "balance": "antes 1086 vistas promedio (2 videos) → después 433 (5 videos): empeoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "después: 874 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 863 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "cambiar_horario",
@@ -514,12 +514,14 @@
       "por_que": "El video de las casas de USD 3M logró 1573 vistas (casi el doble del promedio de la serie de 874). Citar montos específicos al inicio demostró multiplicar las reproducciones.",
       "id": 29,
       "fecha": "2026-11-23",
-      "estado": "aplicada",
+      "estado": "deshecha",
       "enviada_el": "2026-11-24",
       "aplica_el": "2026-11-26",
       "aplicada_el": "2026-11-26",
       "como": "automática (sin respuesta)",
-      "balance": "antes 874 vistas promedio (2 videos) → después 149 (2 videos): empeoró"
+      "balance": "antes 874 vistas promedio (2 videos) → después 149 (2 videos): empeoró",
+      "deshecha_el": "2026-12-29",
+      "por": "#62"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -695,7 +697,7 @@
       "aplica_el": "2026-12-06",
       "aplicada_el": "2026-12-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 186 vistas promedio (8 videos) → después 173 (1 videos): quedó igual"
+      "balance": "antes 187 vistas promedio (8 videos) → después 173 (1 videos): quedó igual"
     },
     {
       "tipo": "deshacer_cambio",
@@ -778,7 +780,7 @@
       "aplica_el": "2026-12-13",
       "aplicada_el": "2026-12-13",
       "como": "automática (sin respuesta)",
-      "balance": "antes 563 vistas promedio (5 videos) → después 1304 (2 videos): mejoró"
+      "balance": "antes 563 vistas promedio (5 videos) → después 996 (3 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -934,7 +936,7 @@
       "aplica_el": "2026-12-21",
       "aplicada_el": "2026-12-21",
       "como": "automática (sin respuesta)",
-      "balance": "antes 758 vistas promedio (5 videos) → después 991 (5 videos): mejoró"
+      "balance": "antes 909 vistas promedio (4 videos) → después 832 (6 videos): quedó igual"
     },
     {
       "tipo": "deshacer_cambio",
@@ -978,7 +980,7 @@
       "aplica_el": "2026-12-23",
       "aplicada_el": "2026-12-23",
       "como": "automática (sin respuesta)",
-      "balance": "antes 171 vistas promedio (2 videos) → después 146 (1 videos): quedó igual"
+      "balance": "antes 171 vistas promedio (2 videos) → después 147 (1 videos): quedó igual"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -995,7 +997,7 @@
       "aplica_el": "2026-12-24",
       "aplicada_el": "2026-12-24",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1247 vistas promedio (2 videos) → después 170 (1 videos): empeoró"
+      "balance": "antes 1247 vistas promedio (2 videos) → después 275 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1072,9 +1074,11 @@
       "por_que": "El cambio #29 hizo caer el rendimiento de la serie de 874 vistas promedio a solo 149 vistas tras 2 videos publicados.",
       "id": 62,
       "fecha": "2026-12-27",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-27",
-      "aplica_el": "2026-12-29"
+      "aplica_el": "2026-12-29",
+      "aplicada_el": "2026-12-29",
+      "como": "automática (sin respuesta)"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1101,6 +1105,19 @@
       "estado": "enviada",
       "enviada_el": "2026-12-28",
       "aplica_el": "2026-12-30"
+    },
+    {
+      "tipo": "deshacer_cambio",
+      "params": {
+        "id": 57
+      },
+      "titulo": "Deshacer ajuste polémico en Plata y fútbol",
+      "por_que": "El cambio #57 arruinó la serie: pasó de 1247 vistas promedio en 2 videos a apenas 275 vistas en los 2 videos posteriores (como Boca con 380 y Messi con 170). Conviene volver al formato anterior.",
+      "id": 65,
+      "fecha": "2026-12-29",
+      "estado": "enviada",
+      "enviada_el": "2026-12-29",
+      "aplica_el": "2026-12-31"
     }
   ]
 }
