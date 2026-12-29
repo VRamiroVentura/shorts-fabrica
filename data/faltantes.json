@@ -4938,5 +4938,50 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-29",
+    "turno": 2,
+    "serie": "laplata",
+    "titulo": "El shopping de La Plata que fue cárcel",
+    "escenas": [
+      {
+        "escena": "Le fue bárbaro hasta que cayó la Gran Depresión de mil nueve veintinueve y el negocio quebró.",
+        "busqueda": [
+          "newspaper front page historical",
+          "crisis stock market"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Ahí entró la Policía Bonaerense: alquilaron el edificio y lo usaron como sede central durante décadas.",
+        "busqueda": [
+          "police station interior retro",
+          "old typewriter on desk"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "Abajo, en los subsuelos, armaron celdas de detención temporal. La gente pasaba a comprar pan arriba mientras abajo había detenidos.",
+        "busqueda": [
+          "basement metal bars",
+          "dark corridor dungeon"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Un inmueble bien ubicado siempre liquida su valor a largo plazo. Mandáselo a algún platense que tome café ahí.",
+        "busqueda": [
+          "person sending text on phone",
+          "coffee cup on table"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "foto de época del Pasaje Rodrigo como dependencia policial",
+      "clip del interior del Pasaje Rodrigo en La Plata"
+    ]
   }
 ]
