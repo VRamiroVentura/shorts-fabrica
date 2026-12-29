@@ -4983,5 +4983,31 @@
       "foto de época del Pasaje Rodrigo como dependencia policial",
       "clip del interior del Pasaje Rodrigo en La Plata"
     ]
+  },
+  {
+    "fecha": "2026-12-29",
+    "turno": 1,
+    "serie": "historias",
+    "titulo": "El negocio oculto de las aerolíneas",
+    "escenas": [
+      {
+        "escena": "Cobran plata fresca hoy y muchos puntos vencen sin usarse.",
+        "busqueda": [
+          "us dollar bills cash",
+          "calculator on desk"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Mandáselo a ese amigo que junta puntos para viajar.",
+        "busqueda": [
+          "hand holding phone",
+          "laptop typing coffee"
+        ],
+        "se_uso": "un clip repetido"
+      }
+    ],
+    "dibujitos": [],
+    "material": []
   }
 ]
