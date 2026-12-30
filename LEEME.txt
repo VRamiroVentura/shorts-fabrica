@@ -1,1 +1,29 @@
-Esta vez no hay workflows para cambiar.
+HISTORIAS EN 2 PARTES + REELS DE PRUEBA + ARREGLOS (repo shorts-fabrica)
+
+ANTES DE SUBIR: fijate que arriba diga VRamiroVentura/shorts-fabrica.
+
+1) Carpeta "1-subir-en-la-raiz-del-repo"
+   En la página principal del repo: Add file → Upload files → arrastrá TODO lo que hay adentro de esta carpeta
+   (turnos.json y las carpetas fabrica y prompts, tal cual) → Commit changes.
+
+2) Carpeta "2-subir-dentro-de-.github-workflows"
+   Entrá a la carpeta .github/workflows del repo → Add file → Upload files → arrastrá diario.yml y
+   muestra-partes.yml → Commit changes.
+
+3) config.json (lo editás vos, con el lápiz):
+   - En "plan_semanal", cambiá  "4": "argentino_que"  por  "4": "historias"
+   - Cambiá  "serie_si_repite": "autor"  por  "serie_si_repite": ""
+   Commit changes.
+
+4) MUESTRA (antes del 7/1): Actions → "Muestra de historias en partes" → Run workflow (elegí el día) → Run.
+   Tarda unos 20 minutos. Abajo de todo, en Artifacts, bajás "muestra-partes": adentro está muestra-10s.mp4,
+   muestra.gif, las 2 portadas, las 2 partes completas y guion.md. No publica nada.
+
+Qué cambia y desde cuándo
+- Ya mismo: el 2º turno del jueves pasa a Grandes estafas, el viernes a El argentino que... y el sábado compiten
+  Negocios inéditos y La Plata secreta (todavía en un solo video). El jueves a las 20 sale Negocios inéditos.
+  "La idea de..." ya no reemplaza a ninguna serie.
+- Desde el jueves 7/1: jueves, viernes y sábado a las 14:00 la historia sale en 2 partes (la 2 a las 14:10).
+- Desde el jueves 7/1: reels de prueba todos los días a las 21:40 (solo Instagram, 2 ganchos distintos).
+- Ya mismo: portadas sin líneas pisadas y sin dos cifras distintas.
+Para apagar algo: en turnos.json, "partes" → "activo": false, o "prueba" → "activo": false.
