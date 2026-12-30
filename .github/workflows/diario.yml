@@ -18,9 +18,9 @@ on:
         type: boolean
         default: true
       turno:
-        description: "Turno: 1 = el video de siempre, 2 = el segundo del día (series de turnos.json)"
+        description: "Turno: 1 = el video de siempre, 2 = el segundo del día (series de turnos.json), 3 = reels de prueba"
         type: choice
-        options: ["1", "2"]
+        options: ["1", "2", "3"]
         default: "1"
       encadenado:
         description: "(Lo usa la fábrica sola) corrida que larga la anterior para el otro turno del día"
@@ -63,7 +63,7 @@ jobs:
     needs: reloj
     if: needs.reloj.outputs.si == 'true'
     runs-on: ubuntu-24.04
-    timeout-minutes: 350   # puede quedar esperando hasta 5 horas la hora exacta de publicar
+    timeout-minutes: 355   # puede quedar esperando hasta 5 horas la hora exacta de publicar (+10 min de la parte 2)
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_b.outputs.page_url }}

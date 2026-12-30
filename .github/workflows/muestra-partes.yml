@@ -1,0 +1,86 @@
+name: Muestra de historias en partes
+
+# Arma UNA historia real en 2 partes, como el día que elijas, y te deja una muestra de ~11 segundos
+# (el arranque y el corte de la parte 1 con el cartel "PARTE 2 EN EL PERFIL") más las 2 partes completas.
+# NO publica nada y no toca el historial. Se usa desde Actions → "Muestra de historias en partes" → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      dia:
+        description: "Qué día simular"
+        type: choice
+        options: ["5 viernes: El argentino que...", "4 jueves: Grandes estafas", "6 sábado: la mejor de 3"]
+        default: "5 viernes: El argentino que..."
+
+permissions:
+  contents: read
+
+concurrency:
+  group: muestra-partes
+  cancel-in-progress: true
+
+jobs:
+  muestra:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      DIA: ${{ inputs.dia }}
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Modelo de Whisper (para sincronizar subtítulos) en caché
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-base-v1
+
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          pip install -q -r requirements.txt
+          mkdir -p fonts
+          for f in ofl/anton/Anton-Regular.ttf ofl/poppins/Poppins-Regular.ttf ofl/poppins/Poppins-SemiBold.ttf ofl/poppins/Poppins-Bold.ttf ofl/poppins/Poppins-ExtraBold.ttf ofl/poppins/Poppins-Black.ttf ofl/spacemono/SpaceMono-Bold.ttf; do
+            curl -fsSL -o "fonts/$(basename $f)" "https://github.com/google/fonts/raw/main/$f" || echo "No bajó $f"
+          done
+
+      - uses: actions/setup-node@v6
+        if: hashFiles('animaciones/package.json') != ''
+        with:
+          node-version: "20"
+
+      - name: Remotion (en caché)
+        if: hashFiles('animaciones/package.json') != ''
+        uses: actions/cache@v5
+        with:
+          path: animaciones/node_modules
+          key: remotion-${{ hashFiles('animaciones/package.json') }}
+
+      - name: Instalar Remotion
+        if: hashFiles('animaciones/package.json') != ''
+        working-directory: animaciones
+        run: |
+          [ -d node_modules ] || npm install --no-audit --no-fund
+          npx remotion browser ensure || echo "Remotion baja el navegador al renderizar"
+
+      - name: Armar la historia en 2 partes y la muestra
+        run: python -m fabrica.main muestra_partes
+
+      - name: Subir la muestra
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: muestra-partes
+          path: out/muestra/
+          retention-days: 7
