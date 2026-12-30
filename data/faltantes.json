@@ -5009,5 +5009,74 @@
     ],
     "dibujitos": [],
     "material": []
+  },
+  {
+    "fecha": "2026-12-30",
+    "turno": 2,
+    "serie": "historias",
+    "titulo": "Havanna: la venta de USD 85M",
+    "escenas": [
+      {
+        "escena": "La armaron tres tipos en Mar del Plata cincuenta años antes.",
+        "busqueda": [
+          "mar del plata beach",
+          "vintage cafe street"
+        ],
+        "se_uso": "un clip repetido"
+      },
+      {
+        "escena": "Hicieron que la caja fuera el souvenir obligatorio de las vacaciones.",
+        "busqueda": [
+          "suitcase packing travel",
+          "vintage luggage tourist"
+        ],
+        "se_uso": "un cartel de reserva"
+      },
+      {
+        "escena": "Durante décadas no abrieron ni un local en Buenos Aires a propósito.",
+        "busqueda": [
+          "highway road car",
+          "vintage travel car"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Volver de La Feliz a la oficina sin una docena era un pecado.",
+        "busqueda": [
+          "hands giving gift box",
+          "family greeting"
+        ],
+        "se_uso": "una postal de Argentina"
+      },
+      {
+        "escena": "Crearon tanta exclusividad que la marca valía una fortuna sin hacer publicidad.",
+        "busqueda": [
+          "crowd of people walking",
+          "busy store counter"
+        ],
+        "se_uso": "una pieza animada"
+      },
+      {
+        "escena": "Entendieron todo: no vendían alfajores, vendían el recuerdo de pasarla bien.",
+        "busqueda": [
+          "sweet chocolate dessert",
+          "tasty pastry bite"
+        ],
+        "se_uso": "un clip aproximado"
+      },
+      {
+        "escena": "El viernes te cuento la historia de otro negocio argentino increíble. Seguime.",
+        "busqueda": [
+          "washing dishes hands",
+          "kitchen restaurant worker"
+        ],
+        "se_uso": "una pieza animada"
+      }
+    ],
+    "dibujitos": [],
+    "material": [
+      "caja clásica de alfajores Havanna vintage",
+      "foto histórica del primer local de Havanna en Mar del Plata"
+    ]
   }
 ]
