@@ -1,0 +1,87 @@
+name: Muestra de escenas nuevas
+
+# Arma un video real (no lo publica ni toca el historial) con las escenas nuevas: el mapa de recorrido con la cifra
+# y las palabras clave gigantes en los subtítulos. Deja los primeros ~11 segundos, el GIF, el video completo y el guion.
+# Se usa desde Actions → "Muestra de escenas nuevas" → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      serie:
+        description: "Serie de la muestra"
+        type: choice
+        options: ["argentino_que (El argentino que...)", "estafas (Grandes estafas)", "historias (Negocios inéditos)"]
+        default: "argentino_que (El argentino que...)"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: muestra-escenas
+  cancel-in-progress: true
+
+jobs:
+  muestra:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    env:
+      SERIE_MUESTRA: ${{ inputs.serie }}
+      MUESTRA_ESCENAS: "1"
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      YT_API_KEY: ${{ secrets.YT_API_KEY }}
+      CF_ACCOUNT_ID: ${{ secrets.CF_ACCOUNT_ID }}
+      CF_API_TOKEN: ${{ secrets.CF_API_TOKEN }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Modelo de Whisper (para sincronizar subtítulos) en caché
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-base-v1
+
+      - name: Instalar herramientas
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji > /dev/null
+          pip install -q -r requirements.txt
+          mkdir -p fonts
+          for f in ofl/anton/Anton-Regular.ttf ofl/poppins/Poppins-Regular.ttf ofl/poppins/Poppins-SemiBold.ttf ofl/poppins/Poppins-Bold.ttf ofl/poppins/Poppins-ExtraBold.ttf ofl/poppins/Poppins-Black.ttf ofl/spacemono/SpaceMono-Bold.ttf; do
+            curl -fsSL -o "fonts/$(basename $f)" "https://github.com/google/fonts/raw/main/$f" || echo "No bajó $f"
+          done
+
+      - uses: actions/setup-node@v6
+        if: hashFiles('animaciones/package.json') != ''
+        with:
+          node-version: "20"
+
+      - name: Remotion (en caché)
+        if: hashFiles('animaciones/package.json') != ''
+        uses: actions/cache@v5
+        with:
+          path: animaciones/node_modules
+          key: remotion-${{ hashFiles('animaciones/package.json') }}
+
+      - name: Instalar Remotion
+        if: hashFiles('animaciones/package.json') != ''
+        working-directory: animaciones
+        run: |
+          [ -d node_modules ] || npm install --no-audit --no-fund
+          npx remotion browser ensure || echo "Remotion baja el navegador al renderizar"
+
+      - name: Armar la historia en 2 partes y la muestra
+        run: python -m fabrica.main muestra_escenas
+
+      - name: Subir la muestra
+        if: always()
+        uses: actions/upload-artifact@v6
+        with:
+          name: muestra-escenas
+          path: out/muestra/
+          retention-days: 7
