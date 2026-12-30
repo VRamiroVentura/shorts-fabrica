@@ -13,22 +13,38 @@ SITIO = SALIDA / "sitio"
 
 
 def _turno():
-    """1 = el video de siempre; 2 = el segundo video del día (turnos.json)."""
+    """1 = el video de siempre; 2 = el segundo video del día (turnos.json); 3 = los reels de prueba."""
     try:
-        return 2 if int(os.getenv("TURNO") or 1) == 2 else 1
+        t = int(os.getenv("TURNO") or 1)
+        return t if t in (2, 3) else 1
     except ValueError:
         return 1
 
 
+def _prueba_cfg(cfg):
+    """turnos.json → "prueba": reels de prueba (solo Instagram, a gente que no nos sigue, no van al perfil)."""
+    pc = cfg.get("prueba") or {}
+    if not isinstance(pc, dict) or not pc.get("activo") or not pc.get("hora"):
+        return None
+    if util.ahora().strftime("%Y-%m-%d") < str(pc.get("desde") or "0000-00-00"):
+        return None
+    return pc
+
+
 def _turnos(cfg):
-    """Turnos activos: el 1 siempre; el 2 si turnos.json tiene segundo_turno en true."""
+    """Turnos activos: el 1 siempre; el 2 si turnos.json tiene segundo_turno en true; el 3 si hay reels de prueba."""
     lista = [1]
     if cfg.get("segundo_turno") and cfg.get("plan_semanal_2") and cfg.get("horarios_2"):
         lista.append(2)
+    if _prueba_cfg(cfg):
+        lista.append(3)
     return lista
 
 
 def _horarios(cfg, turno):
+    if turno == 3:
+        pc = _prueba_cfg(cfg)
+        return {str(d): pc["hora"] for d in range(1, 8)} if pc else {}
     return (cfg.get("horarios_2") if turno == 2 else cfg.get("horarios")) or {}
 
 
@@ -42,6 +58,10 @@ def _serie_del_dia(cfg, turno=None):
         return forzada
     dia = str(util.ahora().isoweekday())
     turno = turno or _turno()
+    if turno == 3:  # reels de prueba: rotan las series de la lista, un día cada una
+        lista = [x for x in (_prueba_cfg(cfg) or {}).get("series", []) if x in cfg["series"]]
+        if lista:
+            return lista[util.ahora().timetuple().tm_yday % len(lista)]
     # excepciones por fecha (config "excepciones": {"2026-12-04": {"1": "capitulos"}}): cambian la serie de un solo día
     excepcion = ((cfg.get("excepciones") or {}).get(util.ahora().strftime("%Y-%m-%d")) or {}).get(str(turno))
     if excepcion:
@@ -367,7 +387,7 @@ def estilo_visual(cfg, clave_serie, contenido):
 
 
 def _producir(cfg, clave_serie, serie, contenido, fuentes, fuentes_detalle, firma_base, fecha, turno, nombre_carpeta,
-              evitar=(), version=1, nota_url=""):
+              evitar=(), version=1, nota_url="", parte=None, cuadro_fijo=None):
     """Arma placas, video y portada en out/sitio/<nombre_carpeta> y devuelve la publicación."""
     from . import carrusel, montaje, portal
     carpeta = SITIO / nombre_carpeta
@@ -376,7 +396,8 @@ def _producir(cfg, clave_serie, serie, contenido, fuentes, fuentes_detalle, firm
     carpeta.mkdir(parents=True)
     placas = carrusel.generar(contenido, serie["nombre"], cfg["usuario"], carpeta)
     estilo = estilo_visual(cfg, clave_serie, contenido)
-    montaje.generar(contenido, serie["nombre"], cfg["usuario"], carpeta, evitar=evitar, estilo_graficos=estilo)
+    montaje.generar(contenido, serie["nombre"], cfg["usuario"], carpeta, evitar=evitar, estilo_graficos=estilo,
+                    parte=parte, cuadro_fijo=cuadro_fijo)
     shutil.rmtree(carpeta / "_trabajo", ignore_errors=True)
     (carpeta / "spec.json").unlink(missing_ok=True)
     meta_video = util.leer_json(str((carpeta / "meta.json").relative_to(util.RAIZ)), {}) or {}
@@ -391,6 +412,10 @@ def _producir(cfg, clave_serie, serie, contenido, fuentes, fuentes_detalle, firm
     (carpeta / "meta.json").unlink(missing_ok=True)
     (SITIO / "index.html").write_text("<meta charset='utf-8'><p>Fábrica de Shorts</p>", encoding="utf-8")
     firma = firma_base
+    if contenido.get("fuentes_historia"):
+        firma = "Fuentes: " + "; ".join(contenido["fuentes_historia"]) + ".\n" + firma
+    if meta_video.get("creditos_fotos"):
+        firma = firma + "\nFotos: " + "; ".join(meta_video["creditos_fotos"]) + "."
     if meta_video.get("clips_stock"):
         firma = firma + f'\nVideos de stock: {meta_video.get("banco")}.'
     tags = " ".join(contenido["hashtags"])
@@ -427,10 +452,193 @@ def _producir(cfg, clave_serie, serie, contenido, fuentes, fuentes_detalle, firm
     }
 
 
-def _anotar_sitio(anteriores, p):
+def _entrada_sitio(p):
     a = p["archivos"]
-    util.guardar_json("data/sitio.json", anteriores + [
-        {"fecha": p["fecha"], "carpeta": p["carpeta"], "archivos": [a["video"], a["portada"]] + a["placas"] + ([a["video_ig"]] if a.get("video_ig") else [])}])
+    return {"fecha": p["fecha"], "carpeta": p["carpeta"],
+            "archivos": [a["video"], a["portada"]] + a["placas"] + ([a["video_ig"]] if a.get("video_ig") else [])}
+
+
+def _anotar_sitio(anteriores, p):
+    """Anota los archivos del video (y de su parte 2, si es una historia en partes) para que sigan en la página."""
+    nuevas = [_entrada_sitio(p)] + [_entrada_sitio(p[k]) for k in ("parte2", "version_b") if p.get(k)]
+    carpetas = {x["carpeta"] for x in nuevas}
+    util.guardar_json("data/sitio.json", [x for x in anteriores if x.get("carpeta") not in carpetas] + nuevas)
+
+
+# ---------------------------------------------------------------- historias en 2 partes
+# turnos.json → "partes": {"desde": "2027-01-07", "dias": [4, 5, 6], "turno": 2, "espera_minutos": 10, ...}
+# Esos días, el turno cuenta UNA historia en 2 videos: la parte 1 sale a la hora del turno y la parte 2,
+# `espera_minutos` después. La serie (o las series que compiten, "a|b") es la de la grilla de ese día.
+def _partes_hoy(cfg, turno, momento=None):
+    pc = cfg.get("partes") or {}
+    if not isinstance(pc, dict) or not pc.get("activo", True):
+        return None
+    momento = momento or util.ahora()
+    hoy = momento.strftime("%Y-%m-%d")
+    if hoy < str(pc.get("desde") or "0000-00-00") or int(pc.get("turno", 2)) != int(turno):
+        return None
+    dia = momento.isoweekday()
+    if dia not in [int(x) for x in pc.get("dias", []) if str(x).isdigit()]:
+        return None
+    if ((cfg.get("excepciones") or {}).get(hoy) or {}).get(str(turno)):
+        return None  # ese día lo cambiaste a mano: sale lo que pediste, en un solo video
+    plan = (cfg.get("plan_semanal_2") if int(turno) == 2 else cfg.get("plan_semanal")) or {}
+    valor = str(plan.get(str(dia), "")).replace("mejor:", "")
+    opciones = [x.strip() for x in valor.split("|") if x.strip() in cfg["series"]]
+    if not opciones:
+        return None
+    return {"opciones": opciones, "espera": int(pc.get("espera_minutos", 10)),
+            "palabras_max": int(pc.get("palabras_max", 150)), "candidatas": int(pc.get("candidatas", 3))}
+
+
+def _generar_partes(cfg, turno, partes, inicio, muestra=False):
+    """Arma la historia del día en 2 partes. Devuelve False si no pudo (y el día sale con un video común)."""
+    from . import escritor, mejoras, repetidos, sagas
+    fecha = util.ahora().strftime("%Y-%m-%d")
+    historial = util.leer_json("data/historial.json", []) or []
+    titulos = [h["titulo"] for h in reversed(historial)]
+    clave_yt = util.secreto("YT_API_KEY")
+    series = {}
+    for clave in partes["opciones"]:
+        s = _serie(cfg, clave)
+        s["prompt"] += mejoras.bloque_aprendizajes() + _bloque_pruebas()
+        series[clave] = s
+    util.log("Historia en 2 partes de:", ", ".join(series[k]["nombre"] for k in series), f"(turno {turno})")
+    candidatas = []
+    for clave in series:  # la historia que anunciamos en el capítulo anterior va primero
+        prom = sagas.pendiente(clave) if sagas.activa(cfg, clave) else None
+        if prom and prom.get("tema"):
+            candidatas.append({"serie": clave, "historia": prom["tema"], "prometida": True, "puntaje": 99})
+    try:
+        candidatas += escritor.proponer({k: (v["nombre"], v["prompt"]) for k, v in series.items()}, titulos,
+                                        partes["candidatas"])
+    except Exception as e:  # noqa
+        util.log("No pude pedir las historias candidatas:", util.ocultar(e))
+    if not candidatas:
+        candidatas = [{"serie": partes["opciones"][0], "historia": "", "puntaje": 0}]
+
+    def _medir(entradas):
+        return _rendimiento(cfg, clave_yt, entradas=entradas)
+
+    elegido, notas = None, []
+    for cand in candidatas[:4]:
+        clave = cand["serie"]
+        serie, info_saga = sagas.preparar(cfg, clave, dict(series[clave]), historial, turno, partes=True)
+        if cand.get("historia") and not cand.get("prometida"):
+            serie["prompt"] += ("\n\nHISTORIA ELEGIDA PARA HOY (contá esta): " + cand["historia"]
+                                + (f' · protagonista: {cand["protagonista"]}' if cand.get("protagonista") else "")
+                                + (f' · la parte 1 corta en: {cand["corte"]}' if cand.get("corte") else "")
+                                + (" · fuentes: " + "; ".join(map(str, cand["fuentes"])) if cand.get("fuentes") else ""))
+        try:
+            p1, p2, info = escritor.escribir_partes(serie, [], titulos, partes["palabras_max"])
+        except Exception as e:  # noqa
+            util.log("No pude escribir esta historia en partes, pruebo con la siguiente:", util.ocultar(e))
+            continue
+        junto = dict(p1, titulo=p1["titulo_base"], escenas=p1["escenas"] + p2["escenas"])
+        try:
+            frenar, motivo, _ = repetidos.decidir(junto, historial, _medir) if repetidos.activo() else (False, "", [])
+        except Exception as e:  # noqa
+            util.log("Control de repetidos: no pude revisarlo, sigo:", util.ocultar(e))
+            frenar, motivo = False, ""
+        if frenar:
+            notas.append("🚫 Frené: " + motivo)
+            util.log("Control de repetidos:", motivo)
+            continue
+        if motivo:
+            notas.append("🔁 " + motivo)
+        elegido = (clave, serie, info_saga, p1, p2, info, cand)
+        break
+    if not elegido:
+        util.avisar("Historia en partes", "No salió ninguna historia en partes que no se repita: hoy va un video común.")
+        return False
+    clave, serie, info_saga, p1, p2, info, cand = elegido
+    util.log("Historia elegida:", cand.get("historia") or p1["titulo_base"], f'(puntaje {cand.get("puntaje", 0)})')
+    if info_saga:
+        serie = sagas.nombre(serie, info_saga)
+    nombre1 = _carpeta(fecha, turno)
+    nombre2 = nombre1 + "-p2"
+    if SALIDA.exists():
+        shutil.rmtree(SALIDA)
+    SITIO.mkdir(parents=True)
+    util.guardar_json("out/inicio.json", {"inicio": inicio})
+    anteriores = [] if muestra else [x for x in _traer_anteriores(nombre1) if x.get("carpeta") != nombre2]
+    firma = cfg.get("firma", "")
+    pub1 = _producir(cfg, clave, serie, p1, [], [], firma, fecha, turno, nombre1, parte={"n": 1, "total": 2})
+    pub2 = _producir(cfg, clave, serie, p2, [], [], firma, fecha, turno, nombre2, parte={"n": 2, "total": 2},
+                     cuadro_fijo=SITIO / nombre1 / "_cuadro.jpg")
+    for n in (nombre1, nombre2):
+        (SITIO / n / "_cuadro.jpg").unlink(missing_ok=True)
+    pub2["base"] = nombre2
+    grupo = {"total": 2, "historia": info.get("historia", ""), "protagonista": info.get("protagonista", ""),
+             "fuentes": info.get("fuentes", []), "espera_minutos": partes["espera"],
+             "eleccion": {k: v for k, v in cand.items() if k in ("serie", "historia", "puntaje", "prometida")},
+             "otras": [f'{c.get("serie")}: {c.get("historia")} ({c.get("puntaje")})' for c in candidatas if c is not cand][:3]}
+    pub1["partes"], pub2["partes"] = dict(grupo, n=1), dict(grupo, n=2)
+    if info_saga:
+        pub1["capitulo_serie"] = pub2["capitulo_serie"] = info_saga["numero"]
+        pub1["saga"] = {"clave": clave, "info": info_saga,
+                        "proximo": p2.get("proximo") if isinstance(p2.get("proximo"), dict) else None}
+    if notas:
+        pub1["control_repetidos"] = " ".join(notas)
+    pub1["parte2"] = pub2
+    util.guardar_json("out/publicacion.json", pub1)
+    if not muestra:
+        _anotar_sitio(anteriores, pub1)
+    util.log("Listas las 2 partes:", pub1["titulo"], "/", pub2["titulo"])
+    return True
+
+
+def muestra_partes():
+    """Workflow «Muestra de historias en partes»: arma una historia real en 2 partes como el día que elijas, NO
+    publica nada ni toca el historial, y deja una muestra de unos 11 segundos (arranque + corte de la parte 1)."""
+    cfg = util.config()
+    os.environ.setdefault("TTS_VOICE", cfg.get("voz", "es-AR-TomasNeural"))
+    os.environ.setdefault("TTS_RATE", str(cfg.get("voz_velocidad", "+15%")))
+    os.environ.setdefault("TTS_MAX_PAUSA", str(cfg.get("voz_pausa_maxima", 0.28)))
+    dia = (os.getenv("DIA") or "5").strip()[:1]
+    pc = cfg.get("partes") or {}
+    plan = cfg.get("plan_semanal_2") or {}
+    opciones = [x.strip() for x in str(plan.get(dia, "")).replace("mejor:", "").split("|") if x.strip() in cfg["series"]]
+    if not opciones:
+        util.log("Ese día no tiene serie en plan_semanal_2")
+        sys.exit(1)
+    partes = {"opciones": opciones, "espera": int(pc.get("espera_minutos", 10)),
+              "palabras_max": int(pc.get("palabras_max", 150)), "candidatas": int(pc.get("candidatas", 3))}
+    inicio = util.datetime.now(util.ZoneInfo("UTC")).isoformat()
+    if not _generar_partes(cfg, 2, partes, inicio, muestra=True):
+        sys.exit(1)
+    p1 = util.leer_json("out/publicacion.json")
+    p2 = p1["parte2"]
+    destino = SALIDA / "muestra"
+    destino.mkdir(parents=True, exist_ok=True)
+    v1, v2 = SITIO / p1["archivos"]["video"], SITIO / p2["archivos"]["video"]
+    import subprocess
+    corr = lambda *a: subprocess.run(["ffmpeg", "-y", "-v", "error", *a], check=True)  # noqa
+    corr("-i", str(v1), "-t", "7", "-c:v", "libx264", "-preset", "veryfast", "-c:a", "aac", str(destino / "a.mp4"))
+    corr("-sseof", "-4.5", "-i", str(v1), "-c:v", "libx264", "-preset", "veryfast", "-c:a", "aac", str(destino / "b.mp4"))
+    corr("-i", str(destino / "a.mp4"), "-i", str(destino / "b.mp4"), "-filter_complex",
+         "[0:v][0:a][1:v][1:a]concat=n=2:v=1:a=1[v][a]", "-map", "[v]", "-map", "[a]",
+         "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-c:a", "aac", "-movflags", "+faststart",
+         str(destino / "muestra-10s.mp4"))
+    corr("-i", str(destino / "muestra-10s.mp4"), "-vf", "fps=12,scale=360:-1:flags=lanczos", str(destino / "muestra.gif"))
+    for x in ("a.mp4", "b.mp4"):
+        (destino / x).unlink(missing_ok=True)
+    shutil.copy(SITIO / p1["archivos"]["portada"], destino / "portada-parte1.jpg")
+    shutil.copy(SITIO / p2["archivos"]["portada"], destino / "portada-parte2.jpg")
+    shutil.copy(v1, destino / "parte1-completa.mp4")
+    shutil.copy(v2, destino / "parte2-completa.mp4")
+    g = p1.get("partes") or {}
+    texto = [f"# {p1['serie_nombre']}: {p1['titulo']} / {p2['titulo']}", "",
+             f"Historia: {g.get('historia', '')}", f"Fuentes: {'; '.join(g.get('fuentes') or [])}",
+             f"Otras propuestas: {' · '.join(g.get('otras') or [])}", "",
+             f"## Parte 1 ({(p1.get('video') or {}).get('duracion', '?')} s)", "", p1["caption"], "", p1["guion"], "",
+             f"## Parte 2 ({(p2.get('video') or {}).get('duracion', '?')} s)", "", p2["caption"], "", p2["guion"]]
+    (destino / "guion.md").write_text("\n".join(texto) + "\n", encoding="utf-8")
+    resumen_md = os.getenv("GITHUB_STEP_SUMMARY")
+    if resumen_md:
+        with open(resumen_md, "a", encoding="utf-8") as f:
+            f.write("\n".join(texto) + "\n\nBajá la muestra en **Artifacts → muestra-partes** (abajo de todo).\n")
+    util.log("Muestra lista en", destino)
 
 
 def generar(simulado=False):
@@ -445,7 +653,7 @@ def generar(simulado=False):
         _sumar_intento(turno)
     inicio = util.datetime.now(util.ZoneInfo("UTC")).isoformat()
     clave_serie = _serie_del_dia(cfg, turno)
-    tema = None if simulado else _tema_pedido(turno)
+    tema = None if (simulado or turno == 3) else _tema_pedido(turno)
     if not tema and not simulado and clave_serie == "capitulos":
         from . import capitulos
         tema = capitulos.tema_de_hoy(cfg)
@@ -455,14 +663,20 @@ def generar(simulado=False):
     else:
         serie = _serie(cfg, clave_serie)
         from . import mejoras
-        serie["prompt"] += mejoras.bloque_aprendizajes()
+        serie["prompt"] += mejoras.bloque_aprendizajes() + _bloque_pruebas()
     fecha = util.ahora().strftime("%Y-%m-%d")
+    forzada = (os.getenv("SERIE") or "").strip()
+    partes = None if (simulado or tema or forzada) else _partes_hoy(cfg, turno)
+    if partes and _generar_partes(cfg, turno, partes, inicio):
+        return
     util.log("Serie de hoy:", serie["nombre"], f"(turno {turno})")
 
     historial = util.leer_json("data/historial.json", [])
     from . import sagas
     info_saga = None
-    if not tema:  # series numeradas: número, historia prometida y anuncio del próximo capítulo
+    if turno == 3 and not simulado:
+        _evaluar_pruebas()
+    if not tema and turno != 3:  # series numeradas: número, historia prometida y anuncio del próximo capítulo
         serie, info_saga = sagas.preparar(cfg, clave_serie, serie, historial, turno)
     usados = {f for h in historial for f in h.get("fuentes", [])}
     titulos = [h["titulo"] for h in reversed(historial)]
@@ -590,6 +804,18 @@ def generar(simulado=False):
         publicacion["tema_id"] = tema["id"]
     if nota_repetido:
         publicacion["control_repetidos"] = nota_repetido
+    if turno == 3:  # reels de prueba: la misma historia con otro gancho, para ver cuál engancha más
+        publicacion["prueba"] = {"version": "A", "gancho": contenido["escenas"][0]["texto_voz"]}
+        try:
+            otro = escritor.gancho_alternativo(serie, contenido)
+            pub_b = _producir(cfg, clave_serie, serie, otro, publicacion["fuentes"], detalle, firma, fecha, turno,
+                              nombre_carpeta + "-b", nota_url=nota_url)
+            pub_b["base"] = nombre_carpeta + "-b"
+            pub_b["prueba"] = {"version": "B", "gancho": otro["escenas"][0]["texto_voz"],
+                               "estrategia": otro.get("estrategia_gancho", "")}
+            publicacion["version_b"] = pub_b
+        except Exception as e:  # noqa
+            util.log("No pude armar la versión B del gancho; sale solo la A:", util.ocultar(e))
     if info_saga:
         publicacion["capitulo_serie"] = info_saga["numero"]
         # el anuncio del próximo capítulo se guarda recién cuando el video sale (en publicar)
@@ -665,6 +891,8 @@ def rehacer():
     if tema:
         serie = _serie_con_tema(serie, tema)
     version = int(p.get("version", 1)) + 1
+    if p.get("parte2"):
+        return _rehacer_partes(cfg, p, serie, cambios, version, pedido)
     util.log(f"Rehago el video (versión {version}) con tus cambios:", cambios)
     try:
         pedido_ia = cambios
@@ -703,26 +931,10 @@ def rehacer():
     util.log("Versión nueva lista:", nueva["titulo"])
 
 
-def publicar(base_url):
+def _subir(p, cfg, base, solo=None, saltear=None):
+    """Sube una publicación a las redes que estén activas. `solo`: conjunto de redes permitidas (None = todas).
+    `saltear`: {red: motivo} que no se suben ahora (quedan como pendientes para el reintento)."""
     from . import publicar as pub
-    cfg = util.config()
-    p = util.leer_json("out/publicacion.json")
-    base = base_url.rstrip("/") + "/"
-    decision = (util.leer_json("out/decision.json", {}) or {}).get("decision", "publicar")
-    if decision == "cancelar":
-        historial = util.leer_json("data/historial.json", []) or []
-        historial.append({"fecha": p["fecha"], "turno": p.get("turno", 1), "hora": util.ahora().strftime("%H:%M"),
-                          "serie": p["serie"], "titulo": p["titulo"], "fuentes": p["fuentes"], "resultados": {},
-                          "cancelado": True})
-        util.guardar_json("data/historial.json", historial[-400:])
-        util.avisar("No se publicó", "Pediste que este video no salga hoy.")
-        try:
-            pub.mail(f'No se publicó (lo pediste): {p["titulo"]}',
-                     f'<p>Como pediste, <b>{html.escape(p["titulo"])}</b> no se publicó. Si lo querés subir a mano, '
-                     f'acá está el <a href="{base}{p["archivos"]["video"]}">video</a> (el link dura {_dias_pagina()} días).</p>')
-        except Exception as ex:  # noqa
-            util.log("No pude mandar el mail:", ex)
-        return
     url = lambda rel: base + rel  # noqa
     video_local = SITIO / p["archivos"]["video"]
     hoy_carrusel = util.ahora().isoweekday() in cfg.get("carrusel_dias", []) and p.get("turno", 1) == 1
@@ -731,8 +943,14 @@ def publicar(base_url):
     tema = _tema_por_id(p.get("tema_id"))
     if tema and tema.get("carrusel_ig") and p["archivos"].get("placas"):
         hoy_carrusel = True  # los temas que pediste van también como carrusel
-    quiere = cfg.get("publicar", {})
+    quiere = dict(cfg.get("publicar", {}))
+    if solo is not None:
+        quiere = {k: v for k, v in quiere.items() if k in solo}
     resultados = {}
+    for red, motivo in (saltear or {}).items():
+        if cfg.get("publicar", {}).get(red):
+            resultados[red] = {"ok": False, "error": motivo, "espera_parte1": True}
+            quiere.pop(red, None)
 
     def intentar(nombre, fn):
         # Si la red falla por algo pasajero (Meta avisa "retriable", un 5xx, un corte), espera 3 minutos y
@@ -766,24 +984,204 @@ def publicar(base_url):
         intentar("tiktok", lambda: pub.tiktok(video_local, p["caption"], cfg.get("tiktok_privacidad", "SELF_ONLY")))
     if quiere.get("facebook"):
         intentar("facebook", lambda: pub.facebook_reel(video_local, p["caption"], p["titulo"]))
+    return resultados
 
-    historial = util.leer_json("data/historial.json", [])
+
+def _anotar_historial(p, resultados):
+    historial = util.leer_json("data/historial.json", []) or []
+    extra = {}
+    if p.get("partes"):
+        extra = {"parte": p["partes"]["n"], "partes_total": p["partes"]["total"], "carpeta_base": p.get("base")}
     historial.append({"fecha": p["fecha"], "turno": p.get("turno", 1), "hora": util.ahora().strftime("%H:%M"),
                       "serie": p["serie"], "titulo": p["titulo"], "fuentes": p["fuentes"], "resultados": resultados,
                       "guion": p.get("guion", "")[:400], "tema_id": p.get("tema_id", ""),
-                      **({"capitulo_serie": p["capitulo_serie"]} if p.get("capitulo_serie") else {})})
+                      **({"capitulo_serie": p["capitulo_serie"]} if p.get("capitulo_serie") else {}), **extra})
     util.guardar_json("data/historial.json", historial[-400:])
+
+
+def _rehacer_partes(cfg, p, serie, cambios, version, pedido):
+    """Rehace las 2 partes juntas con tus cambios (así siguen siendo una sola historia)."""
+    from . import escritor, sagas
+    p2 = p["parte2"]
+    util.log(f"Rehago las 2 partes (versión {version}) con tus cambios:", cambios)
+    c1, c2 = p["contenido"], p2["contenido"]
+    try:
+        if cambios:
+            palabras = int((cfg.get("partes") or {}).get("palabras_max", 150))
+            c1, c2 = escritor.aplicar_cambios_partes(serie, c1, c2, cambios, palabras)
+    except Exception as e:  # noqa
+        util.avisar("No pude aplicar los cambios a las partes", f"Siguen las anteriores. Motivo: {util.ocultar(e)}")
+        return
+    if (p.get("saga") or {}).get("info"):
+        serie = sagas.nombre(serie, p["saga"]["info"])
+    otros_clips = any(x in cambios.lower() for x in ("clip", "imagen", "imágen", "fondo", "toma", "visual", "foto"))
+    evitar1 = set((p.get("video") or {}).get("clips_ids") or []) if otros_clips else set()
+    evitar2 = set((p2.get("video") or {}).get("clips_ids") or []) if otros_clips else set()
+    n1, n2 = f'{p["base"]}-v{version}', f'{p2["base"]}-v{version}'
+    try:
+        nueva1 = _producir(cfg, p["serie"], serie, c1, [], [], p.get("firma_base", cfg.get("firma", "")), p["fecha"],
+                           p.get("turno", 1), n1, evitar=evitar1, version=version, parte={"n": 1, "total": 2})
+        nueva2 = _producir(cfg, p["serie"], serie, c2, [], [], p.get("firma_base", cfg.get("firma", "")), p["fecha"],
+                           p.get("turno", 1), n2, evitar=evitar2, version=version, parte={"n": 2, "total": 2},
+                           cuadro_fijo=SITIO / n1 / "_cuadro.jpg")
+    except Exception as e:  # noqa
+        util.avisar("No pude rehacer las partes", f"Salen las anteriores. Motivo: {util.ocultar(e)}")
+        return
+    for n in (n1, n2):
+        (SITIO / n / "_cuadro.jpg").unlink(missing_ok=True)
+    nueva1["base"], nueva2["base"] = p["base"], p2["base"]
+    for k in ("partes", "capitulo_serie", "control_repetidos"):
+        if p.get(k):
+            nueva1[k] = p[k]
+        if p2.get(k):
+            nueva2[k] = p2[k]
+    if p.get("saga"):
+        nueva1["saga"] = dict(p["saga"], proximo=c2.get("proximo") if isinstance(c2.get("proximo"), dict)
+                              else p["saga"].get("proximo"))
+    nueva1["cambios_pedidos"] = (p.get("cambios_pedidos") or []) + [cambios]
+    nueva1["pedido_creado"] = pedido.get("creado", "")
+    nueva1["parte2"] = nueva2
+    util.guardar_json("out/publicacion.json", nueva1)
+    anteriores = [x for x in (util.leer_json("data/sitio.json", []) or []) if x.get("carpeta") not in (n1, n2)]
+    _anotar_sitio(anteriores, nueva1)
+    util.log("Versión nueva de las 2 partes lista:", nueva1["titulo"])
+
+
+def publicar(base_url):
+    from . import publicar as pub
+    cfg = util.config()
+    p = util.leer_json("out/publicacion.json")
+    base = base_url.rstrip("/") + "/"
+    decision = (util.leer_json("out/decision.json", {}) or {}).get("decision", "publicar")
+    if decision == "cancelar":
+        historial = util.leer_json("data/historial.json", []) or []
+        historial.append({"fecha": p["fecha"], "turno": p.get("turno", 1), "hora": util.ahora().strftime("%H:%M"),
+                          "serie": p["serie"], "titulo": p["titulo"], "fuentes": p["fuentes"], "resultados": {},
+                          "cancelado": True})
+        util.guardar_json("data/historial.json", historial[-400:])
+        util.avisar("No se publicó", "Pediste que este video no salga hoy.")
+        try:
+            pub.mail(f'No se publicó (lo pediste): {p["titulo"]}',
+                     f'<p>Como pediste, <b>{html.escape(p["titulo"])}</b> no se publicó. Si lo querés subir a mano, '
+                     f'acá está el <a href="{base}{p["archivos"]["video"]}">video</a> (el link dura {_dias_pagina()} días).</p>')
+        except Exception as ex:  # noqa
+            util.log("No pude mandar el mail:", ex)
+        return
+    if p.get("prueba"):
+        return _publicar_prueba(p, cfg, base, base_url)
+    resultados = _subir(p, cfg, base)
+    _anotar_historial(p, resultados)
     if p.get("saga") and any(r.get("ok") for r in resultados.values()):
         from . import sagas  # el video salió: recién ahora queda anunciado el próximo capítulo
         sagas.anotar(p["saga"]["clave"], {"proximo": p["saga"].get("proximo")}, p["saga"]["info"], p["fecha"])
     _marcar_tema(p, resultados)
     _registro(p, resultados, base)
-    _mail_diario(p, resultados, base)
+    p2, res2 = p.get("parte2"), None
+    if p2:
+        res2 = _publicar_parte2(p, p2, resultados, cfg, base)
+    _mail_diario(p, resultados, base, p2, res2)
     resumen(base_url, resultados)
 
     if resultados and not any(r["ok"] for r in resultados.values()):
         util.log("No se pudo publicar en ninguna red")
         sys.exit(1)
+
+
+# ---------------------------------------------------------------- reels de prueba
+PRUEBAS = "data/pruebas.json"
+
+
+def _publicar_prueba(p, cfg, base, base_url):
+    """Sube las 2 versiones (A y B, con distinto gancho) como reels de prueba de Instagram. No van a YouTube ni a
+    Facebook ni al perfil: Instagram se las muestra primero a gente que no nos sigue y, con SS_PERFORMANCE, pasa
+    sola al perfil la que rinde bien. Unos días después, la fábrica anota qué gancho ganó (data/pruebas.json)."""
+    from . import publicar as pub
+    modo = str((_prueba_cfg(cfg) or {}).get("graduacion", "SS_PERFORMANCE")).upper()
+    if not (cfg.get("publicar") or {}).get("instagram_reel"):
+        util.log("Instagram está apagado en config.json: no hay reels de prueba.")
+        return
+    todos = {}
+    for x in [p] + ([p["version_b"]] if p.get("version_b") else []):
+        res = {}
+        try:
+            mid = pub.instagram_reel(base + (x["archivos"].get("video_ig") or x["archivos"]["video"]),
+                                     base + x["archivos"]["portada"], x["caption"], prueba=modo)
+            res["instagram_reel"] = {"ok": True, "id": mid, "prueba": modo}
+        except Exception as e:  # noqa
+            res["instagram_reel"] = {"ok": False, "error": str(e)[:300]}
+        util.log(f'Reel de prueba {x["prueba"]["version"]}:', res["instagram_reel"])
+        historial = util.leer_json("data/historial.json", []) or []
+        historial.append({"fecha": x["fecha"], "turno": 3, "hora": util.ahora().strftime("%H:%M"), "serie": x["serie"],
+                          "titulo": x["titulo"], "fuentes": x["fuentes"], "resultados": res, "prueba": True,
+                          "version": x["prueba"]["version"], "gancho": x["prueba"]["gancho"][:200],
+                          "guion": x.get("guion", "")[:400]})
+        util.guardar_json("data/historial.json", historial[-400:])
+        todos[x["prueba"]["version"]] = res["instagram_reel"]
+        _registro(x, res, base)
+    resumen(base_url, {f"reel de prueba {k}": v for k, v in todos.items()})
+    if not any(v.get("ok") for v in todos.values()):
+        util.log("No salió ningún reel de prueba")
+        sys.exit(1)
+
+
+def _evaluar_pruebas(dias=3):
+    """Mira cómo les fue a las versiones A y B de los reels de prueba de hace `dias` o más, y anota el ganador."""
+    from . import publicar as pub
+    datos = util.leer_json(PRUEBAS, {}) or {}
+    hasta = (util.ahora() - util.timedelta(days=dias)).strftime("%Y-%m-%d")
+    grupos = {}
+    for h in util.leer_json("data/historial.json", []) or []:
+        if h.get("prueba") and h.get("fecha", "") <= hasta and h["fecha"] not in datos:
+            if (h.get("resultados") or {}).get("instagram_reel", {}).get("ok"):
+                grupos.setdefault(h["fecha"], []).append(h)
+    for fecha, lista in grupos.items():
+        if len(lista) < 2:
+            continue
+        fila = {"serie": lista[0]["serie"], "titulo": lista[0]["titulo"]}
+        for h in lista:
+            m = pub.instagram_metricas(h["resultados"]["instagram_reel"]["id"])
+            fila[h.get("version", "?")] = {"gancho": h.get("gancho", ""), "vistas": int(m.get("views", m.get("reach", 0)) or 0),
+                                          "compartidos": m.get("shares", 0), "guardados": m.get("saved", 0)}
+        a, b = fila.get("A", {}), fila.get("B", {})
+        if a and b and max(a["vistas"], b["vistas"]) > 0:
+            fila["ganador"] = "A" if a["vistas"] >= b["vistas"] else "B"
+        datos[fecha] = fila
+        util.log("Prueba de ganchos", fecha, "→", fila.get("ganador", "sin datos"), a.get("vistas"), "vs", b.get("vistas"))
+    if grupos:
+        util.guardar_json(PRUEBAS, dict(sorted(datos.items())[-60:]))
+
+
+def _bloque_pruebas(cuantas=6):
+    """Para el guionista: los ganchos que ganaron (y perdieron) en las últimas pruebas."""
+    datos = util.leer_json(PRUEBAS, {}) or {}
+    lineas = []
+    for fecha, f in sorted(datos.items())[-cuantas:]:
+        g = f.get("ganador")
+        if g in ("A", "B"):
+            otro = "B" if g == "A" else "A"
+            lineas.append(f'- Ganó «{f[g]["gancho"]}» ({f[g]["vistas"]} vistas) contra «{f[otro]["gancho"]}» '
+                          f'({f[otro]["vistas"]})')
+    if not lineas:
+        return ""
+    return ("\n\nPRUEBAS DE GANCHOS (reels de prueba: la misma historia con dos arranques distintos). Usalo para "
+            "elegir cómo arrancar, sin copiar las frases:\n" + "\n".join(lineas))
+
+
+def _publicar_parte2(p1, p2, res1, cfg, base):
+    """La parte 2 sale unos minutos después y SOLO en las redes donde ya salió la parte 1. En las otras queda
+    pendiente: «Reintentar publicación» sube primero la parte 1 y recién después la 2."""
+    import time
+    espera = int((p1.get("partes") or {}).get("espera_minutos", 10))
+    redes_ok = {r for r, x in res1.items() if x.get("ok")}
+    saltear = {r: "espera a que salga la parte 1 en esta red" for r in (cfg.get("publicar") or {})
+               if (cfg.get("publicar") or {}).get(r) and r not in redes_ok and r != "instagram_carrusel"}
+    if redes_ok:
+        util.log(f"Parte 1 publicada en {', '.join(sorted(redes_ok))}. Espero {espera} minutos para la parte 2.")
+        time.sleep(max(0, espera) * 60)
+    res2 = _subir(p2, cfg, base, solo=redes_ok, saltear=saltear)
+    _anotar_historial(p2, res2)
+    _registro(p2, res2, base)
+    return res2
 
 
 def resumen(base_url, res=None):
@@ -840,16 +1238,28 @@ def _faltas_mail(p):
         return ""
 
 
-def _mail_diario(p, res, base):
+def _mail_diario(p, res, base, p2=None, res2=None):
     from . import publicar as pub
     e = html.escape
     filas = "".join(
         f'<li><b>{e(red)}</b>: {"✅ publicado" if r["ok"] else "❌ " + e(r["error"])}</li>' for red, r in res.items())
+    if p2 is not None:
+        filas = "<li><b>Parte 1</b><ul>" + filas + "</ul></li><li><b>Parte 2</b><ul>" + "".join(
+            f'<li><b>{e(red)}</b>: ' + ("✅ publicado" if r["ok"] else ("⏸️ " if r.get("espera_parte1") else "❌ ")
+                                        + e(r["error"])) + '</li>' for red, r in (res2 or {}).items()) + "</ul></li>"
     estado = util.leer_json("data/estado.json", {})
     aviso = f'<p style="color:#b00">⚠️ {e(estado["ig_aviso"])}</p>' if estado.get("ig_aviso") else ""
     if res.get("instagram_reel") and not res["instagram_reel"]["ok"]:
         aviso += ('<p style="color:#b00">⚠️ <b>No salió en Instagram.</b> Bajá el video del link de abajo y subilo '
                   'a mano como Reel, con la portada y el texto de este mail.</p>')
+    if p2 is not None and any(r.get("espera_parte1") for r in (res2 or {}).values()):
+        aviso += ('<p style="color:#b00">⏸️ <b>La parte 2 quedó esperando</b> en las redes donde no salió la parte 1. '
+                  'Entrá a Actions → <b>Reintentar publicación</b> → Run workflow: sube primero la parte 1 y después '
+                  'la 2. (YouTube no se reintenta solo: si falló ahí, subí las 2 a mano en orden.)</p>')
+    if p2 is not None:
+        a2 = p2["archivos"]
+        aviso += (f'<p><b>Parte 2:</b> {e(p2["titulo"])} · <a href="{base}{a2["video"]}">Video</a> · '
+                  f'<a href="{base}{a2["portada"]}">Portada</a></p>')
     cuerpo = (f'<h2>{e(p["serie_nombre"])}: {e(p["titulo"])}</h2><ul>{filas}</ul>{aviso}'
               f'<p><a href="{base}{p["archivos"]["video"]}">Video</a> · '
               f'<a href="{base}{p["archivos"]["portada"]}">Portada</a> · '
@@ -863,7 +1273,9 @@ def _mail_diario(p, res, base):
               f'<hr><p style="color:#666">{e(p["guion"])}</p>')
     try:
         segundo = " (2º del día)" if p.get("turno", 1) == 2 else ""
-        pub.mail(f'Short del día{segundo}: {p["titulo"]}', cuerpo)
+        if p2 is not None:
+            segundo = " (historia en 2 partes)"
+        pub.mail(f'Short del día{segundo}: {(p.get("contenido") or {}).get("titulo_base") or p["titulo"]}', cuerpo)
     except Exception as ex:  # noqa
         util.log("No pude mandar el mail:", ex)
 
@@ -877,6 +1289,7 @@ def _rendimiento(cfg, clave_yt, dias=30, entradas=None):
     desde = (util.ahora() - util.timedelta(days=dias)).strftime("%Y-%m-%d")
     recientes = con_reintentos(list(entradas)) if entradas is not None else None
     recientes = recientes if entradas is not None else [h for h in hist if h.get("fecha", "") >= desde]
+    recientes = [h for h in recientes if not h.get("prueba")]  # los reels de prueba no cuentan para las series
     yt_ids = [h["resultados"]["youtube"]["id"] for h in recientes
               if h.get("resultados", {}).get("youtube", {}).get("ok")]
     yt = investigar.estadisticas_youtube(yt_ids, clave_yt) if (clave_yt and yt_ids) else {}
@@ -953,8 +1366,12 @@ def _objetivo(cfg, momento=None, turno=1):
     return momento.replace(hour=hh, minute=mm, second=0, microsecond=0)
 
 
-def _hora_tope(cfg, ahora):
-    """Hasta qué hora se puede publicar un video atrasado: hora_maxima + tolerancia_minutos (20:00 + 30)."""
+def _hora_tope(cfg, ahora, turno=1):
+    """Hasta qué hora se puede publicar un video atrasado: hora_maxima + tolerancia_minutos (20:00 + 30).
+    Los reels de prueba (turno 3) van después de los videos del día: su tope es su hora + 1 hora."""
+    if turno == 3:
+        o = _objetivo(cfg, ahora, 3)
+        return o + util.timedelta(minutes=60) if o else None
     h = cfg.get("hora_maxima")
     if not h:
         return None
@@ -978,7 +1395,7 @@ def siguiente():
         from . import revision
         if revision.cancelado(hoy, t):
             continue
-        tope = _hora_tope(cfg, ahora)
+        tope = _hora_tope(cfg, ahora, t)
         if (objetivo - ahora).total_seconds() / 60 >= -TARDE_MAX and (not tope or ahora <= tope):
             elegido = str(t)
             break
@@ -1011,7 +1428,7 @@ def _toca_turno(cfg, ahora, turno):
     if 0 < faltan <= ANTICIPO_MAX:
         return True, (f"faltan {faltan:.0f} minutos para las {objetivo:%H:%M}: lo armo ahora y espero "
                       f"hasta esa hora para publicar"), objetivo
-    tope = _hora_tope(cfg, ahora)
+    tope = _hora_tope(cfg, ahora, turno)
     if -TARDE_MAX <= faltan <= 0 and tope and ahora > tope:
         return False, (f"el aviso de GitHub llegó tarde ({ahora:%H:%M}) y ya pasó el máximo de las "
                        f"{cfg.get('hora_maxima', '20:00')} (+{cfg.get('tolerancia_minutos', 30)} min): hoy no sale"), objetivo
@@ -1026,13 +1443,14 @@ def toca():
     Si tocan los dos, va primero el de horario más temprano (el otro arranca con el aviso siguiente)."""
     cfg = util.config()
     try:
-        turno = 2 if int(os.getenv("TURNO_MANUAL") or 1) == 2 else 1
+        turno = int(os.getenv("TURNO_MANUAL") or 1)
+        turno = turno if turno in (2, 3) else 1
     except ValueError:
         turno = 1
     si, motivos = True, ["ejecución manual"]
     if os.getenv("ENCADENADO") == "true":  # corrida que largó la anterior para el otro turno: se chequea igual
         ahora, hoy = util.ahora(), util.ahora().strftime("%Y-%m-%d")
-        tope = _hora_tope(cfg, ahora)
+        tope = _hora_tope(cfg, ahora, turno)
         if _ya_salio(hoy, turno):
             si, motivos = False, [f"encadenada: el turno {turno} ya se publicó"]
         elif _intentos(hoy, turno) >= INTENTOS_MAX:
@@ -1101,7 +1519,10 @@ def online(base_url):
     """Espera a que el video nuevo se pueda ver en la página (Instagram lo baja de ahí)."""
     import time
     p = util.leer_json("out/publicacion.json")
-    url = base_url.rstrip("/") + "/" + p["archivos"]["video"]
+    if p.get("parte2"):  # las 2 partes van en el mismo paquete: con que esté la 2, está todo
+        url = base_url.rstrip("/") + "/" + p["parte2"]["archivos"]["video"]
+    else:
+        url = base_url.rstrip("/") + "/" + p["archivos"]["video"]
     for _ in range(36):
         try:
             r = util.pedir("HEAD", url, intentos=1, timeout=30)
@@ -1121,6 +1542,9 @@ def listo(base_url):
     e = html.escape
     cfg = util.config()
     p = util.leer_json("out/publicacion.json")
+    if p.get("prueba"):
+        util.log("Reels de prueba: no mando mail de revisión (salen solos, solo a gente que no nos sigue).")
+        return
     base = base_url.rstrip("/") + "/"
     objetivo = _objetivo(cfg, turno=_turno())
     cuando = (f"hoy a las {objetivo:%H:%M}" if objetivo and objetivo > util.ahora()
@@ -1135,6 +1559,17 @@ def listo(base_url):
     if placas and ((tema and tema.get("carrusel_ig")) or p.get("serie") in _series_con_carrusel(cfg)):
         pedido += ('<p><b>En Instagram sale también como carrusel:</b> '
                    + " · ".join(f'<a href="{base}{x}">{i}</a>' for i, x in enumerate(placas, 1)) + '</p>')
+    p2 = p.get("parte2")
+    if p2:
+        espera = (p.get("partes") or {}).get("espera_minutos", 10)
+        g = p.get("partes") or {}
+        pedido += (f'<p>🧩 <b>Historia en 2 partes.</b> La parte 1 sale {cuando} y la parte 2, {espera} minutos después '
+                   f'(solo en las redes donde haya salido la 1). Si pedís cambios, se aplican a las 2 juntas.</p>'
+                   f'<p><b>Parte 2:</b> {e(p2["titulo"])} · <a href="{base}{p2["archivos"]["video"]}">▶️ Ver la parte 2</a> · '
+                   f'<a href="{base}{p2["archivos"]["portada"]}">Portada</a></p>'
+                   + (f'<p><b>Fuentes:</b> {e("; ".join(g.get("fuentes") or []))}</p>' if g.get("fuentes") else "")
+                   + (f'<p style="color:#666"><b>Otras historias que se propusieron:</b> {e(" · ".join(g.get("otras") or []))}</p>'
+                      if g.get("otras") else ""))
     cuerpo = (f'<h2>{e(p["serie_nombre"])}: {e(p["titulo"])}</h2>{pedido}'
               f'<p><b>Sale {cuando}</b> en Instagram, YouTube y Facebook{version}. '
               f'Si no hacés nada, se publica solo.</p>'
@@ -1144,10 +1579,13 @@ def listo(base_url):
               f'elegí qué hacer (pedir cambios, publicar ya o no publicar hoy), escribí qué cambiar y tocá '
               f'<b>Run workflow</b>. En unos 10 minutos te llega la versión nueva.</p>'
               f'<p><b>Texto:</b><br>{e(p["caption"]).replace(chr(10), "<br>")}</p>'
-              f'<hr><p style="color:#666"><b>Guion:</b> {e(p["guion"])}</p>'
+              f'<hr><p style="color:#666"><b>Guion{" de la parte 1" if p2 else ""}:</b> {e(p["guion"])}</p>'
+              + (f'<p style="color:#666"><b>Guion de la parte 2:</b> {e(p2["guion"])}</p>' if p2 else "") +
               f'<p style="color:#666">Al subirlo a TikTok, activá «Contenido generado por IA» en Más opciones.</p>')
     try:
         segundo = " (2º del día)" if p.get("turno", 1) == 2 else ""
+        if p2:
+            segundo = " (historia en 2 partes)"
         pub.mail(f'Listo para revisar{segundo}: {p["titulo"]}', cuerpo)
     except Exception as ex:  # noqa
         util.log("No pude mandar el mail:", ex)
@@ -1393,11 +1831,16 @@ REINTENTABLES = ("instagram_reel", "instagram_carrusel", "facebook")
 REINTENTOS = "data/reintentos.json"  # aparte del historial, para no chocar con la publicación del día
 
 
+def _clave_reintento(h):
+    """fecha#turno (y #p2 para la parte 2 de una historia en partes)."""
+    return f'{h.get("fecha")}#{h.get("turno", 1)}' + ("#p2" if int(h.get("parte") or 1) == 2 else "")
+
+
 def con_reintentos(historial):
     """El historial con lo que salió después en un reintento (pisa el error de ese día)."""
     reint = util.leer_json(REINTENTOS, {}) or {}
     for h in historial:
-        extra = reint.get(f'{h.get("fecha")}#{h.get("turno", 1)}')
+        extra = reint.get(_clave_reintento(h))
         if extra:
             h["resultados"] = {**(h.get("resultados") or {}), **extra}
     return historial
@@ -1432,13 +1875,24 @@ def reintentar(cuales=""):
     reint = util.leer_json(REINTENTOS, {}) or {}
     informe, alguno = [], False
     for h in historial:
-        if h.get("cancelado") or h.get("fecha", "") < desde:
+        if h.get("cancelado") or h.get("prueba") or h.get("fecha", "") < desde:
             continue
-        nombre = _carpeta(h["fecha"], h.get("turno", 1))
-        if elegidos and nombre not in elegidos and h["fecha"] not in elegidos:
+        nombre = h.get("carpeta_base") or _carpeta(h["fecha"], h.get("turno", 1))
+        principal = _carpeta(h["fecha"], h.get("turno", 1))
+        if elegidos and nombre not in elegidos and principal not in elegidos and h["fecha"] not in elegidos:
             continue
         res = h.setdefault("resultados", {})
         faltan = [r for r in REINTENTABLES if r in res and not res[r].get("ok") and quiere.get(r)]
+        if int(h.get("parte") or 1) == 2:
+            # la parte 2 sale en una red recién cuando ahí ya está la parte 1
+            p1 = next((x for x in historial if x.get("fecha") == h["fecha"] and x.get("turno", 1) == h.get("turno", 1)
+                       and int(x.get("parte") or 1) == 1 and x.get("partes_total")), None)
+            listos = {r for r, x in ((p1 or {}).get("resultados") or {}).items() if x.get("ok")}
+            esperan = [r for r in faltan if r not in listos]
+            if esperan:
+                informe.append((h["titulo"], {r: {"ok": False, "error": "sigue esperando: la parte 1 todavía no salió "
+                                                                       "en esta red"} for r in esperan}))
+            faltan = [r for r in faltan if r in listos]
         if not faltan:
             continue
         carpetas = [x for x in sitio if x.get("carpeta") == nombre or str(x.get("carpeta", "")).startswith(nombre + "-v")]
@@ -1473,8 +1927,9 @@ def reintentar(cuales=""):
             except Exception as e:  # noqa
                 nuevos[red] = {"ok": False, "error": str(e)[:300]}
             util.log(red, nuevos[red])
-        clave_r = f'{h["fecha"]}#{h.get("turno", 1)}'
+        clave_r = _clave_reintento(h)
         reint[clave_r] = {**reint.get(clave_r, {}), **nuevos}
+        res.update(nuevos)  # así, si era la parte 1, la parte 2 (que viene después) ya sabe que salió
         informe.append((h["titulo"], nuevos))
     util.guardar_json(REINTENTOS, reint)
     if not informe:
@@ -1497,7 +1952,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("accion", choices=["generar", "publicar", "resumen", "reporte", "toca", "siguiente", "esperar", "probar",
                                        "rehacer", "listo", "revisar", "online", "mejoras", "sugerencia", "tiktok",
-                                       "reintentar", "preparar_capitulo", "corregir_capitulo"])
+                                       "reintentar", "preparar_capitulo", "corregir_capitulo", "muestra_partes"])
     ap.add_argument("--ultima", action="store_true")
     ap.add_argument("--base-url", default="")
     ap.add_argument("--simulado", action="store_true")
@@ -1509,6 +1964,8 @@ if __name__ == "__main__":
             siguiente()
         elif a.accion == "preparar_capitulo":
             preparar_capitulo()
+        elif a.accion == "muestra_partes":
+            muestra_partes()
         elif a.accion == "corregir_capitulo":
             corregir_capitulo()
         elif a.accion == "mejoras":

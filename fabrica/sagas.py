@@ -19,6 +19,7 @@ def activa(cfg, clave):
 def numero(historial, clave):
     """Capítulo que toca: los videos de la serie ya publicados + 1."""
     hechos = [h for h in historial if h.get("serie") == clave and not h.get("cancelado")
+              and int(h.get("parte") or 1) == 1 and not h.get("prueba")  # las 2 partes son un solo capítulo
               and any(isinstance(r, dict) and r.get("ok") for r in (h.get("resultados") or {}).values())]
     return len(hechos) + 1
 
@@ -47,7 +48,7 @@ def pendiente(clave):
     return (util.leer_json(PROXIMOS, {}) or {}).get(clave)
 
 
-def preparar(cfg, clave, serie, historial, turno=None):
+def preparar(cfg, clave, serie, historial, turno=None, partes=False):
     """Le suma al prompt de la serie el número, la historia prometida y el anuncio del próximo. Devuelve (serie, info)."""
     if not activa(cfg, clave):
         return serie, None
@@ -58,8 +59,9 @@ def preparar(cfg, clave, serie, historial, turno=None):
         extra.append("HOY TOCA LA HISTORIA QUE ANUNCIAMOS en el capítulo anterior: «" + info["prometido"]["tema"].strip() +
                      "». Contá exactamente esa historia (con datos reales y verificables); la gente la está esperando.")
     cuando = info["dia"] or "en el próximo capítulo"
+    donde = "de la PARTE 2 (nunca en la parte 1)" if partes else ""
     extra.append(
-        "CIERRE OBLIGATORIO: la última escena anuncia el próximo capítulo de esta serie, que sale " + cuando + ". "
+        f"CIERRE OBLIGATORIO {donde}: la última escena anuncia el próximo capítulo de esta serie, que sale " + cuando + ". "
         "Elegí vos una historia real, distinta de la de hoy y de los títulos ya publicados, que dé muchas ganas de "
         "volver. Anunciala en una sola frase con intriga, sin contar el final (ej.: \"" + cuando.capitalize() +
         ", el argentino que rechazó 300 millones… y no se arrepiente\"), y terminá con \"Seguinos para no "

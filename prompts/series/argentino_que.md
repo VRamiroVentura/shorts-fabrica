@@ -12,3 +12,4 @@ Reglas: solo personas reales y hechos públicos verificables. Nada de vida priva
 - Hashtags: #argentina más los del tema, por ejemplo #negocios #emprendedores #historias #plata.
 
 - Título y descripción: siempre con el nombre de la persona (y la empresa o la cifra si la hay): la gente los busca.
+- Variá el tipo de historia: no siempre "rechazó millones". También el que se fundió y volvió, el que inventó algo que usamos todos, el que le ganó a un gigante, el que se adelantó a una moda, el que empezó con un detalle mínimo. La cifra y el nombre conocido siguen siendo lo que más pega.

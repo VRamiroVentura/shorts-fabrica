@@ -253,7 +253,7 @@ def _estilo(d):
     return e if e in graficos.ESTILOS else None
 
 
-def validar(d):
+def validar(d, carrusel_min=4):
     DIBUJITOS_FALTANTES.clear()
     escenas = []
     for e in d.get("escenas", []):
@@ -283,7 +283,7 @@ def validar(d):
         raise ValueError(f"Guion corto: {len(escenas)} escenas")
     if palabras > 320:  # si se pasa un poco, después lo recorta _ajustar_largo (y la voz se acelera un poco)
         raise ValueError(f"Guion largo: {palabras} palabras")
-    if len(carrusel) < 4:
+    if len(carrusel) < carrusel_min:
         raise ValueError(f"Carrusel corto: {len(carrusel)} placas")
     tags = []
     for h in d.get("hashtags", []):
@@ -293,12 +293,16 @@ def validar(d):
     if "#argentina" not in tags:
         tags.append("#argentina")
     mini = d.get("miniatura") or {}
+    l1 = _siglas(_limpiar(mini.get("linea1") or d.get("titulo")), True)
+    l2 = _siglas(_limpiar(mini.get("linea2")))
+    if re.search(r"\d", l1 or "") and re.search(r"\d", l2 or ""):
+        l2 = ""  # dos cifras distintas en la portada confunden ("555M" arriba y "€110.683.300" abajo)
     return {
         "titulo": _titulo_corto(_siglas(_limpiar(d.get("titulo")), True)),
         "descripcion": _siglas(_limpiar(d.get("descripcion")), True),
         "hashtags": tags[:8],
-        "miniatura": {"linea1": _siglas(_limpiar(mini.get("linea1") or d.get("titulo")), True),
-                      "linea2": _siglas(_limpiar(mini.get("linea2"))),
+        "miniatura": {"linea1": l1,
+                      "linea2": l2,
                       "emoji": _emoji(mini.get("emoji"), escenas[0]["emoji"]),
                       "prompt": str(mini.get("prompt") or escenas[0]["prompt"])},
         "escenas": escenas,
@@ -465,3 +469,183 @@ def aplicar_cambios(serie, contenido, cambios):
     nuevo = validar(gemini(sistema, pedido, temperatura=0.5))
     util.log("Guion con tus cambios:", nuevo["titulo"], f'({nuevo["palabras"]} palabras)')
     return _ajustar_largo(sistema, nuevo, int(serie.get("palabras_max") or LARGO_MAX))
+
+
+# ---------------------------------------------------------------- historias en 2 partes
+PROPONER = """Sos el editor de una cuenta argentina de videos cortos sin cara (@ramacontable): historias reales de plata,
+negocios, estafas y lugares, contadas en 2 partes para que la gente entre al perfil a ver cómo sigue.
+Proponé {n} historias reales para hoy, de las series que te paso. Cada una: una persona o empresa con nombre conocido
+(que con decir el apellido o la marca se sepa de quién se habla) y una historia que casi nadie conoce entera, que
+atrape a mucha gente y que se pueda contar con datos reales y verificables (si no estás seguro de los datos, no la
+propongas). Nada que dependa de violencia explícita. Preferí casos argentinos o muy cercanos; de afuera solo si son
+poco conocidos acá. Nada que se parezca a lo ya publicado.
+Puntuá cada una del 1 al 10 según cuánto puede pegar (nombre conocido, misterio, plata, sorpresa, si da para cortar
+en el momento justo) y decí dónde cortaría la parte 1.
+Respondé solo con JSON: {{"historias": [{{"serie": "clave de la serie", "historia": "qué se cuenta, en una frase",
+"protagonista": "nombre", "corte": "dónde termina la parte 1", "fuentes": ["Medio: tema"], "puntaje": 8}}]}}"""
+
+
+def proponer(series, titulos_previos, n=3):
+    """Gemini propone `n` historias para contar en partes y las ordena de la que más puede pegar a la que menos.
+    `series`: {clave: (nombre, instrucciones)}."""
+    sistema = _prompt("maestro.md")
+    detalle = "\n\n".join(f"SERIE «{nombre}» (clave: {clave}):\n{prompt[:2500]}" for clave, (nombre, prompt) in series.items())
+    pedido = (PROPONER.format(n=n) + "\n\n" + detalle + "\n\nYa publicado (no repetir ni hacer variantes):\n"
+              + ("\n".join("- " + t for t in titulos_previos[:60]) or "- (nada)"))
+    r = gemini(sistema, pedido, temperatura=0.9)
+    salida = []
+    for h in (r or {}).get("historias") or []:
+        if isinstance(h, dict) and h.get("serie") in series and str(h.get("historia") or "").strip():
+            try:
+                h["puntaje"] = float(h.get("puntaje") or 0)
+            except (TypeError, ValueError):
+                h["puntaje"] = 0.0
+            salida.append(h)
+    salida.sort(key=lambda h: -h["puntaje"])
+    util.log("Historias propuestas:", [f'{h["serie"]}: {h.get("protagonista")} ({h["puntaje"]:.0f})' for h in salida])
+    return salida
+
+
+def _rotulos_parte(p, n):
+    """Título y miniatura iguales en las dos partes; el título lleva la parte."""
+    base = re.sub(r"\s*[\(\[\-–·|]?\s*parte\s*\d\s*[\)\]]?\s*$", "", p["titulo"], flags=re.I).strip()
+    base = _titulo_corto(base, 48)
+    p["titulo_base"] = base
+    p["titulo"] = f"{base} · Parte {n}"
+    return p
+
+
+def _validar_partes(d):
+    if not isinstance(d, dict) or not isinstance(d.get("parte1"), dict) or not isinstance(d.get("parte2"), dict):
+        raise ValueError("La IA no devolvió las 2 partes")
+    p1, p2 = validar(d["parte1"], carrusel_min=0), validar(d["parte2"], carrusel_min=0)
+    p2["miniatura"] = dict(p1["miniatura"])  # la misma portada en las dos
+    p2["hashtags"] = p1["hashtags"]
+    fuentes = [str(x).strip()[:160] for x in (d.get("fuentes") or []) if str(x).strip()][:5]
+    fotos = [str(x).strip()[:80] for x in (d.get("fotos_buscar") or []) if str(x).strip()][:4]
+    if not fotos and str(d.get("protagonista") or "").strip():
+        fotos = [str(d["protagonista"]).strip()[:80]]
+    for n, p in ((1, p1), (2, p2)):
+        p["fotos_buscar"] = fotos
+        _rotulos_parte(p, n)
+        p["carrusel"] = []
+        p["parte"] = n
+        p["fuentes_historia"] = fuentes
+    p2["titulo"] = f'{p1["titulo_base"]} · Parte 2'
+    p2["titulo_base"] = p1["titulo_base"]
+    if d.get("proximo") and not p2.get("proximo"):
+        p2["proximo"] = d["proximo"]
+    return p1, p2, {"historia": str(d.get("historia") or "")[:300], "protagonista": str(d.get("protagonista") or "")[:120],
+                    "fuentes": fuentes, "fotos_buscar": fotos}
+
+
+def _para_ia_partes(p1, p2, info):
+    quitar = ("parte", "fuentes_historia", "titulo_base", "fotos_buscar")
+    limpio = lambda p: {k: v for k, v in _para_ia(p).items() if k not in quitar}  # noqa
+    return {"historia": info.get("historia", ""), "protagonista": info.get("protagonista", ""),
+            "fuentes": info.get("fuentes", []), "fotos_buscar": info.get("fotos_buscar", []),
+            "parte1": limpio(p1), "parte2": limpio(p2)}
+
+
+def _largo_partes(sistema, p1, p2, info, maximo):
+    largas = [n for n, p in ((1, p1), (2, p2)) if p["palabras"] > maximo]
+    if not largas:
+        return p1, p2, info
+    util.log("Partes largas:", [(n, (p1, p2)[n - 1]["palabras"]) for n in largas], "→ las acorto")
+    pedido = (f"Estas 2 partes de una misma historia tienen que quedar en no más de {maximo - 8} palabras cada una "
+              f"(ahora: parte 1 {p1['palabras']}, parte 2 {p2['palabras']}). Acortá solo las que se pasan. Mantené la "
+              "escena 1 de cada parte, el corte de la parte 1 (la última escena, con la intriga) y el final de la "
+              "parte 2 tal cual. Sacá primero el relleno y lo que repite una idea. No cambies nada más. Devolvé el "
+              "JSON completo con la misma forma.\n\nJSON:\n" + json.dumps(_para_ia_partes(p1, p2, info), ensure_ascii=False))
+    try:
+        n1, n2, ninfo = _validar_partes(gemini(sistema, pedido, temperatura=0.4))
+        if n1["palabras"] <= max(p1["palabras"], maximo) and n2["palabras"] <= max(p2["palabras"], maximo):
+            return n1, n2, {**info, **{k: v for k, v in ninfo.items() if v}}
+    except Exception as e:  # noqa
+        util.log("No pude acortar las partes, sigo con lo que tengo:", util.ocultar(e))
+    return p1, p2, info
+
+
+def escribir_partes(serie, fuentes, titulos_previos, palabras_max=150):
+    """Escribe la historia entera y la parte en 2 videos. Devuelve (parte1, parte2, info)."""
+    sistema = _prompt("maestro.md")
+    material, _ = _material(fuentes, 0)
+    pedido = _pedido(serie, titulos_previos, material) + "\n\n" + _prompt("partes.md")
+    try:
+        p1, p2, info = _validar_partes(gemini(sistema, pedido))
+    except Bloqueado:
+        raise
+    except Exception as e:  # noqa
+        util.log("Las partes salieron mal, pruebo de nuevo:", util.ocultar(e))
+        p1, p2, info = _validar_partes(gemini(sistema, pedido))
+    util.log("Borrador en partes:", p1["titulo_base"], f'({p1["palabras"]} + {p2["palabras"]} palabras)')
+    try:
+        revision = (_prompt("revision.md") + "\n\nSon 2 PARTES de una misma historia: revisá las dos con estas reglas, "
+                    "pero respetá las reglas de las partes: la parte 1 termina cortando en el momento de más intriga "
+                    "(sin moraleja ni cierre), la parte 2 arranca retomando con una frase de contexto y cierra la "
+                    "historia, y cada parte tiene como mucho " + str(palabras_max) + " palabras. Datos: solo los que "
+                    "sean reales y verificables; si dudás de uno, sacalo. Devolvé el JSON con la misma forma: "
+                    "{\"historia\", \"protagonista\", \"fuentes\", \"parte1\", \"parte2\"}.\n\nJSON A REVISAR:\n"
+                    + json.dumps(_para_ia_partes(p1, p2, info), ensure_ascii=False)
+                    + (("\n\nMATERIAL DE REFERENCIA:\n" + material[:9000]) if material else ""))
+        r1, r2, rinfo = _validar_partes(gemini(sistema, revision, temperatura=0.6))
+        if p1.get("proximo") and not r1.get("proximo"):
+            r1["proximo"] = p1["proximo"]
+        if p2.get("proximo") and not r2.get("proximo"):
+            r2["proximo"] = p2["proximo"]
+        p1, p2, info = r1, r2, {**info, **{k: v for k, v in rinfo.items() if v}}
+        util.log("Partes revisadas:", f'({p1["palabras"]} + {p2["palabras"]} palabras)')
+    except Exception as e:  # noqa
+        util.log("La revisión de las partes falló, uso el borrador:", util.ocultar(e))
+    prox = p2.get("proximo")
+    p1, p2, info = _largo_partes(sistema, p1, p2, info, palabras_max)
+    if prox and not p2.get("proximo"):
+        p2["proximo"] = prox
+    p1.pop("proximo", None)  # el anuncio del próximo capítulo va solo en la parte 2
+    return p1, p2, info
+
+
+def aplicar_cambios_partes(serie, p1, p2, cambios, palabras_max=150):
+    """Cambios que pediste al revisar: se aplican a las 2 partes juntas, para que sigan siendo una sola historia."""
+    sistema = _prompt("maestro.md")
+    info = {"historia": p1.get("historia", ""), "protagonista": "", "fuentes": p1.get("fuentes_historia", [])}
+    pedido = ("Estas son las 2 partes de una misma historia (JSON). El dueño de la cuenta las vio antes de publicarlas y "
+              f"pidió estos cambios:\n«{cambios.strip()}»\n\nAplicá lo que pidió al pie de la letra en la parte que "
+              "corresponda (o en las dos), y ajustá la otra solo si hace falta para que la historia siga cerrando: "
+              "la parte 1 corta en el momento de más intriga y la parte 2 retoma justo ahí. Todo lo demás dejalo "
+              "igual. Ningún dato inventado. Devolvé el JSON completo, con la misma forma.\n\n"
+              + serie.get("prompt", "") + "\n\n" + _prompt("formato.md") + "\n\n" + _prompt("partes.md")
+              + "\n\nJSON:\n" + json.dumps(_para_ia_partes(p1, p2, info), ensure_ascii=False))
+    n1, n2, ninfo = _validar_partes(gemini(sistema, pedido, temperatura=0.5))
+    if p2.get("proximo") and not n2.get("proximo"):
+        n2["proximo"] = p2["proximo"]
+    n1, n2, _ = _largo_partes(sistema, n1, n2, {**info, **ninfo}, palabras_max)
+    n1.pop("proximo", None)
+    return n1, n2
+
+
+# ---------------------------------------------------------------- reels de prueba (otro gancho)
+def gancho_alternativo(serie, contenido):
+    """Otro arranque para el mismo video (escena 1 y portada), para probar en un reel de prueba cuál engancha más."""
+    sistema = _prompt("maestro.md")
+    pedido = ("Este es el guion de un video corto (JSON). Vamos a subir dos versiones como reels de prueba para ver cuál "
+              "engancha más. Escribí OTRO arranque: una escena 1 distinta, con otra estrategia (si la original arranca "
+              "con una cifra, probá una pregunta o meter a quien mira adentro de la historia; si arranca con una "
+              "pregunta, probá el hecho más fuerte dicho de frente). Máximo 15 palabras, y tiene que seguir conectando "
+              "con la escena 2 tal cual está. Solo datos que ya estén en el guion. También otra miniatura (linea1 de 2 "
+              "a 4 palabras, linea2 de 1 a 3, sin dos cifras distintas).\nRespondé solo con JSON: {\"escena1\": "
+              "{\"texto_voz\": \"...\", \"texto_pantalla\": \"máx 7 palabras\", \"emoji\": \"...\", \"prompt\": \"...\", "
+              "\"broll\": [\"...\"]}, \"miniatura\": {\"linea1\": \"...\", \"linea2\": \"...\", \"emoji\": \"...\", "
+              "\"prompt\": \"...\"}, \"estrategia\": \"qué cambiaste, en 5 palabras\"}\n\n"
+              + serie.get("prompt", "")[:3000] + "\n\nJSON:\n" + json.dumps(_para_ia(contenido), ensure_ascii=False))
+    r = gemini(sistema, pedido, temperatura=0.9)
+    e1 = (r or {}).get("escena1") or {}
+    if not str(e1.get("texto_voz") or "").strip():
+        raise ValueError("La IA no devolvió otro gancho")
+    d = _para_ia(contenido)
+    d["escenas"] = [dict(d["escenas"][0], **{k: v for k, v in e1.items() if v})] + d["escenas"][1:]
+    d["miniatura"] = {**(d.get("miniatura") or {}), **{k: v for k, v in ((r or {}).get("miniatura") or {}).items() if v}}
+    nuevo = validar(d, carrusel_min=0)
+    nuevo["carrusel"] = contenido.get("carrusel", [])
+    nuevo["estrategia_gancho"] = str((r or {}).get("estrategia") or "")[:80]
+    return nuevo

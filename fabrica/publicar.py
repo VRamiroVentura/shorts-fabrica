@@ -184,13 +184,13 @@ def _reel_con_musica(video_url, cover_url, caption, im):
     return r.json()["id"]
 
 
-def instagram_reel(video_url, cover_url, caption):
+def instagram_reel(video_url, cover_url, caption, prueba=None):
     """Sube el Reel. Si está activa la música de Instagram, primero lo intenta con un tema de su biblioteca;
     si eso falla, sale por el camino de siempre (sin música de Instagram).
     Si Instagram falla al procesarlo (le pasa cada tanto sin motivo), lo vuelve a mandar
     con un contenedor nuevo; la última vez sin portada, por si el problema era la portada."""
     im = util.config().get("instagram_musica") or {}
-    if isinstance(im, dict) and im.get("activa"):
+    if isinstance(im, dict) and im.get("activa") and not prueba:
         try:
             return _reel_con_musica(video_url, cover_url, caption, im)
         except Exception as e:  # noqa
@@ -203,6 +203,9 @@ def instagram_reel(video_url, cover_url, caption):
     for n, con_portada in enumerate(IG_REINTENTOS, 1):
         datos = {"media_type": "REELS", "video_url": video_url, "caption": caption,
                  "share_to_feed": "true", "access_token": token}
+        if prueba:  # reel de prueba: se muestra primero a quien no nos sigue y no aparece en el perfil
+            datos.pop("share_to_feed")
+            datos["trial_params"] = json.dumps({"graduation_strategy": prueba})
         if con_portada and cover_url:
             datos["cover_url"] = cover_url
         r = util.pedir("POST", IG + "me/media", data=datos)

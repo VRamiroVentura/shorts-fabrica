@@ -381,7 +381,13 @@ def _fondos(escenas, tiempos, trabajo, seed, evitar=()):
             if x["id"] not in vistos:
                 vistos.add(x["id"])
                 unicos.append(x)
-        candidatos.append(unicos[:4])
+        unicos = unicos[:4]
+        reales = getattr(_fondos, "reales_opciones", []) or []
+        if reales:  # fotos de época de Commons: van como opciones extra y la IA decide si muestran lo que se dice
+            from . import fotos_reales
+            unicos += [f for f in fotos_reales.para_escena(reales, esc.get("texto", ""), len(candidatos))
+                       if f["id"] not in vistos]
+        candidatos.append(unicos)
     # comodines: tus clips propios primero, después algunos del banco
     comodines = [c for c in propios][:6]
     if clave:
@@ -575,6 +581,16 @@ def _fondos(escenas, tiempos, trabajo, seed, evitar=()):
                 x["clip"] = None
         revisar = nuevos
     _fondos.ids = [x["clip"]["id"] for x in colocados if x.get("clip") and x["clip"].get("id")]
+    t, tramos_reales, tipos, creditos = 0.0, [], [], []
+    for x in colocados:  # en el mismo orden que los segmentos
+        c = x.get("clip") or {}
+        if c.get("real"):
+            tramos_reales.append((t, t + x["largo"]))
+            if c.get("credito") and c["credito"] not in creditos:
+                creditos.append(c["credito"])
+        tipos.append("real" if c.get("real") else ("clip" if c else "cartel"))
+        t += x["largo"]
+    _fondos.reales_tramos, _fondos.tipos, _fondos.creditos = tramos_reales, tipos, creditos
     _fondos.graficos = graficos_ok + tramos_animados
     _fondos.mapas = mapas_ok
     _fondos.faltas = faltas
@@ -599,24 +615,82 @@ def musica_instagram(cfg):
     return isinstance(im, dict) and bool(im.get("activa"))
 
 
-def _portada(segmentos, contenido, destino, trabajo, serie_nombre=""):
+def _portada(segmentos, contenido, destino, trabajo, serie_nombre="", etiqueta="", cuadro_fijo=None):
     from . import video
     cuadro = trabajo / "cuadro_portada.jpg"
     try:
-        _run(["ffmpeg", "-y", "-v", "error", "-ss", "0.4", "-i", str(segmentos[0]), "-frames:v", "1", str(cuadro)])
+        if cuadro_fijo and Path(cuadro_fijo).exists():  # parte 2: la misma imagen que la parte 1
+            shutil.copy(cuadro_fijo, cuadro)
+            raise StopIteration
+        tipos = getattr(_fondos, "tipos", []) or []
+        orden = ([k for k, t in enumerate(tipos) if t == "real"] + [k for k, t in enumerate(tipos) if t == "clip"]
+                 if len(tipos) == len(segmentos) else [])
+        elegido = segmentos[orden[0]] if orden else segmentos[0]
+        _run(["ffmpeg", "-y", "-v", "error", "-ss", "0.4", "-i", str(elegido), "-frames:v", "1", str(cuadro)])
         im = Image.open(cuadro).convert("RGB")
         lado = min(im.size)
         x, y = (im.width - lado) // 2, (im.height - lado) // 2
         im.crop((x, y, x + lado, y + lado)).save(cuadro)
+    except StopIteration:
+        pass
     except Exception:  # noqa
         video.fallback_card("", cuadro, contenido.get("miniatura", {}).get("emoji", "💡"))
     mini = contenido.get("miniatura", {})
-    video.make_thumbnail(cuadro, mini.get("linea1") or contenido["titulo"], mini.get("linea2", ""), destino,
-                         arriba=serie_nombre)
+    video.make_thumbnail(cuadro, mini.get("linea1") or contenido.get("titulo_base") or contenido["titulo"],
+                         mini.get("linea2", ""), destino, arriba=serie_nombre, etiqueta=etiqueta)
+    return cuadro
 
 
 # ---------------------------------------------------------------- todo junto
-def generar(contenido, serie_nombre, usuario, carpeta, evitar=(), estilo_graficos="oscuro"):
+CIERRE_PARTE = 3.0  # segundos del cartel "PARTE 2 EN EL PERFIL" al final de la parte 1
+ROJO_ASS = "&H002A1DE1&"  # (225, 29, 42)
+
+
+def extras_partes(destino, parte, total, tramos_reales, cierre):
+    """Suma al .ass la etiqueta PARTE N del arranque, el sello FOTO REAL y el cartel final de la parte 1."""
+    fuente = _fuente_subs()
+    ass = Path(destino).read_text(encoding="utf-8")
+    estilos = (f"Style: Parte,{fuente},76,&H00FFFFFF,&H00FFFFFF,{ROJO_ASS},{ROJO_ASS},1,0,0,0,100,100,2,0,3,18,0,8,60,60,190,1\n"
+               f"Style: Sello,{fuente},54,&H00FFFFFF,&H00FFFFFF,{ROJO_ASS},{ROJO_ASS},1,0,0,0,100,100,3,0,3,12,0,7,70,70,520,1\n"
+               f"Style: Cierre1,{fuente},190,&H0000D4FF,&H0000D4FF,&H00000000,&H00000000,1,0,0,0,100,100,2,0,1,10,0,5,60,60,0,1\n"
+               f"Style: Cierre2,{fuente},92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,1,0,0,0,100,100,3,0,1,7,0,5,60,60,0,1\n")
+    ass = ass.replace("\n[Events]", "\n" + estilos.rstrip("\n") + "\n\n[Events]", 1) if "Style: Parte" not in ass else ass
+    lineas = []
+    if parte:
+        lineas.append(f"Dialogue: 4,{_t(0)},{_t(min(3.2, total))},Parte,,0,0,0,,"
+                      "{\\fad(0,200)\\fscx70\\fscy70\\t(0,160,\\fscx100\\fscy100)}" + f"PARTE {parte['n']}")
+    for a, b in tramos_reales:
+        if b - a > 0.6:
+            lineas.append(f"Dialogue: 4,{_t(a + 0.1)},{_t(b)},Sello,,0,0,0,,{{\\frz4}}FOTO REAL")
+    if cierre:
+        a, b = total, total + CIERRE_PARTE
+        lineas.append(f"Dialogue: 5,{_t(a)},{_t(b)},Cierre1,,0,0,0,,"
+                      "{\\pos(%d,%d)\\fad(150,0)\\fscx60\\fscy60\\t(0,220,\\fscx100\\fscy100)}PARTE %d" % (W // 2, 860, parte["n"] + 1))
+        lineas.append(f"Dialogue: 5,{_t(a + 0.25)},{_t(b)},Cierre2,,0,0,0,,"
+                      "{\\pos(%d,%d)\\fad(200,0)}EN EL PERFIL" % (W // 2, 1050))
+    Path(destino).write_text(ass.rstrip("\n") + "\n" + "\n".join(lineas) + "\n", encoding="utf-8")
+
+
+def _tarjeta_cierre(fondo, trabajo, dur):
+    """3 segundos con el último cuadro del video, oscurecido, para el cartel de la parte 2."""
+    cuadro = trabajo / "ultimo_cuadro.jpg"
+    _run(["ffmpeg", "-y", "-v", "error", "-sseof", "-0.2", "-i", str(fondo), "-frames:v", "1", "-update", "1",
+          str(cuadro)])
+    im = Image.open(cuadro).convert("RGB").resize((W, H))
+    im = Image.eval(im, lambda v: int(v * 0.25))
+    im.save(cuadro, "JPEG", quality=90)
+    destino = trabajo / "cierre_parte.mp4"
+    cuadros = round(dur * FPS)
+    _run(["ffmpeg", "-y", "-v", "error", "-loop", "1", "-framerate", str(FPS), "-i", str(cuadro),
+          "-vf", f"scale={W}:{H},format=yuv420p", "-frames:v", str(cuadros), "-r", str(FPS),
+          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(destino)])
+    return destino
+
+
+def generar(contenido, serie_nombre, usuario, carpeta, evitar=(), estilo_graficos="oscuro", parte=None,
+            cuadro_fijo=None):
+    """`parte`: {"n": 1, "total": 2} en las historias en partes (etiqueta PARTE N, cartel final en la parte 1).
+    `cuadro_fijo`: imagen de la portada de la parte 1, para que las dos portadas sean iguales."""
     cfg = util.config()
     salida = Path(carpeta)
     trabajo = salida / "_trabajo"
@@ -632,6 +706,14 @@ def generar(contenido, serie_nombre, usuario, carpeta, evitar=(), estilo_grafico
     _fondos.la_plata = any(x in todo for x in (" la plata ", " platense", " platenses "))
     _fondos.argentino = _tema_argentino(todo)
     _fondos.animadas = []
+    _fondos.tipos, _fondos.reales_tramos, _fondos.creditos = [], [], []
+    _fondos.reales_opciones = []
+    if contenido.get("fotos_buscar") and cfg.get("fotos_reales", True):
+        try:
+            from . import fotos_reales
+            _fondos.reales_opciones = fotos_reales.buscar(contenido["fotos_buscar"], trabajo / "reales")
+        except Exception as e:  # noqa
+            util.log("No pude buscar fotos reales, sigo con clips:", util.ocultar(e))
     seed = random.randint(1, 10_000_000)
 
     # 1) voz y tiempos
@@ -653,7 +735,15 @@ def generar(contenido, serie_nombre, usuario, carpeta, evitar=(), estilo_grafico
         _fondos.graficos = [(0.0, total + 2)]  # la animación no se oscurece
     else:
         segmentos, de_pexels, banco, de_propios, de_postales = _fondos(escenas, tiempos, trabajo, seed, evitar)
-    (trabajo / "lista.txt").write_text("".join(f"file '{p.resolve()}'\n" for p in segmentos))
+    cierre = bool(parte and parte.get("n", 1) < parte.get("total", 1))
+    total_video = total + (CIERRE_PARTE if cierre else 0.0)
+    lista_fondo = list(segmentos)
+    if cierre:
+        (trabajo / "lista0.txt").write_text("".join(f"file '{p.resolve()}'\n" for p in segmentos))
+        _run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(trabajo / "lista0.txt"),
+              "-c", "copy", str(trabajo / "fondo0.mp4")])
+        lista_fondo.append(_tarjeta_cierre(trabajo / "fondo0.mp4", trabajo, CIERRE_PARTE))
+    (trabajo / "lista.txt").write_text("".join(f"file '{p.resolve()}'\n" for p in lista_fondo))
     _run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", str(trabajo / "lista.txt"),
           "-c", "copy", str(trabajo / "fondo.mp4")])
 
@@ -670,27 +760,31 @@ def generar(contenido, serie_nombre, usuario, carpeta, evitar=(), estilo_grafico
         if 0 in getattr(_fondos, "animadas", []):
             gancho = ""  # la cifra ya está animada en pantalla: no va el cartel amarillo encima
         subtitulos(palabras, gancho, serie_nombre, usuario, dur_gancho, total, trabajo / "subs.ass")
+    if parte or getattr(_fondos, "reales_tramos", []):
+        extras_partes(trabajo / "subs.ass", parte, total, getattr(_fondos, "reales_tramos", []), cierre)
 
     # 4) mezcla final: fondo oscurecido + subtítulos + barra de progreso + voz (+ música)
     musica = _musica(cfg)
     fonts = util.RAIZ / "fonts"
     tramos = getattr(_fondos, "graficos", []) + getattr(_fondos, "mapas", [])  # carteles y mapas no se oscurecen
+    if cierre:
+        tramos = tramos + [(total, total_video + 1)]  # la tarjeta final ya viene oscura
     sin_graf = (":enable='not(" + "+".join(f"between(t,{a:.2f},{b:.2f})" for a, b in tramos) + ")'") if tramos else ""
     filtro_v = (f"[0:v]drawbox=x=0:y=0:w=iw:h=ih:color=black@0.22:t=fill{sin_graf},"
                 f"ass={trabajo / 'subs.ass'}:fontsdir={fonts}[v0];"
                 f"color=c=0xFFD400:s={W}x14:r={FPS}[barra];"
-                f"[v0][barra]overlay=x='-w+w*t/{total}':y={H - 14}:shortest=1[v]")
+                f"[v0][barra]overlay=x='-w+w*t/{total_video}':y={H - 14}:shortest=1[v]")
     cmd = ["ffmpeg", "-y", "-v", "error", "-i", str(trabajo / "fondo.mp4"), "-i", str(wav)]
     if musica:
         vol = float(cfg.get("musica_volumen", 0.08))
         cmd += ["-stream_loop", "-1", "-i", str(musica)]
-        filtro_a = (f"[1:a]aresample=44100,apad=pad_dur=0.6[voz];"
-                    f"[2:a]aresample=44100,volume={vol},afade=t=out:st={max(0.0, total - 1.5):.2f}:d=1.5[mus];"
+        filtro_a = (f"[1:a]aresample=44100,apad=pad_dur={0.6 + total_video - total:.2f}[voz];"
+                    f"[2:a]aresample=44100,volume={vol},afade=t=out:st={max(0.0, total_video - 1.5):.2f}:d=1.5[mus];"
                     f"[voz][mus]amix=inputs=2:duration=first:dropout_transition=0:normalize=0,"
                     f"loudnorm=I=-14:TP=-1.5:LRA=11[a]")
     else:
-        filtro_a = "[1:a]aresample=44100,apad=pad_dur=0.6,loudnorm=I=-14:TP=-1.5:LRA=11[a]"
-    cmd += ["-filter_complex", filtro_v + ";" + filtro_a, "-map", "[v]", "-map", "[a]", "-t", f"{total:.3f}",
+        filtro_a = f"[1:a]aresample=44100,apad=pad_dur={0.6 + total_video - total:.2f},loudnorm=I=-14:TP=-1.5:LRA=11[a]"
+    cmd += ["-filter_complex", filtro_v + ";" + filtro_a, "-map", "[v]", "-map", "[a]", "-t", f"{total_video:.3f}",
             "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-pix_fmt", "yuv420p", "-r", str(FPS),
             "-g", str(FPS * 2), "-keyint_min", str(FPS * 2), "-sc_threshold", "0",
             "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart",
@@ -701,14 +795,19 @@ def generar(contenido, serie_nombre, usuario, carpeta, evitar=(), estilo_grafico
     #     (misma imagen, sin volver a renderizar) para que en Instagram no suenen dos músicas juntas.
     if musica and musica_instagram(cfg):
         _run(["ffmpeg", "-y", "-v", "error", "-i", str(salida / "video.mp4"), "-i", str(wav),
-              "-filter_complex", "[1:a]aresample=44100,apad=pad_dur=0.6,loudnorm=I=-14:TP=-1.5:LRA=11[a]",
-              "-map", "0:v", "-map", "[a]", "-t", f"{total:.3f}", "-c:v", "copy",
+              "-filter_complex", f"[1:a]aresample=44100,apad=pad_dur={0.6 + total_video - total:.2f},loudnorm=I=-14:TP=-1.5:LRA=11[a]",
+              "-map", "0:v", "-map", "[a]", "-t", f"{total_video:.3f}", "-c:v", "copy",
               "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2", "-movflags", "+faststart",
               str(salida / "video_ig.mp4")])
 
     # 5) portada
     para_portada = segmentos[1:] if (0 in getattr(_fondos, "animadas", []) and len(segmentos) > 1) else segmentos
-    _portada(para_portada, contenido, salida / "thumb.jpg", trabajo, serie_nombre)
+    if len(getattr(_fondos, "tipos", []) or []) == len(segmentos) and para_portada is not segmentos:
+        _fondos.tipos = _fondos.tipos[1:]
+    etiqueta = f"Parte {parte['n']}" if parte else ""
+    cuadro = _portada(para_portada, contenido, salida / "thumb.jpg", trabajo, serie_nombre, etiqueta, cuadro_fijo)
+    if parte and cuadro and Path(cuadro).exists():
+        shutil.copy(cuadro, salida / "_cuadro.jpg")  # la parte 2 usa la misma imagen de portada
     if anim_portada:
         try:
             from PIL import Image
@@ -721,7 +820,10 @@ def generar(contenido, serie_nombre, usuario, carpeta, evitar=(), estilo_grafico
             "estilo_graficos": getattr(_fondos, "estilo", ""),
             "faltas": getattr(_fondos, "faltas", []),
             "clips_stock": de_pexels, "banco": banco, "clips_propios": de_propios, "postales": de_postales, "musica": musica.name if musica else None, "voz_seg": round(dur_voz, 2),
-            "clips_ids": list(getattr(_fondos, "ids", []))}
+            "clips_ids": list(getattr(_fondos, "ids", [])),
+            "fotos_reales": len(getattr(_fondos, "reales_tramos", []) or []),
+            "creditos_fotos": list(getattr(_fondos, "creditos", []) or []),
+            **({"parte": parte} if parte else {})}
     (salida / "meta.json").write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
     util.log("Video:", json.dumps(meta, ensure_ascii=False))
     shutil.rmtree(trabajo, ignore_errors=True)
