@@ -2658,5 +2658,31 @@
     "guion": "En mil novecientos noventa y siete vendieron Havanna por ochenta y cinco millones de dólares. La armaron tres tipos en Mar del Plata cincuenta años antes. Hicieron que la caja fuera el souvenir obligatorio de las vacaciones. Durante décadas no abrieron ni un local en Buenos Aires a propósito. Volver de La Feliz a la oficina sin una docena era un pecado. Crearon tanta exclusividad que la marca valí",
     "tema_id": "",
     "capitulo_serie": 19
+  },
+  {
+    "fecha": "2026-12-30",
+    "turno": 1,
+    "hora": "20:01",
+    "serie": "capitulos",
+    "titulo": "¿Te conviene el monotributo?",
+    "fuentes": [
+      "tema:mdc-3"
+    ],
+    "resultados": {
+      "instagram_reel": {
+        "ok": true,
+        "id": "18121036544603453"
+      },
+      "youtube": {
+        "ok": true,
+        "id": "LiPUjuppq4Q"
+      },
+      "facebook": {
+        "ok": true,
+        "id": "1458880143983363"
+      }
+    },
+    "guion": "Setecientas dieciséis mil lucas por producto: si vendés más caro que eso, el monotributo te queda chico de entrada. Para arrancar a laburar por tu cuenta suele ser lo más cómodo. Pagás una cuota fija mensual que ya te cubre la obra social y los aportes. ¿Cuándo te deja de servir? Si facturás por encima del tope de la categoría más alta. O si tus clientes son empresas que te exigen factura con IVA.",
+    "tema_id": "mdc-3"
   }
 ]
