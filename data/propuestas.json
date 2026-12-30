@@ -1,5 +1,5 @@
 {
-  "proximo_id": 66,
+  "proximo_id": 68,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -35,7 +35,7 @@
       "aplica_el": "2026-10-30",
       "aplicada_el": "2026-10-30",
       "como": "automática (sin respuesta)",
-      "balance": "antes 93 vistas promedio (2 videos) → después 407 (8 videos): mejoró"
+      "balance": "antes 94 vistas promedio (2 videos) → después 407 (8 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -88,7 +88,7 @@
       "aplica_el": "2026-11-02",
       "aplicada_el": "2026-11-02",
       "como": "automática (sin respuesta)",
-      "balance": "antes 141 vistas promedio (1 videos) → después 570 (3 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 464 (4 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 153 vistas promedio (2 videos) → después 1991 (5 videos): mejoró"
+      "balance": "antes 273 vistas promedio (1 videos) → después 1991 (5 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 878 (3 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 879 (3 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -217,7 +217,7 @@
       "aplica_el": "2026-11-10",
       "aplicada_el": "2026-11-10",
       "como": "automática (sin respuesta)",
-      "balance": "antes 104 vistas promedio (2 videos) → después 2415 (6 videos): mejoró"
+      "balance": "antes 175 vistas promedio (1 videos) → después 2415 (6 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -477,7 +477,7 @@
       "aplica_el": "2026-11-24",
       "aplicada_el": "2026-11-24",
       "como": "automática (sin respuesta)",
-      "balance": "antes 151 vistas promedio (5 videos) → después 537 (5 videos): mejoró"
+      "balance": "antes 151 vistas promedio (5 videos) → después 538 (5 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -557,7 +557,7 @@
       "aplica_el": "2026-11-28",
       "aplicada_el": "2026-11-28",
       "como": "automática (sin respuesta)",
-      "balance": "antes 141 vistas promedio (1 videos) → después 570 (3 videos): mejoró"
+      "balance": "antes 141 vistas promedio (1 videos) → después 464 (4 videos): mejoró"
     },
     {
       "tipo": "carrusel_siempre",
@@ -980,7 +980,7 @@
       "aplica_el": "2026-12-23",
       "aplicada_el": "2026-12-23",
       "como": "automática (sin respuesta)",
-      "balance": "antes 171 vistas promedio (2 videos) → después 147 (1 videos): quedó igual"
+      "balance": "antes 172 vistas promedio (2 videos) → después 147 (1 videos): quedó igual"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1102,9 +1102,12 @@
       "por_que": "Los videos de «La Plata secreta» sobre misterios y túneles (el mito de Disney con 1424 vistas, Plaza Moreno con 1401 y Le Corbusier con 1106) superaron ampliamente a las curiosidades menores como el tren o el chalet (148 a 210 vistas).",
       "id": 64,
       "fecha": "2026-12-28",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-28",
-      "aplica_el": "2026-12-30"
+      "aplica_el": "2026-12-30",
+      "aplicada_el": "2026-12-30",
+      "como": "automática (sin respuesta)",
+      "balance": "todavía sin videos de 2 días o más para medir"
     },
     {
       "tipo": "deshacer_cambio",
@@ -1118,6 +1121,31 @@
       "estado": "enviada",
       "enviada_el": "2026-12-29",
       "aplica_el": "2026-12-31"
+    },
+    {
+      "tipo": "deshacer_cambio",
+      "params": {
+        "id": 57
+      },
+      "titulo": "Deshacer ajuste polémico en Plata y fútbol",
+      "por_que": "El cambio #57 arruinó la serie: pasó de 1247 vistas promedio (2 videos) a 275 vistas (2 videos), perdiendo más del 75% de tracción.",
+      "id": 66,
+      "fecha": "2026-12-30",
+      "estado": "enviada",
+      "enviada_el": "2026-12-30",
+      "aplica_el": "2027-01-01"
+    },
+    {
+      "tipo": "ajustar_prompt_serie",
+      "params": {
+        "serie": "capitulos",
+        "texto": "Abrí con una cifra exacta en pesos que el monotributista pierde o paga de más por un error de categoría o facturación. Mostrá el cálculo visual línea por línea en pantalla como si fuera un extracto bancario. Cerrá con la acción urgente de defensa y el llamado a guardar el video para consultarlo antes de facturar."
+      },
+      "titulo": "Enfocar Series de monotributo en calculadora visual de pérdidas",
+      "por_que": "Series de monotributo apenas promedia 164 vistas y 0 guardados. Aplicar una calculadora visual paso a paso de lo que te descuentan y cómo evitar multas subirá la retención y los guardados.",
+      "id": 67,
+      "fecha": "2026-12-30",
+      "estado": "pendiente"
     }
   ]
 }
