@@ -58,7 +58,7 @@
   "animadas_por_video": 3,
   "gancho_animado": true,
   "fuentes_por_video": 2,
-  "plan_semanal": {"1": "argentino_que", "2": "historias", "3": "capitulos", "4": "argentino_que", "5": "historias", "6": "argentino_que", "7": "historias"},
+  "plan_semanal": {"1": "argentino_que", "2": "historias", "3": "capitulos", "4": "historias", "5": "historias", "6": "argentino_que", "7": "historias"},
   "horarios": {"1": "20:00", "2": "20:00", "3": "20:00", "4": "20:00", "5": "20:00", "6": "20:00", "7": "20:00"},
   "carrusel_dias": [],
   "publicar": {
@@ -256,7 +256,7 @@
   "sagas": ["argentino_que", "historias", "laplata"],
   "tolerancia_minutos": 30,
   "excepciones": {"_nota": "Cambia la serie de un día puntual: fecha → {turno: serie}."},
-  "serie_si_repite": "autor",
+  "serie_si_repite": "",
   "carrusel_series": ["monotributo", "capitulos"],
   "carrusel_permitidas": ["monotributo", "capitulos"],
   "max_por_semana": {"argentino_que": 3, "_nota": "La automejora no puede poner una serie más veces por semana que esto."},
