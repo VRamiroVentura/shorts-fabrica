@@ -48,6 +48,9 @@
       "inventos"
     ]
   },
+  "escenas_nuevas": "Escenas nuevas: rutas = mapa de recorrido (Argentina y el mundo) con la cifra; subtitulos_clave = la cifra o el nombre gigante en los subtítulos. Se prenden con true después de ver la muestra (Actions → Muestra de escenas nuevas).",
+  "rutas": false,
+  "subtitulos_clave": false,
   "series": {
     "plata_futbol": {
       "nombre": "Plata y fútbol",

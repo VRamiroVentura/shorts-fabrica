@@ -266,6 +266,17 @@ def validar(d, carrusel_min=4):
                             "broll": _broll(e.get("broll"))})
             if isinstance(e.get("mapa"), dict) and len(escenas) > 1:
                 escenas[-1]["mapa"] = e["mapa"]  # escena con el plano de La Plata (la arma el montaje)
+            r = e.get("ruta")
+            if isinstance(r, dict) and str(r.get("desde") or "").strip() and str(r.get("hasta") or "").strip() \
+                    and not any(x.get("ruta") for x in escenas[:-1]):
+                escenas[-1]["ruta"] = {k: str(r[k]).strip()[:60] for k in ("desde", "hasta", "monto") if r.get(k)}
+                if isinstance(r.get("paradas"), list):
+                    escenas[-1]["ruta"]["paradas"] = [str(x).strip()[:60] for x in r["paradas"] if str(x).strip()][:3]
+            clave = e.get("clave")
+            if isinstance(clave, str):
+                clave = [clave]
+            if isinstance(clave, list):
+                escenas[-1]["clave"] = [str(x).strip()[:30] for x in clave if str(x).strip()][:2]
             g = _grafico(e.get("grafico"))
             seguido = len(escenas) > 1 and escenas[-2].get("grafico")  # nunca dos carteles seguidos
             if g and len(escenas) > 1 and not seguido and sum(1 for x in escenas if x.get("grafico")) < GRAFICOS_MAX:

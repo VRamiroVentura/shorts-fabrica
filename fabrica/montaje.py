@@ -40,18 +40,82 @@ def _fuente_subs():
     return "Poppins"
 
 
+def _escala_clave(renglones, ancho=940, base=112):
+    """Cuánto agrandar una palabra clave (en %) para que el renglón más largo ocupe ~`ancho` px, sin pasarse."""
+    from PIL import ImageFont
+    fonts = util.RAIZ / "fonts"
+    ruta = next((fonts / a for a in ("Poppins-ExtraBold.ttf", "Poppins-Black.ttf", "Poppins-Bold.ttf")
+                 if (fonts / a).exists()), None)
+    try:
+        f = ImageFont.truetype(str(ruta), base) if ruta else None
+        largo = max(f.getlength(r) for r in renglones) + 2 * 12 if f else max(len(r) for r in renglones) * base * 0.72
+    except Exception:  # noqa
+        largo = max(len(r) for r in renglones) * base * 0.72
+    # libass dibuja la fuente más chica que Pillow (~0,6): se corrige acá, medido en la muestra
+    return max(100, min(230, int(ancho / max(1.0, largo) * 100 * 1.6)))
+
+
 def _esc(t):
     return re.sub(r"[{}\\]", "", str(t))
 
 
 # ---------------------------------------------------------------- subtítulos
-def _bloques(palabras, max_palabras=3, max_letras=15):
-    """Agrupa de a 2 o 3 palabras, corta en la puntuación y nunca mezcla dos escenas."""
+UNIDADES_CLAVE = {"millones", "millon", "mil", "dolares", "pesos", "euros", "%", "por", "ciento", "anos", "veces",
+                  "kilos", "palos", "lucas", "m", "mm"}
+
+
+def _norm_palabra(w):
+    import unicodedata
+    w = unicodedata.normalize("NFKD", str(w)).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9%$]+", "", w)
+
+
+def marcar_claves(palabras, claves_por_escena, auto_cifras=True):
+    """Índices de las palabras que van gigantes: las que la IA marcó como clave en cada escena y, si no marcó
+    ninguna, las cifras con su unidad ("300 millones", "US$ 40")."""
+    marcadas = set()
+    por_escena = {}
+    for k, p in enumerate(palabras):
+        por_escena.setdefault(p[3], []).append(k)
+    for esc, idxs in por_escena.items():
+        normal = [_norm_palabra(palabras[k][2]) for k in idxs]
+        hallo = False
+        for frase in claves_por_escena.get(esc) or []:
+            toks = [t for t in (_norm_palabra(x) for x in str(frase).split()) if t]
+            if not toks:
+                continue
+            for a in range(len(normal) - len(toks) + 1):
+                if normal[a:a + len(toks)] == toks:
+                    marcadas.update(idxs[a:a + len(toks)])
+                    hallo = True
+                    break
+        if not hallo and auto_cifras:
+            for a, w in enumerate(normal):
+                if re.search(r"\d", w):
+                    marcadas.add(idxs[a])
+                    if a + 1 < len(normal) and normal[a + 1] in UNIDADES_CLAVE:
+                        marcadas.add(idxs[a + 1])
+                    if a > 0 and normal[a - 1] in ("us", "usd", "u$s", "$"):
+                        marcadas.add(idxs[a - 1])
+    return marcadas
+
+
+def _bloques(palabras, max_palabras=3, max_letras=15, claves=frozenset()):
+    """Agrupa de a 2 o 3 palabras, corta en la puntuación y nunca mezcla dos escenas.
+    Las palabras clave (índices en `claves`) van solas en su bloque, para salir gigantes."""
     bloques, actual = [], []
-    for p in palabras:
-        if actual and p[3] != actual[-1][3]:
+    for k, p in enumerate(palabras):
+        es_clave = k in claves
+        if actual and (p[3] != actual[-1][3] or es_clave != (actual[-1] in _bloques.marcadas)):
             bloques.append(actual)
             actual = []
+        if es_clave:
+            _bloques.marcadas.add(p)
+            actual.append(p)
+            if k + 1 >= len(palabras) or (k + 1) not in claves or palabras[k + 1][3] != p[3] or len(actual) >= 3:
+                bloques.append(actual)
+                actual = []
+            continue
         actual.append(p)
         txt = " ".join(x[2] for x in actual)
         if len(actual) >= max_palabras or len(txt) >= max_letras or re.search(r"[.,;:?!…]$", p[2]):
@@ -62,7 +126,10 @@ def _bloques(palabras, max_palabras=3, max_letras=15):
     return bloques
 
 
-def subtitulos(palabras, gancho, serie, usuario, dur_gancho, dur_total, destino):
+_bloques.marcadas = set()
+
+
+def subtitulos(palabras, gancho, serie, usuario, dur_gancho, dur_total, destino, claves=frozenset()):
     fuente = _fuente_subs()
     cab = f"""[Script Info]
 ScriptType: v4.00+
@@ -82,7 +149,18 @@ Style: Marca,{fuente},36,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
     eventos = []
-    for bloque in _bloques(palabras):
+    _bloques.marcadas = set()
+    for bloque in _bloques(palabras, claves=claves):
+        if bloque[0] in _bloques.marcadas:  # palabra clave: sola, gigante y amarilla, con un golpe al entrar
+            ini, fin = bloque[0][0], bloque[-1][1] + 0.35
+            pal_b = [_esc(x[2]).upper() for x in bloque]
+            txt = " ".join(pal_b)
+            if len(pal_b) > 1 and len(txt) > 9:  # "300 MILLONES" en dos renglones, así sale más grande
+                txt = "\\N".join(pal_b) if len(pal_b) == 2 else pal_b[0] + "\\N" + " ".join(pal_b[1:])
+            tam = _escala_clave(txt.split("\\N"))
+            eventos.append([ini, fin, "{\\pos(%d,%d)\\c%s\\bord12\\fscx%d\\fscy%d\\t(0,120,\\fscx%d\\fscy%d)}%s"
+                            % (W // 2, SUB_Y - 20, AMARILLO_ASS, int(tam * 0.7), int(tam * 0.7), tam, tam, txt)])
+            continue
         for i, w in enumerate(bloque):
             ini = w[0]
             fin = bloque[i + 1][0] if i + 1 < len(bloque) else w[1] + 0.25
@@ -315,14 +393,15 @@ def _piezas_animadas(escenas, tiempos, puntajes, banco_lp, trabajo, cfg):
     if not animadas.disponible():
         return {}
     elegidas, piezas = [], {}
-    if cfg.get("gancho_animado", True) and escenas and not escenas[0].get("grafico") and not escenas[0].get("mapa"):
+    if cfg.get("gancho_animado", True) and escenas and not escenas[0].get("grafico") and not escenas[0].get("mapa") \
+            and not escenas[0].get("ruta"):
         g = animadas.numero_del_gancho(escenas[0].get("pantalla"))
         if g:
             elegidas.append(0)
             piezas[0] = g
     flojas = []
     for i, esc in enumerate(escenas):
-        if i == 0 or esc.get("grafico") or esc.get("mapa") or esc.get("plan_b"):
+        if i == 0 or esc.get("grafico") or esc.get("mapa") or esc.get("ruta") or esc.get("plan_b"):
             continue  # el cartel propuesto por la IA (plan B) va primero: trae datos de esa escena
         if any(p >= 3 for p in puntajes[i]):
             continue
@@ -415,7 +494,10 @@ def _fondos(escenas, tiempos, trabajo, seed, evitar=()):
     recientes = set(clips_recientes())  # clips de los últimos videos: van al final de la fila, para no repetir
 
     def mejores(lista, pts, minimo):
-        orden = sorted([(p, k) for k, p in enumerate(pts) if p >= minimo and lista[k]["id"] not in usados],
+        # una foto real de época que muestra lo que se dice (2 o más) va antes que un clip de stock
+        sube = lambda p, c: min(3, p + 1) if c.get("real") and p >= 2 else p  # noqa
+        orden = sorted([(sube(p, lista[k]), k) for k, p in enumerate(pts)
+                        if p >= minimo and lista[k]["id"] not in usados],
                        key=lambda x: (-x[0], lista[x[1]]["id"] in recientes, not lista[x[1]].get("propio"), x[1]))
         return [lista[k] for _, k in orden]
 
@@ -452,6 +534,20 @@ def _fondos(escenas, tiempos, trabajo, seed, evitar=()):
                 util.log(f"Escena {i + 1}: sin video que pegue, va el cartel de reserva")
                 esc["grafico"] = esc["plan_b"]
                 faltas.append(_falta(esc, "un cartel de reserva"))
+        # Mapa de recorrido (Argentina y el mundo): línea luminosa de un lugar a otro con el monto
+        if esc.get("ruta") and not esc.get("grafico") and not anterior_mapa:
+            destino = trabajo / f"fondo{n:03d}.mp4"
+            try:
+                from . import rutas
+                rutas.clip_escena(esc["ruta"], dur, destino)
+                segmentos.append(destino)
+                colocados.append({"dest": destino, "largo": dur, "i": i, "clip": None, "n": n})
+                mapas_ok.append((ini, fin))
+                anterior_postal, anterior_grafico, anterior_mapa = False, False, True
+                n += 1
+                continue
+            except Exception as e:  # noqa  (si no encuentra un lugar, la escena va como siempre)
+                util.log("No pude armar el mapa de recorrido, sigo con clips:", util.ocultar(e))
         # Mapa de La Plata: el plano real con cámara que se acerca al lugar (nunca dos seguidos)
         if esc.get("mapa") and not esc.get("grafico") and not anterior_mapa and len(mapas_ok) < tope_mapas:
             destino = trabajo / f"fondo{n:03d}.mp4"
@@ -646,6 +742,13 @@ CIERRE_PARTE = 3.0  # segundos del cartel "PARTE 2 EN EL PERFIL" al final de la 
 ROJO_ASS = "&H002A1DE1&"  # (225, 29, 42)
 
 
+def _activo(cfg, clave):
+    """Escenas nuevas que se prenden en turnos.json ("rutas", "subtitulos_clave"); el workflow de muestra las
+    prende solo para la muestra (MUESTRA_ESCENAS=1)."""
+    import os
+    return bool(cfg.get(clave)) or os.getenv("MUESTRA_ESCENAS") == "1"
+
+
 def extras_partes(destino, parte, total, tramos_reales, cierre):
     """Suma al .ass la etiqueta PARTE N del arranque, el sello FOTO REAL y el cartel final de la parte 1."""
     fuente = _fuente_subs()
@@ -699,7 +802,9 @@ def generar(contenido, serie_nombre, usuario, carpeta, evitar=(), estilo_grafico
                 "prompt": e.get("prompt", ""), "broll": e.get("broll", ""),
                 "grafico": e.get("grafico") if cfg.get("graficos", True) else None,
                 "plan_b": e.get("grafico_plan_b") if cfg.get("graficos", True) else None,
-                "mapa": e.get("mapa") if cfg.get("mapas", True) and isinstance(e.get("mapa"), dict) else None}
+                "mapa": e.get("mapa") if cfg.get("mapas", True) and isinstance(e.get("mapa"), dict) else None,
+                "ruta": e.get("ruta") if _activo(cfg, "rutas") and isinstance(e.get("ruta"), dict) else None,
+                "clave": e.get("clave") or []}
                for e in contenido["escenas"]]
     _fondos.estilo = estilo_graficos
     todo = _normal(serie_nombre + " " + " ".join(e["texto"] for e in escenas) + " " + contenido.get("titulo", ""))
@@ -759,7 +864,9 @@ def generar(contenido, serie_nombre, usuario, carpeta, evitar=(), estilo_grafico
     else:
         if 0 in getattr(_fondos, "animadas", []):
             gancho = ""  # la cifra ya está animada en pantalla: no va el cartel amarillo encima
-        subtitulos(palabras, gancho, serie_nombre, usuario, dur_gancho, total, trabajo / "subs.ass")
+        claves = (marcar_claves(palabras, {k: e.get("clave") for k, e in enumerate(escenas)})
+                  if _activo(cfg, "subtitulos_clave") else frozenset())
+        subtitulos(palabras, gancho, serie_nombre, usuario, dur_gancho, total, trabajo / "subs.ass", claves)
     if parte or getattr(_fondos, "reales_tramos", []):
         extras_partes(trabajo / "subs.ass", parte, total, getattr(_fondos, "reales_tramos", []), cierre)
 

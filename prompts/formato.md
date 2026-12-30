@@ -79,6 +79,18 @@ Si una escena nombra un lugar, una calle o una esquina del casco de La Plata, po
 Reglas: como mucho 2 mapas por video, nunca en la escena 1 ni en dos escenas seguidas, y nunca en la misma escena que un "grafico". En videos que no son de La Plata, no lo uses.
 En el JSON va dentro de la escena: "mapa": {...} o "mapa": null.
 
+MAPA DE RECORRIDO (opcional, Argentina y el mundo)
+Si la historia mueve plata, gente o una empresa de un lugar a otro (se fue de Córdoba a Silicon Valley, la plata terminó en Suiza, abrió de Rosario a Madrid), podés poner en esa escena el campo "ruta": la fábrica dibuja el mapa real con una línea luminosa de un lugar al otro, los pines y el monto.
+- {"desde": "Córdoba, Argentina", "hasta": "San Francisco, Estados Unidos", "monto": "US$ 300 millones"}
+- "paradas": ["Montevideo, Uruguay"] (opcional, hasta 3 lugares en el medio, en orden).
+- Lugares como aparecen en un mapa: ciudad y país ("Rosario, Argentina", "Miami, Estados Unidos") o solo el país ("Suiza"). Nada inventado: tiene que ser el recorrido real de la historia.
+- "monto": la cifra real que viajó (máximo 22 caracteres) o vacío si no hay una.
+Reglas: como mucho 1 ruta por video, nunca en la misma escena que un "grafico" o un "mapa". Puede ir en la escena 1 si el gancho es justamente ese viaje y se entiende en un segundo; si no, en la escena 2 o 3.
+En el JSON va dentro de la escena: "ruta": {...} o "ruta": null.
+
+PALABRAS CLAVE
+En cada escena, "clave": 1 o 2 palabras que dice la voz y que tienen que quedar grabadas (la cifra, el nombre, la palabra fuerte). Salen gigantes en los subtítulos. Tienen que estar escritas igual que en texto_voz. Ej.: "clave": ["300 millones"] o "clave": ["Galperin"]. Si no hay ninguna fuerte, "clave": [].
+
 LO QUE TE FALTARÍA
 En "material_que_faltaria" (opcional, máximo 3) anotá qué imagen o video te habría servido para que una escena se vea mejor y no tenías: un dibujito que no está en la lista (ej. "dibujito de una vaca"), o un clip o foto concreta de Argentina (ej. "clip de un kiosco de barrio", "foto de la catedral de La Plata"). Esto le llega al dueño de la cuenta para conseguirlo. Si no te faltó nada, dejalo vacío.
 
@@ -99,7 +111,7 @@ Respondé SOLO con un JSON válido con esta forma exacta:
   "descripcion": "...",
   "hashtags": ["#...", "#..."],
   "miniatura": { "linea1": "...", "linea2": "...", "emoji": "...", "prompt": "..." },
-  "escenas": [ { "texto_voz": "...", "texto_pantalla": "...", "broll": ["...", "..."], "emoji": "...", "prompt": "...", "grafico": null, "grafico_plan_b": null, "mapa": null } ],
+  "escenas": [ { "texto_voz": "...", "texto_pantalla": "...", "broll": ["...", "..."], "emoji": "...", "prompt": "...", "grafico": null, "grafico_plan_b": null, "mapa": null, "ruta": null, "clave": [] } ],
   "carrusel": [ { "titulo": "...", "texto": "...", "emoji": "..." } ],
   "material_que_faltaria": []
 }

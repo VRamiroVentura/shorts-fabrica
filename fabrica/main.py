@@ -563,6 +563,8 @@ def _generar_partes(cfg, turno, partes, inicio, muestra=False):
     util.guardar_json("out/inicio.json", {"inicio": inicio})
     anteriores = [] if muestra else [x for x in _traer_anteriores(nombre1) if x.get("carpeta") != nombre2]
     firma = cfg.get("firma", "")
+    if cfg.get("partes_estilo", "revista") in ("revista", "oscuro", "cuaderno"):
+        p1["estilo_visual"] = p2["estilo_visual"] = cfg.get("partes_estilo", "revista")  # carteles estilo revista
     pub1 = _producir(cfg, clave, serie, p1, [], [], firma, fecha, turno, nombre1, parte={"n": 1, "total": 2})
     pub2 = _producir(cfg, clave, serie, p2, [], [], firma, fecha, turno, nombre2, parte={"n": 2, "total": 2},
                      cuadro_fijo=SITIO / nombre1 / "_cuadro.jpg")
@@ -586,6 +588,53 @@ def _generar_partes(cfg, turno, partes, inicio, muestra=False):
         _anotar_sitio(anteriores, pub1)
     util.log("Listas las 2 partes:", pub1["titulo"], "/", pub2["titulo"])
     return True
+
+
+def muestra_escenas():
+    """Workflow «Muestra de escenas nuevas»: arma un video real (sin publicar) con el mapa de recorrido y las palabras
+    clave gigantes, y deja los primeros ~11 segundos para mirar. No toca el historial."""
+    from . import escritor
+    cfg = util.config()
+    os.environ["MUESTRA_ESCENAS"] = "1"
+    os.environ.setdefault("TTS_VOICE", cfg.get("voz", "es-AR-TomasNeural"))
+    os.environ.setdefault("TTS_RATE", str(cfg.get("voz_velocidad", "+15%")))
+    os.environ.setdefault("TTS_MAX_PAUSA", str(cfg.get("voz_pausa_maxima", 0.28)))
+    clave = (os.getenv("SERIE_MUESTRA") or "argentino_que").split()[0]
+    if clave not in cfg["series"]:
+        clave = "argentino_que"
+    serie = _serie(cfg, clave)
+    serie["prompt"] += ("\n\nPARA ESTA MUESTRA: elegí una historia real con un viaje real de plata, de una persona o "
+                        "de una empresa entre dos lugares (ciudades o países), y poné en la escena 2 el campo \"ruta\" "
+                        "con ese recorrido y el monto real. Marcá \"clave\" en cada escena.")
+    historial = util.leer_json("data/historial.json", []) or []
+    contenido = escritor.escribir(serie, [], [h["titulo"] for h in reversed(historial)])
+    if not any(e.get("ruta") for e in contenido["escenas"]):
+        util.log("La IA no puso ninguna ruta en el guion: la muestra sale igual, con las palabras clave.")
+    if SALIDA.exists():
+        shutil.rmtree(SALIDA)
+    SITIO.mkdir(parents=True)
+    fecha = util.ahora().strftime("%Y-%m-%d")
+    pub = _producir(cfg, clave, serie, contenido, [], [], cfg.get("firma", ""), fecha, 1, "muestra-escenas")
+    video = SITIO / pub["archivos"]["video"]
+    destino = SALIDA / "muestra"
+    destino.mkdir(parents=True, exist_ok=True)
+    import subprocess
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(video), "-t", "11", "-c:v", "libx264", "-preset",
+                    "veryfast", "-crf", "21", "-c:a", "aac", "-movflags", "+faststart", str(destino / "muestra-10s.mp4")],
+                   check=True)
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(destino / "muestra-10s.mp4"), "-vf",
+                    "fps=12,scale=360:-1:flags=lanczos", str(destino / "muestra.gif")], check=True)
+    shutil.copy(video, destino / "video-completo.mp4")
+    shutil.copy(SITIO / pub["archivos"]["portada"], destino / "portada.jpg")
+    rutas_ = [e["ruta"] for e in contenido["escenas"] if e.get("ruta")]
+    texto = [f"# {serie['nombre']}: {pub['titulo']}", "", f"Ruta: {json.dumps(rutas_, ensure_ascii=False)}",
+             "Palabras clave: " + " · ".join(" / ".join(e.get("clave") or []) for e in contenido["escenas"]), "",
+             pub["guion"], "", pub["caption"]]
+    (destino / "guion.md").write_text("\n".join(texto) + "\n", encoding="utf-8")
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.getenv("GITHUB_STEP_SUMMARY"), "a", encoding="utf-8") as f:
+            f.write("\n".join(texto) + "\n\nBajá la muestra en **Artifacts → muestra-escenas** (abajo de todo).\n")
+    util.log("Muestra lista en", destino)
 
 
 def muestra_partes():
@@ -1952,7 +2001,7 @@ if __name__ == "__main__":
     ap = argparse.ArgumentParser()
     ap.add_argument("accion", choices=["generar", "publicar", "resumen", "reporte", "toca", "siguiente", "esperar", "probar",
                                        "rehacer", "listo", "revisar", "online", "mejoras", "sugerencia", "tiktok",
-                                       "reintentar", "preparar_capitulo", "corregir_capitulo", "muestra_partes"])
+                                       "reintentar", "preparar_capitulo", "corregir_capitulo", "muestra_partes", "muestra_escenas"])
     ap.add_argument("--ultima", action="store_true")
     ap.add_argument("--base-url", default="")
     ap.add_argument("--simulado", action="store_true")
@@ -1966,6 +2015,8 @@ if __name__ == "__main__":
             preparar_capitulo()
         elif a.accion == "muestra_partes":
             muestra_partes()
+        elif a.accion == "muestra_escenas":
+            muestra_escenas()
         elif a.accion == "corregir_capitulo":
             corregir_capitulo()
         elif a.accion == "mejoras":
