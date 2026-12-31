@@ -10103,5 +10103,2609 @@
       }
     ],
     "v": 2
+  },
+  "garage exterior": {
+    "t": 1798740580.286485,
+    "hits": [
+      {
+        "id": "pixabay-118780",
+        "link": "https://cdn.pixabay.com/video/2022/05/31/118780-715736161_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-118780/",
+        "vertical": false,
+        "tags": "rain, rainfall, raindrop, water, wet roof, flat roof, garage, brick wall, building, hedge, shrub, greenery, garden, puddle, precipitation, rainy weather, overcast sky, exterior, residential area, paved path, urban nature",
+        "thumb": "https://cdn.pixabay.com/video/2022/05/31/118780-715736161_large.jpg"
+      },
+      {
+        "id": "pixabay-216474",
+        "link": "https://cdn.pixabay.com/video/2024/06/12/216474_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-216474/",
+        "vertical": false,
+        "tags": "modern house, townhouse, residential building, architecture, home, real estate, neighborhood, street, garage, driveway, car, white car, construction site, new construction, exterior, contemporary, roof, evergreen tree, blue sky, elevated view",
+        "thumb": "https://cdn.pixabay.com/video/2024/06/12/216474_large.jpg"
+      },
+      {
+        "id": "pixabay-216476",
+        "link": "https://cdn.pixabay.com/video/2024/06/12/216476_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-216476/",
+        "vertical": false,
+        "tags": "modern house, contemporary architecture, residential building, home, real estate, neighborhood, exterior, facade, two-story, garage, driveway, window, roof, entrance, forest, evergreen, tree, aerial view, slow upward movement, white house, suburb",
+        "thumb": "https://cdn.pixabay.com/video/2024/06/12/216476_large.jpg"
+      },
+      {
+        "id": "pixabay-46498",
+        "link": "https://cdn.pixabay.com/video/2020/08/05/46498-447807948_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-46498/",
+        "vertical": false,
+        "tags": "parking lot, rooftop, empty, shopping center, commercial building, city, concrete, parking space, lane marking, light pole, safety railing, barrier, directional arrow, blue sky, daylight, exterior, camera pan, parking garage, infrastructure, retail complex",
+        "thumb": "https://cdn.pixabay.com/video/2020/08/05/46498-447807948_large.jpg"
+      },
+      {
+        "id": "pixabay-76568",
+        "link": "https://cdn.pixabay.com/video/2021/06/05/76568-559494388_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-76568/",
+        "vertical": false,
+        "tags": "abandoned, building, facade, architecture, urban, industrial, derelict, decay, stone, brick, doorway, garage, shutter, graffiti, roof, window, exterior, ruin, weathered, old, street, empty",
+        "thumb": "https://cdn.pixabay.com/video/2021/06/05/76568-559494388_small.jpg"
+      },
+      {
+        "id": "pixabay-123946",
+        "link": "https://cdn.pixabay.com/video/2022/07/12/123946-729425692_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-123946/",
+        "vertical": false,
+        "tags": "architecture, building, parking-garage, car-park, facade, exterior, urban, Cologne, modern, geometric, metal, panel, mesh, gray, structure, multi-storey, repeating-pattern, low-angle, overcast, cityscape, commercial-building",
+        "thumb": "https://cdn.pixabay.com/video/2022/07/12/123946-729425692_small.jpg"
+      },
+      {
+        "id": "pixabay-64767",
+        "link": "https://cdn.pixabay.com/video/2021/02/10/64767-510850921_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-64767/",
+        "vertical": false,
+        "tags": "clouds, cumulus, sky, fluffy, outdoors, exterior, smooth, daytime, climate, cloudy, nature, serene, blue, ambient, relaxing, peaceful, white, airy, soft, scenic",
+        "thumb": "https://cdn.pixabay.com/video/2021/02/10/64767-510850921_small.jpg"
+      },
+      {
+        "id": "pixabay-64759",
+        "link": "https://cdn.pixabay.com/video/2021/02/10/64759-510850877_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-64759/",
+        "vertical": false,
+        "tags": "clouds, cumulus, sky, fluffy, outdoors, exterior, smooth, cluster, daytime, climate, cloudy, nature, weather, blue, billowy, air, atmosphere, skyward, white, floating",
+        "thumb": "https://cdn.pixabay.com/video/2021/02/10/64759-510850877_small.jpg"
+      },
+      {
+        "id": "pixabay-85434",
+        "link": "https://cdn.pixabay.com/video/2021/08/17/85434-588675526_large.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-85434/",
+        "vertical": false,
+        "tags": "man, walking, underground garage, parking garage, concrete pillar, yellow stripe, hazard marking, black hoodie, beige trousers, solitude, pensive, indoor, urban, empty space, dim lighting, cinematic, slow walk, corridor, concrete floor, modern architecture",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/17/85434-588675526_large.jpg"
+      },
+      {
+        "id": "pixabay-85430",
+        "link": "https://cdn.pixabay.com/video/2021/08/17/85430-588675550_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-85430/",
+        "vertical": false,
+        "tags": "man, parking garage, underground, concrete, column, leaning, standing, solitude, moody, dimly lit, interior, urban, architecture, empty, safety marking, yellow stripe, shadow, cinematic, stillness, basement",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/17/85430-588675550_large.jpg"
+      },
+      {
+        "id": "pixabay-85432",
+        "link": "https://cdn.pixabay.com/video/2021/08/17/85432-588675535_large.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-85432/",
+        "vertical": false,
+        "tags": "man, person, parking garage, underground, solitude, pensive, looking upward, standing, walking, concrete, pillar, safety stripe, dimly lit, urban, interior, architecture, modern, empty, casual clothing, cinematic",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/17/85432-588675535_large.jpg"
+      },
+      {
+        "id": "pixabay-85433",
+        "link": "https://cdn.pixabay.com/video/2021/08/17/85433-588675531_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-85433/",
+        "vertical": false,
+        "tags": "man, parking garage, walking, underground, concrete, pillar, warning stripes, yellow line, interior, solitude, pensive, looking up, urban, architecture, dimly lit, gray, black clothing, beige trousers, car park, corridor, slow walk",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/17/85433-588675531_large.jpg"
+      },
+      {
+        "id": "pixabay-85431",
+        "link": "https://cdn.pixabay.com/video/2021/08/17/85431-588675537_large.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-85431/",
+        "vertical": false,
+        "tags": "man, virtual reality, metaverse, VR headset, parking garage, underground, basement, concrete, pillar, hazard stripe, standing, isolated, dark, moody, interior, urban, architecture, technology, gesture, empty, overhead light",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/17/85431-588675537_large.jpg"
+      },
+      {
+        "id": "pixabay-43628",
+        "link": "https://cdn.pixabay.com/video/2020/07/02/43628-436237622_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-43628/",
+        "vertical": false,
+        "tags": "forklift, warehouse, workshop, industrial, vehicle, machinery, tire, mast, garage, maintenance, loading, heavy-duty, indoor, equipment, transport, logistics, concrete-floor, blue, yellow, driving",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/02/43628-436237622_large.jpg"
+      },
+      {
+        "id": "pixabay-47052",
+        "link": "https://cdn.pixabay.com/video/2020/08/13/47052-450995415_small.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-47052/",
+        "vertical": false,
+        "tags": "grand mosque, architecture, islamic, minaret, dome, culture, travel, UAE, landmark, religious, worship, Islam, sky, clouds, tourism, heritage, marble, ornate, exterior, landscape",
+        "thumb": "https://cdn.pixabay.com/video/2020/08/13/47052-450995415_small.jpg"
+      },
+      {
+        "id": "pixabay-3899",
+        "link": "https://cdn.pixabay.com/video/2016/07/20/3899-175596491_large.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-3899/",
+        "vertical": false,
+        "tags": "window, rain, raindrops, water, wet, pane, droplets, rainy, reflection, glass, exterior, blurred, storm, weather, gray, urban, mood, melancholy, nature, view",
+        "thumb": "https://cdn.pixabay.com/video/2016/07/20/3899-175596491_large.jpg"
+      },
+      {
+        "id": "pixabay-200276",
+        "link": "https://cdn.pixabay.com/video/2024/02/12/200276-912384794_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-200276/",
+        "vertical": false,
+        "tags": "truck, utility-vehicle, road-maintenance, workshop, garage, vehicle-repair, heavy-equipment, municipal-vehicle, street-sweeper, orange, hydraulic-arm, front-attachment, tire, vehicle-fleet, industrial, service-vehicle, maintenance, machinery, interior, transport",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/12/200276-912384794_small.jpg"
+      },
+      {
+        "id": "pixabay-2143",
+        "link": "https://cdn.pixabay.com/video/2016/02/13/2143-155246339_large.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-2143/",
+        "vertical": false,
+        "tags": "sunrise, sun, city, silhouette, city line, landscape, skyline, cityscape, city silhouette, building, sky, urban, town, high, modern, clouds, tower, skyscraper, structure, exterior, office building exterior, outdoor",
+        "thumb": "https://cdn.pixabay.com/video/2016/02/13/2143-155246339_large.jpg"
+      },
+      {
+        "id": "pixabay-143755",
+        "link": "https://cdn.pixabay.com/video/2022/12/21/143755-784138203_small.mp4",
+        "dur": 30,
+        "url": "https://pixabay.com/videos/id-143755/",
+        "vertical": false,
+        "tags": "cottage, stone house, winter, frost, rural, landscape, architecture, house exterior, steep roof, chimney, gate, iron fence, evergreen, pine tree, deciduous tree, frosted grass, country road, stone wall, gable roof, country house, winter exterior",
+        "thumb": "https://cdn.pixabay.com/video/2022/12/21/143755-784138203_small.jpg"
+      },
+      {
+        "id": "pixabay-36656",
+        "link": "https://cdn.pixabay.com/video/2020/04/20/36656-411363929_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-36656/",
+        "vertical": false,
+        "tags": "wheel, alloy wheel, rim, car wheel, automotive, auto part, warehouse, storage, shelving, metal rack, inventory, spare part, vehicle, car, tire shop, stack, industrial, garage, close-up, wheel storage, rim rack",
+        "thumb": "https://cdn.pixabay.com/video/2020/04/20/36656-411363929_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "empanadas baking": {
+    "t": 1798740580.4481878,
+    "hits": [
+      {
+        "id": "pixabay-1427",
+        "link": "https://cdn.pixabay.com/video/2015/11/28/1427-147170139_medium.mp4",
+        "dur": 56,
+        "url": "https://pixabay.com/videos/id-1427/",
+        "vertical": false,
+        "tags": "empanada, apple, pastry, dough, flour, butter, filling, baking, cooking, recipe, homemade, dessert, kitchen, hand, mixing, kneading, apple-filling, saucepan, spoon, baking-tray, foil, food-preparation",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-200157",
+        "link": "https://cdn.pixabay.com/video/2024/02/11/200157-912127896_large.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-200157/",
+        "vertical": false,
+        "tags": "cook, meal, food, carbohydrates, raw, nourishment, dough, flour, baked goods, pasta, pasta machine",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/11/200157-912127896_large.jpg"
+      },
+      {
+        "id": "pixabay-233024",
+        "link": "https://cdn.pixabay.com/video/2024/09/24/233024_medium.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-233024/",
+        "vertical": false,
+        "tags": "apple pie, pie, dessert, fruit pie, coffee, coffee cup, serving, slice, pastry, apple, cinnamon, walnut, autumn, homemade, baking, food, overhead, table, plate, knife",
+        "thumb": "https://cdn.pixabay.com/video/2024/09/24/233024_medium.jpg"
+      },
+      {
+        "id": "pixabay-1261",
+        "link": "https://cdn.pixabay.com/video/2015/11/03/1261-144566598_medium.mp4",
+        "dur": 61,
+        "url": "https://pixabay.com/videos/id-1261/",
+        "vertical": false,
+        "tags": "croissants, baking, kitchen, pastry, french, woman, preparation, dough, bakery, food, breakfast, fresh, homemade, rustic, golden, dish, delicious, culinary, rolling-pin, oven",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-66",
+        "link": "https://cdn.pixabay.com/video/2015/08/08/66-135732262_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-66/",
+        "vertical": false,
+        "tags": "cookie, chocolate-chip, oven, baking, dough, baking-tray, heat, homemade, dessert, pastry, golden-brown, cooking, baked-good, close-up, food, rising, melting, kitchen, warm, freshly-baked",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/08/66-135732262_large.jpg"
+      },
+      {
+        "id": "pixabay-254753",
+        "link": "https://cdn.pixabay.com/video/2025/01/26/254753_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-254753/",
+        "vertical": true,
+        "tags": "bread dough, dough ball, bread roll, baking, home baking, loaf pan, egg wash, pastry brush, flour, wheat flour, baker, yellow apron, hand, bowl, wooden board, kitchen, food preparation, homemade, raw dough, cooking, ingredient",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/26/254753_small.jpg"
+      },
+      {
+        "id": "pixabay-42040",
+        "link": "https://cdn.pixabay.com/video/2020/06/14/42040-431422845_large.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-42040/",
+        "vertical": false,
+        "tags": "dough, bread, baker, hand, kneading, shaping, dough-ball, flour, baking, bakery, baking-tray, preparation, food, artisan, raw, proofing, close-up, white, kitchen, batch",
+        "thumb": "https://cdn.pixabay.com/video/2020/06/14/42040-431422845_large.jpg"
+      },
+      {
+        "id": "pixabay-245490",
+        "link": "https://cdn.pixabay.com/video/2024/12/07/245490_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-245490/",
+        "vertical": false,
+        "tags": "cookie, Christmas cookie, dough, cookie dough, baking, biscuit, Mailänderli, butter cookie, homemade, raw dough, baking tray, close-up, food, dessert, pastry, confectionery, golden, orange, preparation, traditional",
+        "thumb": "https://cdn.pixabay.com/video/2024/12/07/245490_small.jpg"
+      },
+      {
+        "id": "pixabay-205216",
+        "link": "https://cdn.pixabay.com/video/2024/03/22/205216-926471351_large.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-205216/",
+        "vertical": true,
+        "tags": "woman, child, girl, cake, family, together, home, baking, celebration, kitchen, love, smiling, happy, dessert, warm, cozy, mother, daughter, bonding, sliced",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/22/205216-926471351_large.jpg"
+      },
+      {
+        "id": "pixabay-258562",
+        "link": "https://cdn.pixabay.com/video/2025/02/16/258562_large.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-258562/",
+        "vertical": true,
+        "tags": "cake, baker, dessert, cake decoration, chocolate ganache, frosting, spatula, cake turntable, baking, pastry, strawberry, raspberry, berry, fruit, white cake, chocolate, drip cake, kitchen, homemade, confectionery, topping, hand",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/16/258562_large.jpg"
+      },
+      {
+        "id": "pixabay-123069",
+        "link": "https://cdn.pixabay.com/video/2022/07/04/123069-726838210_small.mp4",
+        "dur": 59,
+        "url": "https://pixabay.com/videos/id-123069/",
+        "vertical": false,
+        "tags": "fire, flame, brick oven, oven, brickwork, flicker, burning, heat, warmth, firelight, glow, orange, yellow, darkness, rustic, hearth, baking, cooking, combustion, close-up, motion",
+        "thumb": "https://cdn.pixabay.com/video/2022/07/04/123069-726838210_small.jpg"
+      },
+      {
+        "id": "pixabay-14239",
+        "link": "https://cdn.pixabay.com/video/2018/02/10/14239-255658087_large.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-14239/",
+        "vertical": false,
+        "tags": "bread, loaf, slicing, knife, hand, cutting-board, bakery, baking, wheat-bread, crust, fresh, food, cooking, kitchen, homemade, artisan, flour, slice, chef, preparation",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/10/14239-255658087_large.jpg"
+      },
+      {
+        "id": "pixabay-17177",
+        "link": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_large.mp4",
+        "dur": 51,
+        "url": "https://pixabay.com/videos/id-17177/",
+        "vertical": false,
+        "tags": "pizza oven, pizza, wood-fired, flame, fire, firewood, ember, baking, cooking, dough, pizza peel, oven, restaurant, kitchen, food, artisan, traditional, heat, close-up, orange",
+        "thumb": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_large.jpg"
+      },
+      {
+        "id": "pixabay-176",
+        "link": "https://cdn.pixabay.com/video/2015/08/09/176-135788455_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-176/",
+        "vertical": false,
+        "tags": "pizza, cheese, seasoning, salt, hand, sprinkling, topping, crust, slice, baking, food, restaurant, pub, Italian, savory, melted, hot, serving, round, dinner",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/09/176-135788455_large.jpg"
+      },
+      {
+        "id": "pixabay-245639",
+        "link": "https://cdn.pixabay.com/video/2024/12/08/245639_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-245639/",
+        "vertical": false,
+        "tags": "anise, anise-cookie, springerle, cookie, biscuit, Christmas, Christmas-baking, baking, pastry, dough, embossed, cookie-stamp, round, golden-brown, traditional, German, confectionery, homemade, food, close-up",
+        "thumb": "https://cdn.pixabay.com/video/2024/12/08/245639_small.jpg"
+      },
+      {
+        "id": "pixabay-1765",
+        "link": "https://cdn.pixabay.com/video/2015/12/27/1765-150302522_medium.mp4",
+        "dur": 54,
+        "url": "https://pixabay.com/videos/id-1765/",
+        "vertical": false,
+        "tags": "chicken, whole chicken, raw, seasoning, marinate, roasting, oven, baking dish, potato, roast potato, salad, mixed greens, feta cheese, Greek cuisine, olive oil, herb, home cooking, recipe, food, food preparation, roasted chicken, kitchen, close-up, hand",
+        "thumb": "https://cdn.pixabay.com/video/2015/12/27/1765-150302522_medium.jpg"
+      },
+      {
+        "id": "pixabay-11634",
+        "link": "https://cdn.pixabay.com/video/2017/08/29/11634-231758665_large.mp4",
+        "dur": 59,
+        "url": "https://pixabay.com/videos/id-11634/",
+        "vertical": false,
+        "tags": "flatbread, bread, dough, pan-frying, skillet, spatula, hand, homemade, wheat, flour, pita bread, naan, golden-brown, cooking, recipe, kitchen, traditional, vegetarian, hibiscus, close-up, lid, meal",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/29/11634-231758665_large.jpg"
+      },
+      {
+        "id": "pixabay-363852",
+        "link": "https://cdn.pixabay.com/video/2026/07/13/363852_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-363852/",
+        "vertical": false,
+        "tags": "baking, family, bannock, kitchen, cooking, multigenerational, tradition, indigenous, home, food, apron, dough, conversation, learning, fun, togetherness, culinary, heritage, recipe, meal",
+        "thumb": "https://cdn.pixabay.com/video/2026/07/13/363852_large.jpg"
+      },
+      {
+        "id": "pixabay-250784",
+        "link": "https://cdn.pixabay.com/video/2025/01/04/250784_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-250784/",
+        "vertical": false,
+        "tags": "bakery, dough, preparation, food",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/04/250784_large.jpg"
+      },
+      {
+        "id": "pixabay-75700",
+        "link": "https://cdn.pixabay.com/video/2021/05/29/75700-556671984_large.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-75700/",
+        "vertical": false,
+        "tags": "dough, flour, baker, baking, bakery, kneading, rolling, bread, pastry, hand, apron, countertop, wooden, close-up, artisan, cooking, preparation, homemade, wheat, food",
+        "thumb": "https://cdn.pixabay.com/video/2021/05/29/75700-556671984_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "stressed businessman": {
+    "t": 1798740580.6272721,
+    "hits": [
+      {
+        "id": "pixabay-8252",
+        "link": "https://cdn.pixabay.com/video/2017/03/08/8252-207598592_large.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-8252/",
+        "vertical": false,
+        "tags": "discussion, desk, people, office, team, meeting, business, businessman, brainstorming, group, table, workplace, worker, corporate, creative, discussing, communication, teamwork, talking, collaboration",
+        "thumb": "https://cdn.pixabay.com/video/2017/03/08/8252-207598592_large.jpg"
+      },
+      {
+        "id": "pixabay-137250",
+        "link": "https://cdn.pixabay.com/video/2022/10/31/137250-766326162_small.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-137250/",
+        "vertical": false,
+        "tags": "office, business, modern, computer, work, desk, technology, professional, teamwork, strategy, team, laptop, communication, businessman, discussion, success, indoors, meeting, brainstorming, thinking",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/31/137250-766326162_small.jpg"
+      },
+      {
+        "id": "pixabay-198887",
+        "link": "https://cdn.pixabay.com/video/2024/02/02/198887-909564506_small.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-198887/",
+        "vertical": false,
+        "tags": "man, professional, businessman, lawyer, attorney, suit, tie, beard, confidence, arms-crossed, leadership, executive, office, workplace, coworker, team, corporate, portrait, glass-wall, business, authority",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/02/198887-909564506_small.jpg"
+      },
+      {
+        "id": "pixabay-22109",
+        "link": "https://cdn.pixabay.com/video/2019/03/19/22109-325253551_medium.mp4",
+        "dur": 27,
+        "url": "https://pixabay.com/videos/id-22109/",
+        "vertical": false,
+        "tags": "chalkboard, chalk-drawing, hand, drawing, animation, stop-motion, office, businessman, employee, business-meeting, desk, laptop, filing-cabinet, window, cityscape, houseplant, cartoon, sketch, workplace, business, conversation, illustration, white-chalk, interior",
+        "thumb": "https://cdn.pixabay.com/video/2019/03/19/22109-325253551_medium.jpg"
+      },
+      {
+        "id": "pixabay-137260",
+        "link": "https://cdn.pixabay.com/video/2022/10/31/137260-766326215_small.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-137260/",
+        "vertical": false,
+        "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/31/137260-766326215_small.jpg"
+      },
+      {
+        "id": "pixabay-2338",
+        "link": "https://cdn.pixabay.com/video/2016/02/29/2338-157269914_medium.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-2338/",
+        "vertical": false,
+        "tags": "businessman, man, walking, business-traveler, suit, briefcase, luggage, suitcase, corridor, hotel, interior, low-angle, floor, motion-blur, bokeh, shallow-focus, warm-light, travel, commute, professional",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-214734",
+        "link": "https://cdn.pixabay.com/video/2024/05/31/214734_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-214734/",
+        "vertical": false,
+        "tags": "businessman, smartphone, mobile phone, texting, typing, communication, technology, internet, cafe, coffee, croissant, breakfast, business, professional, suit, office, window, digital, workplace, messaging, man",
+        "thumb": "https://cdn.pixabay.com/video/2024/05/31/214734_large.jpg"
+      },
+      {
+        "id": "pixabay-137249",
+        "link": "https://cdn.pixabay.com/video/2022/10/31/137249-766326159_small.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-137249/",
+        "vertical": false,
+        "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/31/137249-766326159_small.jpg"
+      },
+      {
+        "id": "pixabay-137254",
+        "link": "https://cdn.pixabay.com/video/2022/10/31/137254-766326184_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-137254/",
+        "vertical": false,
+        "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/31/137254-766326184_small.jpg"
+      },
+      {
+        "id": "pixabay-137258",
+        "link": "https://cdn.pixabay.com/video/2022/10/31/137258-766326202_small.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-137258/",
+        "vertical": false,
+        "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/31/137258-766326202_small.jpg"
+      },
+      {
+        "id": "pixabay-107264",
+        "link": "https://cdn.pixabay.com/video/2022/02/09/107264-678173498_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-107264/",
+        "vertical": false,
+        "tags": "anxiety, stress, depression, sadness, alone, bills, money, financial, worried, serious, angry, stressed, headache, problem, concern, financial issues, man, documents, focus, dark atmosphere",
+        "thumb": "https://cdn.pixabay.com/video/2022/02/09/107264-678173498_large.jpg"
+      },
+      {
+        "id": "pixabay-137251",
+        "link": "https://cdn.pixabay.com/video/2022/10/31/137251-766326171_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-137251/",
+        "vertical": false,
+        "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/31/137251-766326171_small.jpg"
+      },
+      {
+        "id": "pixabay-137248",
+        "link": "https://cdn.pixabay.com/video/2022/10/31/137248-766326155_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-137248/",
+        "vertical": false,
+        "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/31/137248-766326155_small.jpg"
+      },
+      {
+        "id": "pixabay-137259",
+        "link": "https://cdn.pixabay.com/video/2022/10/31/137259-766326205_small.mp4",
+        "dur": 5,
+        "url": "https://pixabay.com/videos/id-137259/",
+        "vertical": false,
+        "tags": "office, business, contemporary, computer, work, desk, table, technology, specialist, internet, meeting, group, professional, teamwork, brainstorming, strategy, team, laptop, communication, businessman, discussion, success, indoors, talking, executive",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/31/137259-766326205_small.jpg"
+      },
+      {
+        "id": "pixabay-83875",
+        "link": "https://cdn.pixabay.com/video/2021/08/04/83875-584870588_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-83875/",
+        "vertical": false,
+        "tags": "woman, office, notebook, overworked, pain, professional, sad, sitting, stress, technology, tired, trouble, work, workplace, lifestyle, thinking, anxiety, desk, computer",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/04/83875-584870588_large.jpg"
+      },
+      {
+        "id": "pixabay-44637",
+        "link": "https://cdn.pixabay.com/video/2020/07/13/44637-439413041_small.mp4",
+        "dur": 29,
+        "url": "https://pixabay.com/videos/id-44637/",
+        "vertical": false,
+        "tags": "woman, portrait, face, stress, anxiety, sadness, worry, emotional-distress, hand, face-touch, headache, loneliness, mental-health, brunette, dark-background, black-top, close-up, studio, gesture, concern",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/13/44637-439413041_small.jpg"
+      },
+      {
+        "id": "pixabay-205519",
+        "link": "https://cdn.pixabay.com/video/2024/03/24/205519-927335684_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-205519/",
+        "vertical": false,
+        "tags": "man, stress, anxiety, worried, alarm, warning, alert, computer, screen, monitor, cybersecurity, data, digital, interface, green, technology, hands on head, fear, emergency, close-up",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/24/205519-927335684_small.jpg"
+      },
+      {
+        "id": "pixabay-61706",
+        "link": "https://cdn.pixabay.com/video/2021/01/11/61706-500316063_small.mp4",
+        "dur": 27,
+        "url": "https://pixabay.com/videos/id-61706/",
+        "vertical": false,
+        "tags": "woman, television, watch, quarantine, home, human, portrait, pandemic, relax, covid-19, virus, health, corona, indoors, comfortable, screen, night, winter, depression, stress",
+        "thumb": "https://cdn.pixabay.com/video/2021/01/11/61706-500316063_small.jpg"
+      },
+      {
+        "id": "pixabay-61299",
+        "link": "https://cdn.pixabay.com/video/2021/01/06/61299-498228517_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-61299/",
+        "vertical": false,
+        "tags": "man, angry, stress, depression, anxiety, male, model, human, portrait, expression, adult, face, person, emotion, dark, intense, beard, bald, close-up, frustration",
+        "thumb": "https://cdn.pixabay.com/video/2021/01/06/61299-498228517_small.jpg"
+      },
+      {
+        "id": "pixabay-272619",
+        "link": "https://cdn.pixabay.com/video/2025/04/17/272619_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-272619/",
+        "vertical": false,
+        "tags": "woman, sadness, depression, loneliness, stress, book, bedroom, rest, pensive, home, indoors, comfort, blanket, cushion, pillow, decor, soothing, quiet, introspection, solitude",
+        "thumb": "https://cdn.pixabay.com/video/2025/04/17/272619_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "empty wallet": {
+    "t": 1798740580.8032587,
+    "hits": [
+      {
+        "id": "pixabay-50622",
+        "link": "https://cdn.pixabay.com/video/2020/09/23/50622-460909288_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-50622/",
+        "vertical": false,
+        "tags": "money, cash, dollar, banknote, currency, counting, counting money, hand, woman, finance, payment, income, wage, savings, budget, transaction, close-up, finger, manicure, paper money, US dollar",
+        "thumb": "https://cdn.pixabay.com/video/2020/09/23/50622-460909288_large.jpg"
+      },
+      {
+        "id": "pixabay-50628",
+        "link": "https://cdn.pixabay.com/video/2020/09/23/50628-460909307_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-50628/",
+        "vertical": false,
+        "tags": "money, cash, US dollar, banknote, hundred-dollar bill, counting, hand, wooden table, finance, income, salary, payment, currency, savings, budget, transaction, cash stack, paper money, overhead view, manual counting, handling money",
+        "thumb": "https://cdn.pixabay.com/video/2020/09/23/50628-460909307_large.jpg"
+      },
+      {
+        "id": "pixabay-202749",
+        "link": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_small.mp4",
+        "dur": 30,
+        "url": "https://pixabay.com/videos/id-202749/",
+        "vertical": false,
+        "tags": "soccer field, football, aerial view, drone, top-down, sport, training, player, goal, grass, green, outdoor, Netherlands, Drenthe, Hoogeveen, soccer pitch, center circle, penalty area, white line, sports ground, empty field, geometric pattern, recreation",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_small.jpg"
+      },
+      {
+        "id": "pixabay-85428",
+        "link": "https://cdn.pixabay.com/video/2021/08/17/85428-588675541_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-85428/",
+        "vertical": false,
+        "tags": "man, parking lot, building, basement, sad, night, architecture, modern, isolated, urban, lonely, concrete, hoodie, interior, underground, dimly-lit, empty, solitude, contemplative, silent",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/17/85428-588675541_large.jpg"
+      },
+      {
+        "id": "pixabay-37417",
+        "link": "https://cdn.pixabay.com/video/2020/04/28/37417-414024531_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-37417/",
+        "vertical": false,
+        "tags": "swing, empty, playground, lonely, abandoned, quiet, park, outdoors, solitude, chains, seat, daylight, shadow, pavement, motionless, peaceful, melancholic, tranquil, unoccupied, stillness",
+        "thumb": "https://cdn.pixabay.com/video/2020/04/28/37417-414024531_large.jpg"
+      },
+      {
+        "id": "pixabay-138498",
+        "link": "https://cdn.pixabay.com/video/2022/11/10/138498-769724707_small.mp4",
+        "dur": 28,
+        "url": "https://pixabay.com/videos/id-138498/",
+        "vertical": false,
+        "tags": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/10/138498-769724707_small.jpg"
+      },
+      {
+        "id": "pixabay-63970",
+        "link": "https://cdn.pixabay.com/video/2021/02/03/63970-509068415_small.mp4",
+        "dur": 31,
+        "url": "https://pixabay.com/videos/id-63970/",
+        "vertical": false,
+        "tags": "snowfall, winter, night, city-street, pedestrian-street, shop, storefront, streetlight, decorative-light, tree, cobblestone, wet-pavement, reflection, pedestrian, walking, quiet, urban, city-center, forward-motion, evening",
+        "thumb": "https://cdn.pixabay.com/video/2021/02/03/63970-509068415_small.jpg"
+      },
+      {
+        "id": "pixabay-138501",
+        "link": "https://cdn.pixabay.com/video/2022/11/10/138501-769724721_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-138501/",
+        "vertical": false,
+        "tags": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/10/138501-769724721_small.jpg"
+      },
+      {
+        "id": "pixabay-149927",
+        "link": "https://cdn.pixabay.com/video/2023/02/09/149927-797491624_large.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-149927/",
+        "vertical": true,
+        "tags": "rain, path, street, night, cityscape, reflection, wet, urban, traffic-lights, building, pavement, dusk, moody, empty, intersection, urban-landscape, red-lights, wet-road, downtown, evening",
+        "thumb": "https://cdn.pixabay.com/video/2023/02/09/149927-797491624_large.jpg"
+      },
+      {
+        "id": "pixabay-49338",
+        "link": "https://cdn.pixabay.com/video/2020/09/07/49338-459186605_large.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-49338/",
+        "vertical": false,
+        "tags": "abandoned, shed, decay, old, broken, building, daylight, empty, weathered, creepy, horror, scary, brick, wooden, forest, nature, trees, trail, moss",
+        "thumb": "https://cdn.pixabay.com/video/2020/09/07/49338-459186605_large.jpg"
+      },
+      {
+        "id": "pixabay-138504",
+        "link": "https://cdn.pixabay.com/video/2022/11/10/138504-769969201_large.mp4",
+        "dur": 32,
+        "url": "https://pixabay.com/videos/id-138504/",
+        "vertical": false,
+        "tags": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/10/138504-769969201_large.jpg"
+      },
+      {
+        "id": "pixabay-138495",
+        "link": "https://cdn.pixabay.com/video/2022/11/10/138495-769724700_large.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-138495/",
+        "vertical": false,
+        "tags": "corridor, interior, shopping mall, empty, dimly lit, fluorescent light, storefront, glass wall, tile floor, perspective, vanishing point, camera movement, forward motion, abandoned, deserted, eerie, dark, commercial interior, architecture, reflection",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/10/138495-769724700_large.jpg"
+      },
+      {
+        "id": "pixabay-115473",
+        "link": "https://cdn.pixabay.com/video/2022/04/29/115473-704747962_small.mp4",
+        "dur": 59,
+        "url": "https://pixabay.com/videos/id-115473/",
+        "vertical": false,
+        "tags": "abandoned, overgrown, sunlight, ruins, decay, nature, rubble, desolation, empty, broken, wasteland, overgrowth, debris, derelict, ruined, history, haunting, reclaim, structure, stillness",
+        "thumb": "https://cdn.pixabay.com/video/2022/04/29/115473-704747962_small.jpg"
+      },
+      {
+        "id": "pixabay-138500",
+        "link": "https://cdn.pixabay.com/video/2022/11/10/138500-769724717_small.mp4",
+        "dur": 52,
+        "url": "https://pixabay.com/videos/id-138500/",
+        "vertical": false,
+        "tags": "shopping mall, corridor, staircase, storefront, empty, dark, eerie, horror, flickering light, tiled floor, glass door, interior, abandoned, shadow, suspense, haunting, nighttime, cinematic, low light, architecture, abandoned shopping mall",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/10/138500-769724717_small.jpg"
+      },
+      {
+        "id": "pixabay-138499",
+        "link": "https://cdn.pixabay.com/video/2022/11/10/138499-769724711_small.mp4",
+        "dur": 36,
+        "url": "https://pixabay.com/videos/id-138499/",
+        "vertical": false,
+        "tags": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/10/138499-769724711_small.jpg"
+      },
+      {
+        "id": "pixabay-138496",
+        "link": "https://cdn.pixabay.com/video/2022/11/10/138496-769724701_small.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-138496/",
+        "vertical": false,
+        "tags": "horror, eerie, scary, halloween, dark, shopping mall, flickering lights, abandoned, empty, spooky, haunting, haunted, paranormal, terror",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/10/138496-769724701_small.jpg"
+      },
+      {
+        "id": "pixabay-20263",
+        "link": "https://cdn.pixabay.com/video/2018/12/26/20263-308335545_large.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-20263/",
+        "vertical": false,
+        "tags": "ruins, house, burnt, building, door, windows, sunlight, abandoned, nature, decay, interior, landscape, destroyed, creepy, weathered, empty, eerie, neglect, shadows, sunrise",
+        "thumb": "https://cdn.pixabay.com/video/2018/12/26/20263-308335545_large.jpg"
+      },
+      {
+        "id": "pixabay-1824",
+        "link": "https://cdn.pixabay.com/video/2016/01/03/1824-150669786_medium.mp4",
+        "dur": 5,
+        "url": "https://pixabay.com/videos/id-1824/",
+        "vertical": false,
+        "tags": "landscape, clouds, mountains, sun, sunrise, mist, panorama, mountainous, nature, sky, backlight, karst, jagged, 3d, warm, solitude, sunrise, horizon, empty, view",
+        "thumb": "https://cdn.pixabay.com/video/2016/01/03/1824-150669786_medium.jpg"
+      },
+      {
+        "id": "pixabay-209629",
+        "link": "https://cdn.pixabay.com/video/2024/04/27/209629_large.mp4",
+        "dur": 33,
+        "url": "https://pixabay.com/videos/id-209629/",
+        "vertical": false,
+        "tags": "beach, chair, sunset, ocean, sea, wave, shoreline, sand, reflection, silhouette, tide, coast, seascape, tranquility, evening, orange, golden-hour, water, surf, empty-chair",
+        "thumb": "https://cdn.pixabay.com/video/2024/04/27/209629_large.jpg"
+      },
+      {
+        "id": "pixabay-218958",
+        "link": "https://cdn.pixabay.com/video/2024/07/01/218958_small.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-218958/",
+        "vertical": true,
+        "tags": "beach, shoreline, sea, ocean, wave, water, rock, cliff, coast, coastal-landscape, seascape, low-angle, gentle-wave, dusk, twilight, sky, nature, tranquil, rock-formation, empty-beach",
+        "thumb": "https://cdn.pixabay.com/video/2024/07/01/218958_small.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "chef plating food": {
+    "t": 1798740581.1239693,
+    "hits": [
+      {
+        "id": "pixabay-33256",
+        "link": "https://cdn.pixabay.com/video/2020/03/05/33256-396487978_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-33256/",
+        "vertical": false,
+        "tags": "pasta, food, noodles, cooking, chef, kitchen, steam, spaghetti, culinary, italian, nutrition, meal, plate, saucepan, dinner, healthy, ingredient, tomato, olive oil, lunch",
+        "thumb": "https://cdn.pixabay.com/video/2020/03/05/33256-396487978_large.jpg"
+      },
+      {
+        "id": "pixabay-1489",
+        "link": "https://cdn.pixabay.com/video/2015/12/03/1489-147827940_medium.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-1489/",
+        "vertical": false,
+        "tags": "broccoli, chopping, knife, hand, cutting-board, vegetable, cooking, food-preparation, kitchen, floret, stem, fresh, green, close-up, slicing, plate, raw, ingredient, home-cooking, culinary",
+        "thumb": "https://cdn.pixabay.com/video/2015/12/03/1489-147827940_medium.jpg"
+      },
+      {
+        "id": "pixabay-9591",
+        "link": "https://cdn.pixabay.com/video/2017/06/05/9591-220321607_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-9591/",
+        "vertical": false,
+        "tags": "grilled meat, steak, grill, barbecue, cooking, meat, smoke, tongs, hand, searing, sizzling, food, savory, hot, close-up, cook, seasoning, brown, griddle, lunch, dinner",
+        "thumb": "https://cdn.pixabay.com/video/2017/06/05/9591-220321607_large.jpg"
+      },
+      {
+        "id": "pixabay-261570",
+        "link": "https://cdn.pixabay.com/video/2025/02/28/261570_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-261570/",
+        "vertical": false,
+        "tags": "food, cooking, pasta, healthy, fruits, delicious, organic, fresh, lettuce, restaurant, fries, cook, harvest, produce, pattern, tasty, nutrition, meal, lunch",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/28/261570_large.jpg"
+      },
+      {
+        "id": "pixabay-11606",
+        "link": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_large.mp4",
+        "dur": 38,
+        "url": "https://pixabay.com/videos/id-11606/",
+        "vertical": false,
+        "tags": "chopping, cutting, ingredients, mortar, garlic, preparing, grinding, adding, food, kitchen, cooking, fresh, table, healthy, chef, organic, vegetarian, vegan, hand, homemade",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_large.jpg"
+      },
+      {
+        "id": "pixabay-11657",
+        "link": "https://cdn.pixabay.com/video/2017/08/30/11657-231758747_large.mp4",
+        "dur": 58,
+        "url": "https://pixabay.com/videos/id-11657/",
+        "vertical": false,
+        "tags": "cooking, shrimp, prawn, seafood, tomato, garlic, tomato sauce, frying pan, wooden spoon, stirring, simmering, broth, straining, oil, parsley, stovetop, recipe, sauce, sautéing, meal",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/30/11657-231758747_large.jpg"
+      },
+      {
+        "id": "pixabay-597",
+        "link": "https://cdn.pixabay.com/video/2015/08/27/597-137462694_medium.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-597/",
+        "vertical": false,
+        "tags": "wrap, flatbread, tomato, onion, chili pepper, parsley, lettuce, sauce, grill, grilling, cooking, food preparation, sandwich, snack, fast food, kitchen, Middle Eastern cuisine, yufka, fresh, toasted",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-11230",
+        "link": "https://cdn.pixabay.com/video/2017/08/08/11230-228904636_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-11230/",
+        "vertical": false,
+        "tags": "red onion, onion, slicing, chopping, kitchen knife, hand, food preparation, cooking, kitchen, cutting board, close-up, vegetable, ingredient, fresh, raw, purple, white, wooden board, culinary, slice",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/08/11230-228904636_large.jpg"
+      },
+      {
+        "id": "pixabay-14421",
+        "link": "https://cdn.pixabay.com/video/2018/02/21/14421-257068813_medium.mp4",
+        "dur": 72,
+        "url": "https://pixabay.com/videos/id-14421/",
+        "vertical": false,
+        "tags": "cooking, chef, potato, kitchen, vegetables, cutting, preparation, ingredient, tomato, lettuce, green onion, chopping, slicing, organic, culinary, knife, recipe, food, fresh, healthy",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/21/14421-257068813_medium.jpg"
+      },
+      {
+        "id": "pixabay-33257",
+        "link": "https://cdn.pixabay.com/video/2020/03/05/33257-396487989_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-33257/",
+        "vertical": false,
+        "tags": "parsley, herb, chopping, knife, tomato, diced-tomato, cutting-board, cooking, food-preparation, ingredient, fresh, culinary, kitchen, hand, chef, close-up, vegetarian, garnish, green, red",
+        "thumb": "https://cdn.pixabay.com/video/2020/03/05/33257-396487989_large.jpg"
+      },
+      {
+        "id": "pixabay-14419",
+        "link": "https://cdn.pixabay.com/video/2018/02/21/14419-257068804_large.mp4",
+        "dur": 74,
+        "url": "https://pixabay.com/videos/id-14419/",
+        "vertical": false,
+        "tags": "beef, raw meat, slicing, cutting, knife, cutting board, kitchen, food preparation, cooking, beef strip, steak, fresh, red meat, hand, close-up, overhead view, wooden, ingredient, culinary, meat marbling, meat cutting, beef preparation",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/21/14419-257068804_large.jpg"
+      },
+      {
+        "id": "pixabay-33262",
+        "link": "https://cdn.pixabay.com/video/2020/03/05/33262-396488032_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-33262/",
+        "vertical": false,
+        "tags": "pasta, food, noodles, cooking, culinary, chef, kitchen, meal, spaghetti, italian, restaurant, lunch, tomato, vegetarian, ingredient, healthy, sauce, gourmet, pot, steam",
+        "thumb": "https://cdn.pixabay.com/video/2020/03/05/33262-396488032_large.jpg"
+      },
+      {
+        "id": "pixabay-30706",
+        "link": "https://cdn.pixabay.com/video/2019/12/30/30706-383980348_large.mp4",
+        "dur": 26,
+        "url": "https://pixabay.com/videos/id-30706/",
+        "vertical": false,
+        "tags": "breakfast, the yolk, food, protein, healthy, there, delicious, eggs, nutrition, kitchen, chef, cooking, cholesterol, morning, yellow, tasty, omelette, diet, fresh, nutritional, vitamins",
+        "thumb": "https://cdn.pixabay.com/video/2019/12/30/30706-383980348_large.jpg"
+      },
+      {
+        "id": "pixabay-14239",
+        "link": "https://cdn.pixabay.com/video/2018/02/10/14239-255658087_large.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-14239/",
+        "vertical": false,
+        "tags": "bread, loaf, slicing, knife, hand, cutting-board, bakery, baking, wheat-bread, crust, fresh, food, cooking, kitchen, homemade, artisan, flour, slice, chef, preparation",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/10/14239-255658087_large.jpg"
+      },
+      {
+        "id": "pixabay-14129",
+        "link": "https://cdn.pixabay.com/video/2018/02/05/14129-254487720_large.mp4",
+        "dur": 43,
+        "url": "https://pixabay.com/videos/id-14129/",
+        "vertical": false,
+        "tags": "cucumber, slicing, chopping, knife, cutting board, vegetable, food preparation, fresh, salad, tomato, lettuce, spring onion, kitchen, cook, green, healthy eating, vegetarian, ingredient, close-up, cooking",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/05/14129-254487720_large.jpg"
+      },
+      {
+        "id": "pixabay-11596",
+        "link": "https://cdn.pixabay.com/video/2017/08/29/11596-231571835_large.mp4",
+        "dur": 49,
+        "url": "https://pixabay.com/videos/id-11596/",
+        "vertical": false,
+        "tags": "chopping, cooking, garlic, garlic clove, green onion, knife, cutting board, food preparation, ingredient, kitchen, hand, mincing, vegetable, fresh, home cooking, recipe, close-up, culinary, meal preparation, raw",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/29/11596-231571835_large.jpg"
+      },
+      {
+        "id": "pixabay-14418",
+        "link": "https://cdn.pixabay.com/video/2018/02/21/14418-257068796_large.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-14418/",
+        "vertical": false,
+        "tags": "kitchen, cooking, chopping, knife, cutting-board, onion, red-onion, spring-onion, scallion, tomato, lettuce, vegetable, fresh, food-preparation, slicing, hand, chef-knife, wooden, healthy-eating, salad-ingredient, close-up",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/21/14418-257068796_large.jpg"
+      },
+      {
+        "id": "pixabay-2339",
+        "link": "https://cdn.pixabay.com/video/2016/02/29/2339-157269920_large.mp4",
+        "dur": 35,
+        "url": "https://pixabay.com/videos/id-2339/",
+        "vertical": false,
+        "tags": "lunch, meal, people, tea, couple, table, restaurant, diner, service, food, salad, bread, cafeteria, tea-cup, plate, dining, eating, interaction, relaxation, conversation",
+        "thumb": "https://cdn.pixabay.com/video/2016/02/29/2339-157269920_large.jpg"
+      },
+      {
+        "id": "pixabay-250784",
+        "link": "https://cdn.pixabay.com/video/2025/01/04/250784_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-250784/",
+        "vertical": false,
+        "tags": "bakery, dough, preparation, food",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/04/250784_large.jpg"
+      },
+      {
+        "id": "pixabay-33251",
+        "link": "https://cdn.pixabay.com/video/2020/03/05/33251-396487948_large.mp4",
+        "dur": 26,
+        "url": "https://pixabay.com/videos/id-33251/",
+        "vertical": false,
+        "tags": "cook, cooking, chef, food preparation, kitchen, tomato, red onion, olive oil, saucepan, pot, cutting board, wooden spoon, vegetable, ingredient, countertop, bottle, cooking oil, home cooking, recipe, fresh food",
+        "thumb": "https://cdn.pixabay.com/video/2020/03/05/33251-396487948_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "restaurant kitchen": {
+    "t": 1798740581.3212488,
+    "hits": [
+      {
+        "id": "pixabay-71119",
+        "link": "https://cdn.pixabay.com/video/2021/04/14/71119-537976857_small.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-71119/",
+        "vertical": false,
+        "tags": "french fries, potato, deep-frying, fryer, fryer-basket, kitchen, cooking, food-preparation, glove, paper-carton, scooping, golden, crispy, takeaway, fast-food, restaurant, oil, snack, cook",
+        "thumb": "https://cdn.pixabay.com/video/2021/04/14/71119-537976857_small.jpg"
+      },
+      {
+        "id": "pixabay-11657",
+        "link": "https://cdn.pixabay.com/video/2017/08/30/11657-231758747_large.mp4",
+        "dur": 58,
+        "url": "https://pixabay.com/videos/id-11657/",
+        "vertical": false,
+        "tags": "cooking, shrimp, prawn, seafood, tomato, garlic, tomato sauce, frying pan, wooden spoon, stirring, simmering, broth, straining, oil, parsley, stovetop, recipe, sauce, sautéing, meal",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/30/11657-231758747_large.jpg"
+      },
+      {
+        "id": "pixabay-227134",
+        "link": "https://cdn.pixabay.com/video/2024/08/18/227134_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-227134/",
+        "vertical": false,
+        "tags": "seafood, shrimp, wok, cook, cooking, chef, stir-fry, flame, gas-stove, restaurant-kitchen, steam, frying, ladle, food-preparation, hot, fire, stove, kitchen, pan, cuisine, flame-cooking",
+        "thumb": "https://cdn.pixabay.com/video/2024/08/18/227134_small.jpg"
+      },
+      {
+        "id": "pixabay-93269",
+        "link": "https://cdn.pixabay.com/video/2021/10/25/93269-639372358_small.mp4",
+        "dur": 47,
+        "url": "https://pixabay.com/videos/id-93269/",
+        "vertical": false,
+        "tags": "coffee, black-coffee, milk, pouring, cup, mug, cream, foam, swirl, beverage, hot-drink, caffeine, close-up, macro, dark-background, white-ceramic, mixing, liquid, still-life, beverage-photography, studio-shot",
+        "thumb": "https://cdn.pixabay.com/video/2021/10/25/93269-639372358_small.jpg"
+      },
+      {
+        "id": "pixabay-14419",
+        "link": "https://cdn.pixabay.com/video/2018/02/21/14419-257068804_large.mp4",
+        "dur": 74,
+        "url": "https://pixabay.com/videos/id-14419/",
+        "vertical": false,
+        "tags": "beef, raw meat, slicing, cutting, knife, cutting board, kitchen, food preparation, cooking, beef strip, steak, fresh, red meat, hand, close-up, overhead view, wooden, ingredient, culinary, meat marbling, meat cutting, beef preparation",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/21/14419-257068804_large.jpg"
+      },
+      {
+        "id": "pixabay-72025",
+        "link": "https://cdn.pixabay.com/video/2021/04/24/72025-543403489_small.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-72025/",
+        "vertical": false,
+        "tags": "French fries, potato, deep fryer, frying, fryer basket, cook, glove, commercial kitchen, restaurant, fast food, hot oil, food preparation, golden, crispy, draining, cooking, stainless steel, close-up, movement, serving",
+        "thumb": "https://cdn.pixabay.com/video/2021/04/24/72025-543403489_small.jpg"
+      },
+      {
+        "id": "pixabay-33262",
+        "link": "https://cdn.pixabay.com/video/2020/03/05/33262-396488032_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-33262/",
+        "vertical": false,
+        "tags": "pasta, food, noodles, cooking, culinary, chef, kitchen, meal, spaghetti, italian, restaurant, lunch, tomato, vegetarian, ingredient, healthy, sauce, gourmet, pot, steam",
+        "thumb": "https://cdn.pixabay.com/video/2020/03/05/33262-396488032_large.jpg"
+      },
+      {
+        "id": "pixabay-1631",
+        "link": "https://cdn.pixabay.com/video/2015/12/11/1631-148614389_medium.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-1631/",
+        "vertical": false,
+        "tags": "espresso, coffee, coffee machine, espresso machine, coffee stream, double espresso, brewing, extraction, crema, glass, glass cup, beverage, caffeine, hot drink, automatic, appliance, close-up, chrome, brown, pouring",
+        "thumb": "https://cdn.pixabay.com/video/2015/12/11/1631-148614389_medium.jpg"
+      },
+      {
+        "id": "pixabay-17177",
+        "link": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_large.mp4",
+        "dur": 51,
+        "url": "https://pixabay.com/videos/id-17177/",
+        "vertical": false,
+        "tags": "pizza oven, pizza, wood-fired, flame, fire, firewood, ember, baking, cooking, dough, pizza peel, oven, restaurant, kitchen, food, artisan, traditional, heat, close-up, orange",
+        "thumb": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_large.jpg"
+      },
+      {
+        "id": "pixabay-176",
+        "link": "https://cdn.pixabay.com/video/2015/08/09/176-135788455_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-176/",
+        "vertical": false,
+        "tags": "pizza, cheese, seasoning, salt, hand, sprinkling, topping, crust, slice, baking, food, restaurant, pub, Italian, savory, melted, hot, serving, round, dinner",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/09/176-135788455_large.jpg"
+      },
+      {
+        "id": "pixabay-597",
+        "link": "https://cdn.pixabay.com/video/2015/08/27/597-137462694_medium.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-597/",
+        "vertical": false,
+        "tags": "wrap, flatbread, tomato, onion, chili pepper, parsley, lettuce, sauce, grill, grilling, cooking, food preparation, sandwich, snack, fast food, kitchen, Middle Eastern cuisine, yufka, fresh, toasted",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-227131",
+        "link": "https://cdn.pixabay.com/video/2024/08/18/227131_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-227131/",
+        "vertical": false,
+        "tags": "chicken, fried-chicken, wok, frying, cooking, stir-frying, flame, gas-stove, pan, meat, food, restaurant-kitchen, cook, spatula, steam, sizzling, hot, dinner, poultry, oil, burner-flame",
+        "thumb": "https://cdn.pixabay.com/video/2024/08/18/227131_small.jpg"
+      },
+      {
+        "id": "pixabay-11605",
+        "link": "https://cdn.pixabay.com/video/2017/08/29/11605-231571859_large.mp4",
+        "dur": 54,
+        "url": "https://pixabay.com/videos/id-11605/",
+        "vertical": false,
+        "tags": "leafy-green, deep-frying, frying, cooking, pan, chopstick, oil, crispy, vegetable, green, garnish, edible-flower, passion-flower, appetizer, kitchen, close-up, steam, food, food-preparation, restaurant, Asian-cuisine",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/29/11605-231571859_large.jpg"
+      },
+      {
+        "id": "pixabay-71127",
+        "link": "https://cdn.pixabay.com/video/2021/04/15/71127-537986748_small.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-71127/",
+        "vertical": false,
+        "tags": "French fries, potato, paper bag, food packaging, takeaway, fast food, snack, fried food, glove, hand, packing, food preparation, restaurant, kitchen, wooden table, serving, portion, golden, crispy, overhead view",
+        "thumb": "https://cdn.pixabay.com/video/2021/04/15/71127-537986748_small.jpg"
+      },
+      {
+        "id": "pixabay-129575",
+        "link": "https://cdn.pixabay.com/video/2022/08/29/129575-744709905_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-129575/",
+        "vertical": true,
+        "tags": "frying pan, fire, kitchen, cook, food, restaurant, tableware",
+        "thumb": "https://cdn.pixabay.com/video/2022/08/29/129575-744709905_large.jpg"
+      },
+      {
+        "id": "pixabay-79900",
+        "link": "https://cdn.pixabay.com/video/2021/07/02/79900-570532758_large.mp4",
+        "dur": 28,
+        "url": "https://pixabay.com/videos/id-79900/",
+        "vertical": false,
+        "tags": "wok, stir-fry, cooking, chef, sauce, vegetable, flame, burner, spatula, tossing, kitchen, restaurant, food, frying, seasoning, bottle, high-heat, professional, close-up, pan, restaurant-kitchen",
+        "thumb": "https://cdn.pixabay.com/video/2021/07/02/79900-570532758_large.jpg"
+      },
+      {
+        "id": "pixabay-75407",
+        "link": "https://cdn.pixabay.com/video/2021/05/26/75407-555532094_medium.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-75407/",
+        "vertical": false,
+        "tags": "pizza, pizza slice, food, restaurant, Italian cuisine, pizzeria, baked, cheese, tomato sauce, green bell pepper, mushroom, olive, ham, pizza crust, topping, meal, close-up, food preparation, serving, cutting board",
+        "thumb": "https://cdn.pixabay.com/video/2021/05/26/75407-555532094_medium.jpg"
+      },
+      {
+        "id": "pixabay-10794",
+        "link": "https://cdn.pixabay.com/video/2017/07/23/10794-226624914_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-10794/",
+        "vertical": false,
+        "tags": "pot, hot, cooking, boiling, food, soup, heat, kitchen, brown, restaurant",
+        "thumb": "https://cdn.pixabay.com/video/2017/07/23/10794-226624914_large.jpg"
+      },
+      {
+        "id": "pixabay-41144",
+        "link": "https://cdn.pixabay.com/video/2020/06/05/41144-428253108_large.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-41144/",
+        "vertical": false,
+        "tags": "eat, restaurant, food, delicious, kitchen, peru, peruvian, gourmet, fish, salad, healthy",
+        "thumb": "https://cdn.pixabay.com/video/2020/06/05/41144-428253108_large.jpg"
+      },
+      {
+        "id": "pixabay-79907",
+        "link": "https://cdn.pixabay.com/video/2021/07/02/79907-570698367_small.mp4",
+        "dur": 77,
+        "url": "https://pixabay.com/videos/id-79907/",
+        "vertical": false,
+        "tags": "pizza, pizza dough, tomato sauce, cheese, grated cheese, salami, bell pepper, pizza preparation, cooking, cook, hand, ladle, restaurant kitchen, pizzeria, Italian cuisine, food, meal, baking, countertop, uncooked pizza, homemade",
+        "thumb": "https://cdn.pixabay.com/video/2021/07/02/79907-570698367_small.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "baking oven timer": {
+    "t": 1798740581.6206715,
+    "hits": [
+      {
+        "id": "pixabay-27668",
+        "link": "https://cdn.pixabay.com/video/2019/10/08/27668-365460598_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-27668/",
+        "vertical": false,
+        "tags": "oven, stove, kitchen, appliance, control-panel, knob, dial, timer, analog-clock, temperature, thermostat, indicator-light, red-light, steam, heat, cooking, baking, close-up, black, metal, domestic",
+        "thumb": "https://cdn.pixabay.com/video/2019/10/08/27668-365460598_small.jpg"
+      },
+      {
+        "id": "pixabay-1261",
+        "link": "https://cdn.pixabay.com/video/2015/11/03/1261-144566598_medium.mp4",
+        "dur": 61,
+        "url": "https://pixabay.com/videos/id-1261/",
+        "vertical": false,
+        "tags": "croissants, baking, kitchen, pastry, french, woman, preparation, dough, bakery, food, breakfast, fresh, homemade, rustic, golden, dish, delicious, culinary, rolling-pin, oven",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-123069",
+        "link": "https://cdn.pixabay.com/video/2022/07/04/123069-726838210_small.mp4",
+        "dur": 59,
+        "url": "https://pixabay.com/videos/id-123069/",
+        "vertical": false,
+        "tags": "fire, flame, brick oven, oven, brickwork, flicker, burning, heat, warmth, firelight, glow, orange, yellow, darkness, rustic, hearth, baking, cooking, combustion, close-up, motion",
+        "thumb": "https://cdn.pixabay.com/video/2022/07/04/123069-726838210_small.jpg"
+      },
+      {
+        "id": "pixabay-66",
+        "link": "https://cdn.pixabay.com/video/2015/08/08/66-135732262_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-66/",
+        "vertical": false,
+        "tags": "cookie, chocolate-chip, oven, baking, dough, baking-tray, heat, homemade, dessert, pastry, golden-brown, cooking, baked-good, close-up, food, rising, melting, kitchen, warm, freshly-baked",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/08/66-135732262_large.jpg"
+      },
+      {
+        "id": "pixabay-245490",
+        "link": "https://cdn.pixabay.com/video/2024/12/07/245490_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-245490/",
+        "vertical": false,
+        "tags": "cookie, Christmas cookie, dough, cookie dough, baking, biscuit, Mailänderli, butter cookie, homemade, raw dough, baking tray, close-up, food, dessert, pastry, confectionery, golden, orange, preparation, traditional",
+        "thumb": "https://cdn.pixabay.com/video/2024/12/07/245490_small.jpg"
+      },
+      {
+        "id": "pixabay-17177",
+        "link": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_large.mp4",
+        "dur": 51,
+        "url": "https://pixabay.com/videos/id-17177/",
+        "vertical": false,
+        "tags": "pizza oven, pizza, wood-fired, flame, fire, firewood, ember, baking, cooking, dough, pizza peel, oven, restaurant, kitchen, food, artisan, traditional, heat, close-up, orange",
+        "thumb": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_large.jpg"
+      },
+      {
+        "id": "pixabay-176",
+        "link": "https://cdn.pixabay.com/video/2015/08/09/176-135788455_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-176/",
+        "vertical": false,
+        "tags": "pizza, cheese, seasoning, salt, hand, sprinkling, topping, crust, slice, baking, food, restaurant, pub, Italian, savory, melted, hot, serving, round, dinner",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/09/176-135788455_large.jpg"
+      },
+      {
+        "id": "pixabay-245639",
+        "link": "https://cdn.pixabay.com/video/2024/12/08/245639_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-245639/",
+        "vertical": false,
+        "tags": "anise, anise-cookie, springerle, cookie, biscuit, Christmas, Christmas-baking, baking, pastry, dough, embossed, cookie-stamp, round, golden-brown, traditional, German, confectionery, homemade, food, close-up",
+        "thumb": "https://cdn.pixabay.com/video/2024/12/08/245639_small.jpg"
+      },
+      {
+        "id": "pixabay-15629",
+        "link": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-15629/",
+        "vertical": false,
+        "tags": "alarm, clock, time, retro, vintage, watch, analogue, green, books, desktop, timer, classic, antique, old-fashioned, hour, minute, dial, nostalgic, timeless, yellow",
+        "thumb": "https://cdn.pixabay.com/video/2018/04/16/15629-265015278_small.jpg"
+      },
+      {
+        "id": "pixabay-1765",
+        "link": "https://cdn.pixabay.com/video/2015/12/27/1765-150302522_medium.mp4",
+        "dur": 54,
+        "url": "https://pixabay.com/videos/id-1765/",
+        "vertical": false,
+        "tags": "chicken, whole chicken, raw, seasoning, marinate, roasting, oven, baking dish, potato, roast potato, salad, mixed greens, feta cheese, Greek cuisine, olive oil, herb, home cooking, recipe, food, food preparation, roasted chicken, kitchen, close-up, hand",
+        "thumb": "https://cdn.pixabay.com/video/2015/12/27/1765-150302522_medium.jpg"
+      },
+      {
+        "id": "pixabay-200157",
+        "link": "https://cdn.pixabay.com/video/2024/02/11/200157-912127896_large.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-200157/",
+        "vertical": false,
+        "tags": "cook, meal, food, carbohydrates, raw, nourishment, dough, flour, baked goods, pasta, pasta machine",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/11/200157-912127896_large.jpg"
+      },
+      {
+        "id": "pixabay-233024",
+        "link": "https://cdn.pixabay.com/video/2024/09/24/233024_medium.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-233024/",
+        "vertical": false,
+        "tags": "apple pie, pie, dessert, fruit pie, coffee, coffee cup, serving, slice, pastry, apple, cinnamon, walnut, autumn, homemade, baking, food, overhead, table, plate, knife",
+        "thumb": "https://cdn.pixabay.com/video/2024/09/24/233024_medium.jpg"
+      },
+      {
+        "id": "pixabay-14133",
+        "link": "https://cdn.pixabay.com/video/2018/02/05/14133-254487725_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-14133/",
+        "vertical": false,
+        "tags": "flesh, oven, grill, fried meat, preparation, in the oven, food, pork, chop, hot dish",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/05/14133-254487725_large.jpg"
+      },
+      {
+        "id": "pixabay-200021",
+        "link": "https://cdn.pixabay.com/video/2024/02/10/200021-911902137_small.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-200021/",
+        "vertical": false,
+        "tags": "fire, fireplace, chimney, heat, wood, warmth, burn, flames, oven, wood fire, hot, embers",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/10/200021-911902137_small.jpg"
+      },
+      {
+        "id": "pixabay-254753",
+        "link": "https://cdn.pixabay.com/video/2025/01/26/254753_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-254753/",
+        "vertical": true,
+        "tags": "bread dough, dough ball, bread roll, baking, home baking, loaf pan, egg wash, pastry brush, flour, wheat flour, baker, yellow apron, hand, bowl, wooden board, kitchen, food preparation, homemade, raw dough, cooking, ingredient",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/26/254753_small.jpg"
+      },
+      {
+        "id": "pixabay-120734",
+        "link": "https://cdn.pixabay.com/video/2022/06/19/120734-724673207_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-120734/",
+        "vertical": false,
+        "tags": "fire, flame, oven, furnace, heat, combustion, burner, firebox, orange, glowing, flickering, fuel, heating, cooking, close-up, interior, energy, ignition, firelight, high-temperature, oven fire",
+        "thumb": "https://cdn.pixabay.com/video/2022/06/19/120734-724673207_large.jpg"
+      },
+      {
+        "id": "pixabay-50803",
+        "link": "https://cdn.pixabay.com/video/2020/09/25/50803-461709594_large.mp4",
+        "dur": 60,
+        "url": "https://pixabay.com/videos/id-50803/",
+        "vertical": false,
+        "tags": "clock, time, minute, loop, timer, second, timing, watch, analog, hands, quartz, twelve, three, motion, traditional, instrument, minute-hand, hour-hand, white-background",
+        "thumb": "https://cdn.pixabay.com/video/2020/09/25/50803-461709594_large.jpg"
+      },
+      {
+        "id": "pixabay-201528",
+        "link": "https://cdn.pixabay.com/video/2024/02/22/201528-915698783_small.mp4",
+        "dur": 25,
+        "url": "https://pixabay.com/videos/id-201528/",
+        "vertical": false,
+        "tags": "hourglass, time, sand, timer, passing-time, sea, ocean, coast, rocky-shore, rock, seascape, mountain, horizon, landscape, nature, blue, daylight, outdoors, time-concept, time-measurement, tranquility",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/22/201528-915698783_small.jpg"
+      },
+      {
+        "id": "pixabay-11016",
+        "link": "https://cdn.pixabay.com/video/2017/07/29/11016-228113782_large.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-11016/",
+        "vertical": false,
+        "tags": "fire, blue, plate, flame, energy, gas, power, fuel, warmly, hot, burner, danger, oven, light, cooking, kitchen, background, burn, a circle, propane, cook, flammable, beautiful wallpaper, glow, methane, safety, industry, food, flaming, house, metal, combustion",
+        "thumb": "https://cdn.pixabay.com/video/2017/07/29/11016-228113782_large.jpg"
+      },
+      {
+        "id": "pixabay-17176",
+        "link": "https://cdn.pixabay.com/video/2018/07/08/17176-278954641_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-17176/",
+        "vertical": false,
+        "tags": "fire, fireplace, oven, hot, bonfire, flames, burning, wood, heat, embers, glow, logs, warmth, flicker, orange, yellow, red, contrast, intense, energy",
+        "thumb": "https://cdn.pixabay.com/video/2018/07/08/17176-278954641_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "hand opening oven": {
+    "t": 1798740581.7623904,
+    "hits": [
+      {
+        "id": "pixabay-120731",
+        "link": "https://cdn.pixabay.com/video/2022/06/19/120731-724673196_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-120731/",
+        "vertical": false,
+        "tags": "pizza oven, oven, flame, fire, heat, cooking, baking, pizza, oven door, handle, hand, opening, stainless steel, metal, appliance, burner, orange, close-up, heating, culinary, firelight, flaming, oven cooking, interior flame, kitchen equipment",
+        "thumb": "https://cdn.pixabay.com/video/2022/06/19/120731-724673196_large.jpg"
+      },
+      {
+        "id": "pixabay-1261",
+        "link": "https://cdn.pixabay.com/video/2015/11/03/1261-144566598_medium.mp4",
+        "dur": 61,
+        "url": "https://pixabay.com/videos/id-1261/",
+        "vertical": false,
+        "tags": "croissants, baking, kitchen, pastry, french, woman, preparation, dough, bakery, food, breakfast, fresh, homemade, rustic, golden, dish, delicious, culinary, rolling-pin, oven",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-123069",
+        "link": "https://cdn.pixabay.com/video/2022/07/04/123069-726838210_small.mp4",
+        "dur": 59,
+        "url": "https://pixabay.com/videos/id-123069/",
+        "vertical": false,
+        "tags": "fire, flame, brick oven, oven, brickwork, flicker, burning, heat, warmth, firelight, glow, orange, yellow, darkness, rustic, hearth, baking, cooking, combustion, close-up, motion",
+        "thumb": "https://cdn.pixabay.com/video/2022/07/04/123069-726838210_small.jpg"
+      },
+      {
+        "id": "pixabay-34826",
+        "link": "https://cdn.pixabay.com/video/2020/04/02/34826-403777550_small.mp4",
+        "dur": 59,
+        "url": "https://pixabay.com/videos/id-34826/",
+        "vertical": false,
+        "tags": "daffodil, flower, bloom, yellow, timelapse, spring, nature, blossom, growth, time-lapse, petals, opening, botany, plant, seasonal, vibrant, daylight, awakening, natural, blooming",
+        "thumb": "https://cdn.pixabay.com/video/2020/04/02/34826-403777550_small.jpg"
+      },
+      {
+        "id": "pixabay-14147",
+        "link": "https://cdn.pixabay.com/video/2018/02/06/14147-254487762_large.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-14147/",
+        "vertical": false,
+        "tags": "sausage, raw, meat, food, kitchen, homemade, preparation, cooking, hand, cook, apron, stainless steel, tray, coil, link, fresh, person, countertop, oven, arranging",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/06/14147-254487762_large.jpg"
+      },
+      {
+        "id": "pixabay-2222",
+        "link": "https://cdn.pixabay.com/video/2016/02/22/2222-156375630_medium.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-2222/",
+        "vertical": false,
+        "tags": "snowdrop, flower, bloom, spring, white, green, petal, bulb plant, garden, close-up, nature, plant, stem, leaf, sunlight, bokeh, shallow focus, early spring, botanical, cluster",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-14133",
+        "link": "https://cdn.pixabay.com/video/2018/02/05/14133-254487725_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-14133/",
+        "vertical": false,
+        "tags": "flesh, oven, grill, fried meat, preparation, in the oven, food, pork, chop, hot dish",
+        "thumb": "https://cdn.pixabay.com/video/2018/02/05/14133-254487725_large.jpg"
+      },
+      {
+        "id": "pixabay-200021",
+        "link": "https://cdn.pixabay.com/video/2024/02/10/200021-911902137_small.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-200021/",
+        "vertical": false,
+        "tags": "fire, fireplace, chimney, heat, wood, warmth, burn, flames, oven, wood fire, hot, embers",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/10/200021-911902137_small.jpg"
+      },
+      {
+        "id": "pixabay-120734",
+        "link": "https://cdn.pixabay.com/video/2022/06/19/120734-724673207_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-120734/",
+        "vertical": false,
+        "tags": "fire, flame, oven, furnace, heat, combustion, burner, firebox, orange, glowing, flickering, fuel, heating, cooking, close-up, interior, energy, ignition, firelight, high-temperature, oven fire",
+        "thumb": "https://cdn.pixabay.com/video/2022/06/19/120734-724673207_large.jpg"
+      },
+      {
+        "id": "pixabay-11016",
+        "link": "https://cdn.pixabay.com/video/2017/07/29/11016-228113782_large.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-11016/",
+        "vertical": false,
+        "tags": "fire, blue, plate, flame, energy, gas, power, fuel, warmly, hot, burner, danger, oven, light, cooking, kitchen, background, burn, a circle, propane, cook, flammable, beautiful wallpaper, glow, methane, safety, industry, food, flaming, house, metal, combustion",
+        "thumb": "https://cdn.pixabay.com/video/2017/07/29/11016-228113782_large.jpg"
+      },
+      {
+        "id": "pixabay-17176",
+        "link": "https://cdn.pixabay.com/video/2018/07/08/17176-278954641_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-17176/",
+        "vertical": false,
+        "tags": "fire, fireplace, oven, hot, bonfire, flames, burning, wood, heat, embers, glow, logs, warmth, flicker, orange, yellow, red, contrast, intense, energy",
+        "thumb": "https://cdn.pixabay.com/video/2018/07/08/17176-278954641_large.jpg"
+      },
+      {
+        "id": "pixabay-58142",
+        "link": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-58142/",
+        "vertical": false,
+        "tags": "hand, pink, flowers, nature, garden, gentle, touch, field, blossoms, spring, floral, delicate, beauty, petals, bloom, outdoors, tranquility, zinnia, pastel, soft",
+        "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.jpg"
+      },
+      {
+        "id": "pixabay-73847",
+        "link": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_small.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-73847/",
+        "vertical": false,
+        "tags": "sand, hand, beach, desert, sea, grainy, texture, close-up, nature, relaxation, calm, soft, movement, flowing, sunlight, outdoors, minimal, natural, tranquil, gesture",
+        "thumb": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_small.jpg"
+      },
+      {
+        "id": "pixabay-245490",
+        "link": "https://cdn.pixabay.com/video/2024/12/07/245490_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-245490/",
+        "vertical": false,
+        "tags": "cookie, Christmas cookie, dough, cookie dough, baking, biscuit, Mailänderli, butter cookie, homemade, raw dough, baking tray, close-up, food, dessert, pastry, confectionery, golden, orange, preparation, traditional",
+        "thumb": "https://cdn.pixabay.com/video/2024/12/07/245490_small.jpg"
+      },
+      {
+        "id": "pixabay-17177",
+        "link": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_large.mp4",
+        "dur": 51,
+        "url": "https://pixabay.com/videos/id-17177/",
+        "vertical": false,
+        "tags": "pizza oven, pizza, wood-fired, flame, fire, firewood, ember, baking, cooking, dough, pizza peel, oven, restaurant, kitchen, food, artisan, traditional, heat, close-up, orange",
+        "thumb": "https://cdn.pixabay.com/video/2018/07/08/17177-278954650_large.jpg"
+      },
+      {
+        "id": "pixabay-245639",
+        "link": "https://cdn.pixabay.com/video/2024/12/08/245639_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-245639/",
+        "vertical": false,
+        "tags": "anise, anise-cookie, springerle, cookie, biscuit, Christmas, Christmas-baking, baking, pastry, dough, embossed, cookie-stamp, round, golden-brown, traditional, German, confectionery, homemade, food, close-up",
+        "thumb": "https://cdn.pixabay.com/video/2024/12/08/245639_small.jpg"
+      },
+      {
+        "id": "pixabay-176",
+        "link": "https://cdn.pixabay.com/video/2015/08/09/176-135788455_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-176/",
+        "vertical": false,
+        "tags": "pizza, cheese, seasoning, salt, hand, sprinkling, topping, crust, slice, baking, food, restaurant, pub, Italian, savory, melted, hot, serving, round, dinner",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/09/176-135788455_large.jpg"
+      },
+      {
+        "id": "pixabay-66",
+        "link": "https://cdn.pixabay.com/video/2015/08/08/66-135732262_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-66/",
+        "vertical": false,
+        "tags": "cookie, chocolate-chip, oven, baking, dough, baking-tray, heat, homemade, dessert, pastry, golden-brown, cooking, baked-good, close-up, food, rising, melting, kitchen, warm, freshly-baked",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/08/66-135732262_large.jpg"
+      },
+      {
+        "id": "pixabay-10822",
+        "link": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-10822/",
+        "vertical": false,
+        "tags": "keyboard, typing, writing, laptop, technology, computer, work, office, internet, hand, communication, workspace, working, business, pc, web, notebook, connection, desktop, fingers",
+        "thumb": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.jpg"
+      },
+      {
+        "id": "pixabay-1765",
+        "link": "https://cdn.pixabay.com/video/2015/12/27/1765-150302522_medium.mp4",
+        "dur": 54,
+        "url": "https://pixabay.com/videos/id-1765/",
+        "vertical": false,
+        "tags": "chicken, whole chicken, raw, seasoning, marinate, roasting, oven, baking dish, potato, roast potato, salad, mixed greens, feta cheese, Greek cuisine, olive oil, herb, home cooking, recipe, food, food preparation, roasted chicken, kitchen, close-up, hand",
+        "thumb": "https://cdn.pixabay.com/video/2015/12/27/1765-150302522_medium.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "busy city street cafe": {
+    "t": 1798740581.8826315,
+    "hits": [
+      {
+        "id": "pixabay-3627",
+        "link": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-3627/",
+        "vertical": false,
+        "tags": "shoes, walking, feet, legs, crowd, people, city, urban, movement, footwear, street, busy, activity, fashion, sidewalk, shopping, outdoors, daylight, casual, stroll",
+        "thumb": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.jpg"
+      },
+      {
+        "id": "pixabay-21118",
+        "link": "https://cdn.pixabay.com/video/2019/02/01/21118-315137091_medium.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-21118/",
+        "vertical": false,
+        "tags": "Seoul, traffic, cars, city, lights, South Korea, night, street, urban, buildings, aerial, cityscape, road, movement, busy, metropolis, downtown, nightlife, illumination, modern",
+        "thumb": "https://cdn.pixabay.com/video/2019/02/01/21118-315137091_medium.jpg"
+      },
+      {
+        "id": "pixabay-21782",
+        "link": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
+        "dur": 44,
+        "url": "https://pixabay.com/videos/id-21782/",
+        "vertical": false,
+        "tags": "walking, busy, people, bicycle, street, crowd, shoes, pavement, movement, urban, city, commute, footsteps, sidewalk, activity, outdoors, lifestyle, travel, daily, motion",
+        "thumb": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.jpg"
+      },
+      {
+        "id": "pixabay-1643",
+        "link": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-1643/",
+        "vertical": false,
+        "tags": "India, street, market, busy, crowd, urban, city, alley, people, culture, road, men, women, bike, vendors, architecture, shop, evening, daily life",
+        "thumb": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.jpg"
+      },
+      {
+        "id": "pixabay-21985",
+        "link": "https://cdn.pixabay.com/video/2019/03/13/21985-323496013_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-21985/",
+        "vertical": false,
+        "tags": "seoul, city, streets, night, traffic, cars, transport, buildings, light, skyline, urban, timelapse, congestion, busy, road, evening, lights, cityscape, motion",
+        "thumb": "https://cdn.pixabay.com/video/2019/03/13/21985-323496013_large.jpg"
+      },
+      {
+        "id": "pixabay-180386",
+        "link": "https://cdn.pixabay.com/video/2023/09/13/180386-864121573_small.mp4",
+        "dur": 31,
+        "url": "https://pixabay.com/videos/id-180386/",
+        "vertical": false,
+        "tags": "intersection, traffic, cars, night, urban, cityscape, pedestrian, lights, movement, streets, osaka, japan, busy, aerial, crosswalk, roads, vehicles, metropolis, asia, city",
+        "thumb": "https://cdn.pixabay.com/video/2023/09/13/180386-864121573_small.jpg"
+      },
+      {
+        "id": "pixabay-21115",
+        "link": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_medium.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-21115/",
+        "vertical": false,
+        "tags": "seoul, street, traffic, motion, blur, bus, urban, cityscape, busy, movement, transportation, vehicle, fast, commute, stripes, colorful, dynamic, road, action, modern",
+        "thumb": "https://cdn.pixabay.com/video/2019/02/01/21115-315137069_medium.jpg"
+      },
+      {
+        "id": "pixabay-3134",
+        "link": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+        "dur": 54,
+        "url": "https://pixabay.com/videos/id-3134/",
+        "vertical": false,
+        "tags": "city, night, lights, urban, cityscape, skyline, architecture, skyscraper, downtown, business, metropolitan, evening, dark, traffic, buildings, illuminated, nightlife, street, highrise, modern",
+        "thumb": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.jpg"
+      },
+      {
+        "id": "pixabay-1694",
+        "link": "https://cdn.pixabay.com/video/2015/12/18/1694-149530466_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-1694/",
+        "vertical": false,
+        "tags": "street, walking, crowd, people, urban, city, blurred, motion, life, travel, traffic, downtown, pedestrian, unrecognizable, bokeh, business, group, busy, blur, sidewalk",
+        "thumb": "https://cdn.pixabay.com/video/2015/12/18/1694-149530466_large.jpg"
+      },
+      {
+        "id": "pixabay-6457",
+        "link": "https://cdn.pixabay.com/video/2016/11/17/6457-192501919_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-6457/",
+        "vertical": false,
+        "tags": "traffic, city, street, night, car, light, bokeh, blur, out-of-focus, urban, road, taillight, headlight, red, orange, blue, motion, defocused, evening, abstract",
+        "thumb": "https://cdn.pixabay.com/video/2016/11/17/6457-192501919_large.jpg"
+      },
+      {
+        "id": "pixabay-3630",
+        "link": "https://cdn.pixabay.com/video/2016/06/27/3630-172488409_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-3630/",
+        "vertical": false,
+        "tags": "crosswalk, crowd, people, busy, city, street, pedestrians, urban, walking, traffic, cars, daytime, bustling, metropolitan, commute, intersection, rush-hour, sidewalk, architecture, movement",
+        "thumb": "https://cdn.pixabay.com/video/2016/06/27/3630-172488409_large.jpg"
+      },
+      {
+        "id": "pixabay-24602",
+        "link": "https://cdn.pixabay.com/video/2019/06/23/24602-344986228_small.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-24602/",
+        "vertical": false,
+        "tags": "Seoul, night, street, Korea, tourism, neon, street-food, food-stall, vendor, people, busy, urban, city-life, lights, nightlife, crowd, shopping, dining, food-market, vibrant",
+        "thumb": "https://cdn.pixabay.com/video/2019/06/23/24602-344986228_small.jpg"
+      },
+      {
+        "id": "pixabay-27",
+        "link": "https://cdn.pixabay.com/video/2015/08/08/27-135712219_medium.mp4",
+        "dur": 35,
+        "url": "https://pixabay.com/videos/id-27/",
+        "vertical": false,
+        "tags": "Stockholm, river, street, busy, city, night, Sweden, lights, cars, traffic, nightlife, streets, dark, town, crowded, building, bridge, urban, architecture, skyline",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-6387",
+        "link": "https://cdn.pixabay.com/video/2016/11/15/6387-191695740_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-6387/",
+        "vertical": false,
+        "tags": "people, commerce, shopping, busy, mall, walking, large, crowd, bustling, modern, indoors, lifestyle, movement, public, social, urban, business, daytime, activity, individuals",
+        "thumb": "https://cdn.pixabay.com/video/2016/11/15/6387-191695740_large.jpg"
+      },
+      {
+        "id": "pixabay-167404",
+        "link": "https://cdn.pixabay.com/video/2023/06/15/167404-836755033_small.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-167404/",
+        "vertical": false,
+        "tags": "traffic, cars, vehicles, transportation, roads, urban, city, tokyo, japan, night, lights, movement, busy, metropolitan, congestion, cityscape, headlights, tail-lights, street, infrastructure",
+        "thumb": "https://cdn.pixabay.com/video/2023/06/15/167404-836755033_small.jpg"
+      },
+      {
+        "id": "pixabay-3606",
+        "link": "https://cdn.pixabay.com/video/2016/06/27/3606-172488317_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-3606/",
+        "vertical": false,
+        "tags": "crowd, blur, bokeh, urban, city, street, movement, pedestrians, shopping, commuting, bustle, outdoors, traffic, lifestyle, busy, overexposed, monochrome, abstract, public, daily",
+        "thumb": "https://cdn.pixabay.com/video/2016/06/27/3606-172488317_large.jpg"
+      },
+      {
+        "id": "pixabay-1042",
+        "link": "https://cdn.pixabay.com/video/2015/10/16/1042-142621369_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-1042/",
+        "vertical": false,
+        "tags": "traffic, car, highway, city, night, streetlight, bokeh, defocused, focus-pull, taillight, headlight, road, commute, rush-hour, urban, transportation, motion, elevated-view, skyscraper, lane",
+        "thumb": "https://cdn.pixabay.com/video/2015/10/16/1042-142621369_large.jpg"
+      },
+      {
+        "id": "pixabay-8698",
+        "link": "https://cdn.pixabay.com/video/2017/04/15/8698-213454544_large.mp4",
+        "dur": 39,
+        "url": "https://pixabay.com/videos/id-8698/",
+        "vertical": false,
+        "tags": "india, crossroads, traffic, busy, road, street, city, transportation, shiva, car, speed, highway, urban, travel, vehicle",
+        "thumb": "https://cdn.pixabay.com/video/2017/04/15/8698-213454544_large.jpg"
+      },
+      {
+        "id": "pixabay-1428",
+        "link": "https://cdn.pixabay.com/video/2015/11/28/1428-147170138_medium.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-1428/",
+        "vertical": false,
+        "tags": "rain, street, wet pavement, puddle, pedestrian, foot, walking, splash, rainwater, runoff, curb, sidewalk, urban, doorway, downpour, water, low-angle, close-up, teal, red",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-44860",
+        "link": "https://cdn.pixabay.com/video/2020/07/16/44860-440261070_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-44860/",
+        "vertical": false,
+        "tags": "market, shopping, busy, people, walking, street, urban, pedestrian, bags, daylight, leisure, outdoors, casual, city, commerce, movement, transportation, crowd, social, pavement",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/16/44860-440261070_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "customer buying food": {
+    "t": 1798740582.0245333,
+    "hits": [
+      {
+        "id": "pixabay-1735",
+        "link": "https://cdn.pixabay.com/video/2015/12/21/1735-149749903_medium.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-1735/",
+        "vertical": false,
+        "tags": "supermarket, shopping-cart, market, crowd, retail, buyer, checkout, consumer, shelves, store, purchase, customer, busy, timelapse, commerce, aisle, merchandise, buying, transaction, mall",
+        "thumb": "https://cdn.pixabay.com/video/2015/12/21/1735-149749903_medium.jpg"
+      },
+      {
+        "id": "pixabay-147",
+        "link": "https://cdn.pixabay.com/video/2015/08/08/147-135737356_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-147/",
+        "vertical": false,
+        "tags": "tomatoes, red, vegetables, fruit, food, hand, grab, vegetable market, ripe, healthy, plants, bunch, buying, shopping",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/08/147-135737356_large.jpg"
+      },
+      {
+        "id": "pixabay-24114",
+        "link": "https://cdn.pixabay.com/video/2019/06/01/24114-340421422_small.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-24114/",
+        "vertical": false,
+        "tags": "shopping mall, atrium, escalator, shopper, retail store, department store, shopping, commerce, customer, crowd, architecture, interior, multi-level, balcony, glass railing, walkway, fashion, consumerism, modern, public space, movement, wide-angle",
+        "thumb": "https://cdn.pixabay.com/video/2019/06/01/24114-340421422_small.jpg"
+      },
+      {
+        "id": "pixabay-39888",
+        "link": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-39888/",
+        "vertical": false,
+        "tags": "bookstore, browsing, reading, literature, shopping, books, customers, shelves, book-buyers, market, book-fair, tables, booth, book-stands, paperbacks, hardcovers, people, authors, book-sale, buying",
+        "thumb": "https://cdn.pixabay.com/video/2020/05/23/39888-423345719_large.jpg"
+      },
+      {
+        "id": "pixabay-151",
+        "link": "https://cdn.pixabay.com/video/2015/08/08/151-135737478_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-151/",
+        "vertical": false,
+        "tags": "market, market stall, tomato, green bean, avocado, leafy green, herb, vegetable, fresh produce, vendor, customer, shopping, fresh, food, indoor, grocery, close-up, shallow depth of field, red, green",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/08/151-135737478_large.jpg"
+      },
+      {
+        "id": "pixabay-4730",
+        "link": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-4730/",
+        "vertical": false,
+        "tags": "indoor, market, vegetable, groceries, food, organic, lifestyle, store, retail, supermarket, shop, healthy, consumerism, customer, shopping, purchasing, natural, fresh, aisle, produce",
+        "thumb": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_large.jpg"
+      },
+      {
+        "id": "pixabay-18091",
+        "link": "https://cdn.pixabay.com/video/2018/09/05/18091-288458770_large.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-18091/",
+        "vertical": false,
+        "tags": "banana, fruit, market, market stall, produce, yellow, ripe, fresh, bunch, hand, arranging, display, close-up, food, grocery, cardboard box, retail, tropical fruit, shopping, stall",
+        "thumb": "https://cdn.pixabay.com/video/2018/09/05/18091-288458770_large.jpg"
+      },
+      {
+        "id": "pixabay-29886",
+        "link": "https://cdn.pixabay.com/video/2019/12/06/29886-378294346_large.mp4",
+        "dur": 24,
+        "url": "https://pixabay.com/videos/id-29886/",
+        "vertical": false,
+        "tags": "web, internet, real estate, laptop, digital, media, connected, tech, computer, information, communication, network, property, home, house, sale, searching, buying, listing, map",
+        "thumb": "https://cdn.pixabay.com/video/2019/12/06/29886-378294346_large.jpg"
+      },
+      {
+        "id": "pixabay-370570",
+        "link": "https://cdn.pixabay.com/video/2026/08/14/370570_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-370570/",
+        "vertical": false,
+        "tags": "headset, customer, support, communication, microphone, office, work, technology, professional, service, business, operator, help, face, focus, contact, call, talking, aid, advice",
+        "thumb": "https://cdn.pixabay.com/video/2026/08/14/370570_small.jpg"
+      },
+      {
+        "id": "pixabay-83865",
+        "link": "https://cdn.pixabay.com/video/2021/08/04/83865-584870625_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-83865/",
+        "vertical": false,
+        "tags": "woman, smile, smiling, portrait, fashion, boutique, clothing store, blue blouse, hand gesture, shopping, retail, customer, indoor, lifestyle, cheerful, black hair, long hair, looking at camera, standing, blurred background",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/04/83865-584870625_large.jpg"
+      },
+      {
+        "id": "pixabay-16685",
+        "link": "https://cdn.pixabay.com/video/2018/06/09/16685-274413239_small.mp4",
+        "dur": 28,
+        "url": "https://pixabay.com/videos/id-16685/",
+        "vertical": false,
+        "tags": "field, cornfield, agriculture, cereals, nature, summer, harvest, barley, spike, food, scenic, clouds, landscape, rural, countryside, wheat, grains, farming, outdoors, sky",
+        "thumb": "https://cdn.pixabay.com/video/2018/06/09/16685-274413239_small.jpg"
+      },
+      {
+        "id": "pixabay-1019",
+        "link": "https://cdn.pixabay.com/video/2015/10/16/1019-142621240_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-1019/",
+        "vertical": false,
+        "tags": "fruit, salad, bowl, kiwi, strawberry, orange, banana, peach, apple, food, healthy, fresh, juicy, nutrition, organic, breakfast, dessert, tropical, citrus, sweet",
+        "thumb": "https://cdn.pixabay.com/video/2015/10/16/1019-142621240_large.jpg"
+      },
+      {
+        "id": "pixabay-275052",
+        "link": "https://cdn.pixabay.com/video/2025/04/27/275052_small.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-275052/",
+        "vertical": false,
+        "tags": "strawberry, sugar, macro, cut, sweet, delicious, food, nutritious, vitamins, fresh, juicy, red, fruit, healthy, natural, close-up, texture, dessert, snack, wood",
+        "thumb": "https://cdn.pixabay.com/video/2025/04/27/275052_small.jpg"
+      },
+      {
+        "id": "pixabay-154829",
+        "link": "https://cdn.pixabay.com/video/2023/03/15/154829-808562563_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-154829/",
+        "vertical": false,
+        "tags": "woman, phone, games, business, casual, cheerful, customer, female, happy, professional, retail, sale, service, shop, store, transport, transportation, young, asian",
+        "thumb": "https://cdn.pixabay.com/video/2023/03/15/154829-808562563_small.jpg"
+      },
+      {
+        "id": "pixabay-2339",
+        "link": "https://cdn.pixabay.com/video/2016/02/29/2339-157269920_large.mp4",
+        "dur": 35,
+        "url": "https://pixabay.com/videos/id-2339/",
+        "vertical": false,
+        "tags": "lunch, meal, people, tea, couple, table, restaurant, diner, service, food, salad, bread, cafeteria, tea-cup, plate, dining, eating, interaction, relaxation, conversation",
+        "thumb": "https://cdn.pixabay.com/video/2016/02/29/2339-157269920_large.jpg"
+      },
+      {
+        "id": "pixabay-11610",
+        "link": "https://cdn.pixabay.com/video/2017/08/29/11610-231571879_large.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-11610/",
+        "vertical": false,
+        "tags": "slice, chinese, cabbage, food, cuisine, vegetable, healthy, meal, asian, dish, cooking, knife, preparation, kitchen, cutting, fresh, ingredient, raw, greens, natural",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/29/11610-231571879_large.jpg"
+      },
+      {
+        "id": "pixabay-45358",
+        "link": "https://cdn.pixabay.com/video/2020/07/23/45358-443057031_large.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-45358/",
+        "vertical": false,
+        "tags": "coffee, beans, caffeine, coffee-shop, aroma, pleasure, roasted, scent, luxury, slow-motion, coffee-enjoyment, drink, motion, beverage, rich, brown, food, texture, relaxation, gourmet",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/23/45358-443057031_large.jpg"
+      },
+      {
+        "id": "pixabay-240531",
+        "link": "https://cdn.pixabay.com/video/2024/11/09/240531_small.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-240531/",
+        "vertical": false,
+        "tags": "bacon, pork belly, frying pan, cooking, frying, sizzling, close-up, raw meat, fat, grease, heat, breakfast, food, kitchen, strip, time-lapse, pink, white, protein, skillet",
+        "thumb": "https://cdn.pixabay.com/video/2024/11/09/240531_small.jpg"
+      },
+      {
+        "id": "pixabay-11620",
+        "link": "https://cdn.pixabay.com/video/2017/08/29/11620-231571928_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-11620/",
+        "vertical": false,
+        "tags": "pork, roast, roasted-meat, slice, barbecue, grilled, glaze, crust, meat, food, cuisine, plated, dinner, savory, close-up, black-plate, purple-flower, rosemary, garnish, gourmet",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/29/11620-231571928_large.jpg"
+      },
+      {
+        "id": "pixabay-200157",
+        "link": "https://cdn.pixabay.com/video/2024/02/11/200157-912127896_large.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-200157/",
+        "vertical": false,
+        "tags": "cook, meal, food, carbohydrates, raw, nourishment, dough, flour, baked goods, pasta, pasta machine",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/11/200157-912127896_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "programmer typing laptop": {
+    "t": 1798740582.1670673,
+    "hits": [
+      {
+        "id": "pixabay-136268",
+        "link": "https://cdn.pixabay.com/video/2022/10/24/136268-764387688_small.mp4",
+        "dur": 5,
+        "url": "https://pixabay.com/videos/id-136268/",
+        "vertical": false,
+        "tags": "office, computer, work, desk, technology, programmer, software, developer, monitor, programming, keyboard, workspace, contemporary, internet, engineer, business, job, laptop, coding, typing",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/24/136268-764387688_small.jpg"
+      },
+      {
+        "id": "pixabay-6378",
+        "link": "https://cdn.pixabay.com/video/2016/11/15/6378-191636243_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-6378/",
+        "vertical": false,
+        "tags": "notebook, keyboard, typing, writing, hand, fingers, computer, internet, laptop, professional, office, job, technology, home, education, device, blogging, programmer, programming, digital",
+        "thumb": "https://cdn.pixabay.com/video/2016/11/15/6378-191636243_large.jpg"
+      },
+      {
+        "id": "pixabay-215189",
+        "link": "https://cdn.pixabay.com/video/2024/06/03/215189_small.mp4",
+        "dur": 51,
+        "url": "https://pixabay.com/videos/id-215189/",
+        "vertical": false,
+        "tags": "computer, laptop, programmer, software developer, man, eyeglasses, typing, coding, work, concentration, thinking, coffee, coffee cup, desk, home office, book, monitor, technology, break, plaid shirt, fatigue",
+        "thumb": "https://cdn.pixabay.com/video/2024/06/03/215189_small.jpg"
+      },
+      {
+        "id": "pixabay-3160",
+        "link": "https://cdn.pixabay.com/video/2016/05/12/3160-166338886_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-3160/",
+        "vertical": false,
+        "tags": "laptop, keyboard, typing, hand, finger, computer, work, technology, office, close-up, writing, input, digital, device, portable-computer, usb-port, card-reader, side-view, indoors, computer-work",
+        "thumb": "https://cdn.pixabay.com/video/2016/05/12/3160-166338886_large.jpg"
+      },
+      {
+        "id": "pixabay-117",
+        "link": "https://cdn.pixabay.com/video/2015/08/08/117-135736418_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-117/",
+        "vertical": false,
+        "tags": "laptop, typing, hand, keyboard, computer, workspace, home office, work, technology, programming, wooden desk, computer mouse, cable, electronics, close-up, top view, blurred, finger, device, productivity, remote work",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/08/117-135736418_large.jpg"
+      },
+      {
+        "id": "pixabay-83152",
+        "link": "https://cdn.pixabay.com/video/2021/07/29/83152-581045395_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-83152/",
+        "vertical": false,
+        "tags": "programming, code, typing, laptop, keyboard, hand, programmer, software development, web development, office, workspace, technology, computer, screen, close-up, digital, work, desk, business, coding, telephone, computer work",
+        "thumb": "https://cdn.pixabay.com/video/2021/07/29/83152-581045395_large.jpg"
+      },
+      {
+        "id": "pixabay-10822",
+        "link": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-10822/",
+        "vertical": false,
+        "tags": "keyboard, typing, writing, laptop, technology, computer, work, office, internet, hand, communication, workspace, working, business, pc, web, notebook, connection, desktop, fingers",
+        "thumb": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.jpg"
+      },
+      {
+        "id": "pixabay-3188",
+        "link": "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-3188/",
+        "vertical": false,
+        "tags": "typing, white keyboard, office, technology, computer, work, internet, hands, fingers, business, digital communication, fast, key typing, message, text input, electronic, office work, typing speed, modern office, computer input",
+        "thumb": "https://cdn.pixabay.com/video/2016/05/12/3188-166339073_large.jpg"
+      },
+      {
+        "id": "pixabay-3174",
+        "link": "https://cdn.pixabay.com/video/2016/05/12/3174-166338976_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-3174/",
+        "vertical": false,
+        "tags": "computer keyboard, typing, hand, finger, woman, manicure, black nail polish, ring, white, computer, technology, office, business, work, data entry, communication, internet, close-up, keyboard key, desk",
+        "thumb": "https://cdn.pixabay.com/video/2016/05/12/3174-166338976_large.jpg"
+      },
+      {
+        "id": "pixabay-232538",
+        "link": "https://cdn.pixabay.com/video/2024/09/21/232538_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-232538/",
+        "vertical": false,
+        "tags": "typing, hand, keyboard, computer, technology, work, office, writing, digital, hardware, electronics, close-up, white, manicure, fingernail, ring, productivity, data-entry, desk, finger, keyboard-typing",
+        "thumb": "https://cdn.pixabay.com/video/2024/09/21/232538_large.jpg"
+      },
+      {
+        "id": "pixabay-43559",
+        "link": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_large.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-43559/",
+        "vertical": false,
+        "tags": "laptop, keyboard, typing, hand, computer, technology, work, office, internet, writing, data-entry, close-up, notebook computer, silver, black, screen, input, productivity, digital, key press",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/01/43559-436237492_large.jpg"
+      },
+      {
+        "id": "pixabay-1046",
+        "link": "https://cdn.pixabay.com/video/2015/10/16/1046-142621379_large.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-1046/",
+        "vertical": false,
+        "tags": "keyboard, hands, typing, computer, mouse, writing, notes, workspace, office, technology, desk, study, coffee, work, design, business, project, notebook, focus, productivity",
+        "thumb": "https://cdn.pixabay.com/video/2015/10/16/1046-142621379_large.jpg"
+      },
+      {
+        "id": "pixabay-1058",
+        "link": "https://cdn.pixabay.com/video/2015/10/16/1058-142621439_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-1058/",
+        "vertical": false,
+        "tags": "woman, laptop, typing, keyboard, hand, computer, screen, desk, office, work, business, technology, internet, communication, digital, writing, close-up, black-and-white, monochrome, indoors, female, technology device",
+        "thumb": "https://cdn.pixabay.com/video/2015/10/16/1058-142621439_large.jpg"
+      },
+      {
+        "id": "pixabay-203260",
+        "link": "https://cdn.pixabay.com/video/2024/03/06/203260-920602949_small.mp4",
+        "dur": 5,
+        "url": "https://pixabay.com/videos/id-203260/",
+        "vertical": false,
+        "tags": "woman, computer, laptop, typing, work, desk, business, marketing, communication, texting, cup, espresso, coffee, professional, internet, writing, technology, productivity, casual, focus",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/06/203260-920602949_small.jpg"
+      },
+      {
+        "id": "pixabay-27092",
+        "link": "https://cdn.pixabay.com/video/2019/09/20/27092-361827484_large.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-27092/",
+        "vertical": false,
+        "tags": "office, woman, computer, work, business, laptop, professional, female, company, project, workspace, colleagues, document, typing, desk, window, daytime, technology, indoor, meeting",
+        "thumb": "https://cdn.pixabay.com/video/2019/09/20/27092-361827484_large.jpg"
+      },
+      {
+        "id": "pixabay-148596",
+        "link": "https://cdn.pixabay.com/video/2023/01/30/148596-794221551_large.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-148596/",
+        "vertical": false,
+        "tags": "investment, money, wealth, laptop, graph, profit, growth, finance, business, analysis, documents, office, statistics, data, technology, charts, typing, hands, work, desktop",
+        "thumb": "https://cdn.pixabay.com/video/2023/01/30/148596-794221551_large.jpg"
+      },
+      {
+        "id": "pixabay-92480",
+        "link": "https://cdn.pixabay.com/video/2021/10/18/92480-637690589_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-92480/",
+        "vertical": false,
+        "tags": "laptop, work, internet, business, occupation, sitting, social-media, typing, home, freelancer, entrepreneur, computer, workplace, working, technology, table, person, online, office, interior",
+        "thumb": "https://cdn.pixabay.com/video/2021/10/18/92480-637690589_large.jpg"
+      },
+      {
+        "id": "pixabay-215751",
+        "link": "https://cdn.pixabay.com/video/2024/06/07/215751_medium.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-215751/",
+        "vertical": false,
+        "tags": "man, office, business, work, late night, laptop, computer, tired, professional, desk, keyboard, typing, papers, lamp, concentration, paperwork, formal attire, office lighting, cup, focus",
+        "thumb": "https://cdn.pixabay.com/video/2024/06/07/215751_medium.jpg"
+      },
+      {
+        "id": "pixabay-107425",
+        "link": "https://cdn.pixabay.com/video/2022/02/11/107425-678258632_large.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-107425/",
+        "vertical": false,
+        "tags": "business, office, laptop, communication, woman, computer, work, businesswoman, female, technology, young, worker, sitting, internet, girl, working, workplace, typing, online, table",
+        "thumb": "https://cdn.pixabay.com/video/2022/02/11/107425-678258632_large.jpg"
+      },
+      {
+        "id": "pixabay-3145",
+        "link": "https://cdn.pixabay.com/video/2016/05/12/3145-166335957_large.mp4",
+        "dur": 43,
+        "url": "https://pixabay.com/videos/id-3145/",
+        "vertical": false,
+        "tags": "laptop, keyboard, typing, writing, notebook, developer, user, using, study, work, top view, working, computer, technology, communication, desk, office, workspace, hands, mouse",
+        "thumb": "https://cdn.pixabay.com/video/2016/05/12/3145-166335957_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "coffee on desk": {
+    "t": 1798740582.3175344,
+    "hits": [
+      {
+        "id": "pixabay-1046",
+        "link": "https://cdn.pixabay.com/video/2015/10/16/1046-142621379_large.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-1046/",
+        "vertical": false,
+        "tags": "keyboard, hands, typing, computer, mouse, writing, notes, workspace, office, technology, desk, study, coffee, work, design, business, project, notebook, focus, productivity",
+        "thumb": "https://cdn.pixabay.com/video/2015/10/16/1046-142621379_large.jpg"
+      },
+      {
+        "id": "pixabay-133319",
+        "link": "https://cdn.pixabay.com/video/2022/10/03/133319-756469375_small.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-133319/",
+        "vertical": false,
+        "tags": "coffee, coffee mug, office, desk",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/03/133319-756469375_small.jpg"
+      },
+      {
+        "id": "pixabay-46989",
+        "link": "https://cdn.pixabay.com/video/2020/08/12/46989-449623829_small.mp4",
+        "dur": 35,
+        "url": "https://pixabay.com/videos/id-46989/",
+        "vertical": false,
+        "tags": "coffee, hot-drink, coffee-cup, enjoyment, beverage, coffee-enjoyment, caffeine, motivation, coffee-break, espresso, drink, machine, coffee-machine, brewing, aromatic, cafe, liquid, steaming, refreshment, kitchen-appliance",
+        "thumb": "https://cdn.pixabay.com/video/2020/08/12/46989-449623829_small.jpg"
+      },
+      {
+        "id": "pixabay-142370",
+        "link": "https://cdn.pixabay.com/video/2022/12/10/142370-779996457_large.mp4",
+        "dur": 33,
+        "url": "https://pixabay.com/videos/id-142370/",
+        "vertical": false,
+        "tags": "coffee, beverage, mug, cup, laptop, computer, keyboard, desk, wood, workspace, work, caffeine, black-coffee, hot-drink, close-up, still-life, technology, productivity, liquid, gray, wooden-desk",
+        "thumb": "https://cdn.pixabay.com/video/2022/12/10/142370-779996457_large.jpg"
+      },
+      {
+        "id": "pixabay-209424",
+        "link": "https://cdn.pixabay.com/video/2024/04/25/209424_small.mp4",
+        "dur": 36,
+        "url": "https://pixabay.com/videos/id-209424/",
+        "vertical": false,
+        "tags": "pour-over coffee, coffee, coffee brewing, gooseneck kettle, coffee dripper, paper filter, glass carafe, ground coffee, hot water, manual brewing, barista, caffeine, kitchen, countertop, slow pour, specialty coffee, coffee preparation, filter coffee, indoor, minimalism",
+        "thumb": "https://cdn.pixabay.com/video/2024/04/25/209424_small.jpg"
+      },
+      {
+        "id": "pixabay-215189",
+        "link": "https://cdn.pixabay.com/video/2024/06/03/215189_small.mp4",
+        "dur": 51,
+        "url": "https://pixabay.com/videos/id-215189/",
+        "vertical": false,
+        "tags": "computer, laptop, programmer, software developer, man, eyeglasses, typing, coding, work, concentration, thinking, coffee, coffee cup, desk, home office, book, monitor, technology, break, plaid shirt, fatigue",
+        "thumb": "https://cdn.pixabay.com/video/2024/06/03/215189_small.jpg"
+      },
+      {
+        "id": "pixabay-203260",
+        "link": "https://cdn.pixabay.com/video/2024/03/06/203260-920602949_small.mp4",
+        "dur": 5,
+        "url": "https://pixabay.com/videos/id-203260/",
+        "vertical": false,
+        "tags": "woman, computer, laptop, typing, work, desk, business, marketing, communication, texting, cup, espresso, coffee, professional, internet, writing, technology, productivity, casual, focus",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/06/203260-920602949_small.jpg"
+      },
+      {
+        "id": "pixabay-45358",
+        "link": "https://cdn.pixabay.com/video/2020/07/23/45358-443057031_large.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-45358/",
+        "vertical": false,
+        "tags": "coffee, beans, caffeine, coffee-shop, aroma, pleasure, roasted, scent, luxury, slow-motion, coffee-enjoyment, drink, motion, beverage, rich, brown, food, texture, relaxation, gourmet",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/23/45358-443057031_large.jpg"
+      },
+      {
+        "id": "pixabay-197",
+        "link": "https://cdn.pixabay.com/video/2015/08/10/197-135846412_large.mp4",
+        "dur": 36,
+        "url": "https://pixabay.com/videos/id-197/",
+        "vertical": false,
+        "tags": "notebook, laptop, typing, writing, home office, office, electronic device, hands, work, business, apple, macbook, smartphone, coffee cup, desk, technology, workspace, productivity, screen, modern",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/10/197-135846412_large.jpg"
+      },
+      {
+        "id": "pixabay-233024",
+        "link": "https://cdn.pixabay.com/video/2024/09/24/233024_medium.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-233024/",
+        "vertical": false,
+        "tags": "apple pie, pie, dessert, fruit pie, coffee, coffee cup, serving, slice, pastry, apple, cinnamon, walnut, autumn, homemade, baking, food, overhead, table, plate, knife",
+        "thumb": "https://cdn.pixabay.com/video/2024/09/24/233024_medium.jpg"
+      },
+      {
+        "id": "pixabay-38057",
+        "link": "https://cdn.pixabay.com/video/2020/05/04/38057-415354768_small.mp4",
+        "dur": 34,
+        "url": "https://pixabay.com/videos/id-38057/",
+        "vertical": false,
+        "tags": "coffee, laptop, work, home, office, computer, technology, desk, keyboard, cup, caffeine, beverage, morning, espresso, cappuccino, wake-up, drink, breakfast, wooden-table, ceramic-mug",
+        "thumb": "https://cdn.pixabay.com/video/2020/05/04/38057-415354768_small.jpg"
+      },
+      {
+        "id": "pixabay-4948",
+        "link": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-4948/",
+        "vertical": false,
+        "tags": "coffee, coffee-bean, roasted, pile, mound, close-up, macro, brown, dark, glossy, food, beverage, caffeine, ingredient, seed, texture, aroma, still-life, tabletop, heap",
+        "thumb": "https://cdn.pixabay.com/video/2016/09/05/4948-181538478_large.jpg"
+      },
+      {
+        "id": "pixabay-1028",
+        "link": "https://cdn.pixabay.com/video/2015/10/16/1028-142624363_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-1028/",
+        "vertical": false,
+        "tags": "woman, student, laptop, typing, study, homework, education, learning, home, interior, table, armchair, electric fan, concentration, computer, window, daylight, work, remote work, vintage, green, sitting",
+        "thumb": "https://cdn.pixabay.com/video/2015/10/16/1028-142624363_large.jpg"
+      },
+      {
+        "id": "pixabay-209419",
+        "link": "https://cdn.pixabay.com/video/2024/04/25/209419_small.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-209419/",
+        "vertical": false,
+        "tags": "pour-over coffee, coffee, coffee brewing, ground coffee, hot water, paper filter, coffee filter, coffee dripper, manual brewing, drip coffee, water stream, coffee bloom, extraction, beverage, preparation, close-up, specialty coffee, brew, filter coffee, wooden background",
+        "thumb": "https://cdn.pixabay.com/video/2024/04/25/209419_small.jpg"
+      },
+      {
+        "id": "pixabay-54117",
+        "link": "https://cdn.pixabay.com/video/2020/11/02/54117-476532859_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-54117/",
+        "vertical": false,
+        "tags": "laptop, computer, keyboard, compact disc, disc drive, coffee break, handwriting, desk, office, technology, work, pen, marker, earbud, ejecting, close-up, top view, humor, stationery, computer accessory",
+        "thumb": "https://cdn.pixabay.com/video/2020/11/02/54117-476532859_small.jpg"
+      },
+      {
+        "id": "pixabay-232538",
+        "link": "https://cdn.pixabay.com/video/2024/09/21/232538_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-232538/",
+        "vertical": false,
+        "tags": "typing, hand, keyboard, computer, technology, work, office, writing, digital, hardware, electronics, close-up, white, manicure, fingernail, ring, productivity, data-entry, desk, finger, keyboard-typing",
+        "thumb": "https://cdn.pixabay.com/video/2024/09/21/232538_large.jpg"
+      },
+      {
+        "id": "pixabay-209420",
+        "link": "https://cdn.pixabay.com/video/2024/04/25/209420_small.mp4",
+        "dur": 25,
+        "url": "https://pixabay.com/videos/id-209420/",
+        "vertical": false,
+        "tags": "coffee, ground coffee, coffee bean, pour-over, coffee dripper, paper filter, coffee brewing, hand, barista, manual brewing, coffee maker, caffeine, beverage, coffee preparation, kitchen, wooden table, specialty coffee, close-up, brew, filter coffee",
+        "thumb": "https://cdn.pixabay.com/video/2024/04/25/209420_small.jpg"
+      },
+      {
+        "id": "pixabay-4952",
+        "link": "https://cdn.pixabay.com/video/2016/09/05/4952-181538531_large.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-4952/",
+        "vertical": false,
+        "tags": "writing, notebook, pen, girl, hands, diary, journal, bear, soft-toy, striped-shirt, red-nail-polish, orange-pen, paper, creative, desk, notes, study, personal, expression, child",
+        "thumb": "https://cdn.pixabay.com/video/2016/09/05/4952-181538531_large.jpg"
+      },
+      {
+        "id": "pixabay-27230",
+        "link": "https://cdn.pixabay.com/video/2019/09/25/27230-362518559_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-27230/",
+        "vertical": false,
+        "tags": "coffee, cup, morning, breakfast, reading, book, cafe, caffeine, espresso, table, relax, study, mug, drink, relaxing, open-book, warm, cozy, blanket, soft-light",
+        "thumb": "https://cdn.pixabay.com/video/2019/09/25/27230-362518559_large.jpg"
+      },
+      {
+        "id": "pixabay-177164",
+        "link": "https://cdn.pixabay.com/video/2023/08/22/177164-857004199_small.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-177164/",
+        "vertical": true,
+        "tags": "barista, man, coffee, cafe, coffee shop, coffee brewing, coffee grinder, glass carafe, coffee maker, manual brewing, specialty coffee, beverage, preparation, coffee equipment, counter, indoor, eyeglasses, concentration, casual clothing, work",
+        "thumb": "https://cdn.pixabay.com/video/2023/08/22/177164-857004199_small.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "Patagonia Argentina": {
+    "t": 1798740582.5075169,
+    "hits": [
+      {
+        "id": "pixabay-350500",
+        "link": "https://cdn.pixabay.com/video/2026/05/04/350500_small.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-350500/",
+        "vertical": false,
+        "tags": "patagonia, argentina, chile, beautiful, landscape, scenic, horizon, nature, mountains, andes, south-america, sunrise, clouds, sun, light, color, dawn, sky, vista, morning",
+        "thumb": "https://cdn.pixabay.com/video/2026/05/04/350500_small.jpg"
+      },
+      {
+        "id": "pixabay-19308",
+        "link": "https://cdn.pixabay.com/video/2018/11/12/19308-300877485_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-19308/",
+        "vertical": false,
+        "tags": "river, aerial-view, drone, wetland, island, sandbar, water, riverbank, leafless-tree, woodland, forest, landscape, nature, bird, blue-water, Patagonia, Argentina, river-bend, river-island, floodplain, scenic",
+        "thumb": "https://cdn.pixabay.com/video/2018/11/12/19308-300877485_large.jpg"
+      },
+      {
+        "id": "pixabay-252621",
+        "link": "https://cdn.pixabay.com/video/2025/01/14/252621_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-252621/",
+        "vertical": false,
+        "tags": "road, highway, lake, mountain, forest, landscape, aerial, drone, curve, car, travel, scenic, nature, shoreline, snowcapped, evergreen, yellow-flower, asphalt, winding-road, countryside, mountain-pass",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/14/252621_large.jpg"
+      },
+      {
+        "id": "pixabay-252622",
+        "link": "https://cdn.pixabay.com/video/2025/01/14/252622_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-252622/",
+        "vertical": false,
+        "tags": "aerial view, drone, Bariloche, Argentina, Patagonia, Nahuel Huapi, lake, lakeshore, city, mountain town, mountain, Andes, snowcapped, landscape, shoreline, waterfront, blue water, tourism, South America, urban area, sunny day",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/14/252622_large.jpg"
+      },
+      {
+        "id": "pixabay-284936",
+        "link": "https://cdn.pixabay.com/video/2025/06/10/284936_small.mp4",
+        "dur": 42,
+        "url": "https://pixabay.com/videos/id-284936/",
+        "vertical": false,
+        "tags": "Patagonia, Argentina, landscape, tulip, flower, tulip field, red, aerial view, town, San Martín de los Andes, Bariloche, Esquel, mountain, lake, forest, waterfront, pier, boat, tourism, travel",
+        "thumb": "https://cdn.pixabay.com/video/2025/06/10/284936_small.jpg"
+      },
+      {
+        "id": "pixabay-131375",
+        "link": "https://cdn.pixabay.com/video/2022/09/15/131375-750216820_small.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-131375/",
+        "vertical": false,
+        "tags": "architecture, tower, city, building, cordoba, argentina, drone",
+        "thumb": "https://cdn.pixabay.com/video/2022/09/15/131375-750216820_small.jpg"
+      },
+      {
+        "id": "pixabay-206883",
+        "link": "https://cdn.pixabay.com/video/2024/04/04/206883_medium.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-206883/",
+        "vertical": false,
+        "tags": "country road, scenic road, argentine countryside, drone aerial view, dawn landscape, rural argentina, sunrise over fields, tranquil morning, dawn, serene, nature, landscape, Lincoln, Argentina, Buenos Aires Province",
+        "thumb": "https://cdn.pixabay.com/video/2024/04/04/206883_medium.jpg"
+      },
+      {
+        "id": "pixabay-369259",
+        "link": "https://cdn.pixabay.com/video/2026/08/07/369259_small.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-369259/",
+        "vertical": false,
+        "tags": "fly, fishing, patagonia, chile, river, landscape, scenic, sunset, angle, sport, nature, beautiful, morning, bank, golden, fish, remote, adventure, travel",
+        "thumb": "https://cdn.pixabay.com/video/2026/08/07/369259_small.jpg"
+      },
+      {
+        "id": "pixabay-19309",
+        "link": "https://cdn.pixabay.com/video/2018/11/12/19309-300877493_large.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-19309/",
+        "vertical": false,
+        "tags": "Puerto Madero, Buenos Aires, Argentina, South America, cityscape, skyline, sunset, twilight, aerial view, drone, bridge, Puente de la Mujer, waterfront, waterway, reflection, architecture, skyscraper, promenade, pedestrian, calm water, city",
+        "thumb": "https://cdn.pixabay.com/video/2018/11/12/19309-300877493_large.jpg"
+      },
+      {
+        "id": "pixabay-260552",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260552_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-260552/",
+        "vertical": true,
+        "tags": "waterfall, brazil, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, cataratas, iguaçu, wild, nature",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260552_small.jpg"
+      },
+      {
+        "id": "pixabay-260535",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260535_tiny.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-260535/",
+        "vertical": false,
+        "tags": "waterfall, brazil, nature, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, wild",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260535_tiny.jpg"
+      },
+      {
+        "id": "pixabay-260550",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260550_small.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-260550/",
+        "vertical": false,
+        "tags": "waterfall, Iguazu, nature, river, Argentina, Brazil, landscape, cataracts, water, rainbow, mists, breathtaking, natural, travel, adventure, greenery, outdoors, scenic, wild, majestic",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260550_small.jpg"
+      },
+      {
+        "id": "pixabay-260545",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260545_small.mp4",
+        "dur": 5,
+        "url": "https://pixabay.com/videos/id-260545/",
+        "vertical": false,
+        "tags": "waterfall, brazil, water, nature, iguazu, river, argentina, landscape, cataracts, bridge, paraná, flow, spray, cataratas, iguaçu, impressive, wild, environment, rainbow, rocks",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260545_small.jpg"
+      },
+      {
+        "id": "pixabay-260549",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260549_small.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-260549/",
+        "vertical": false,
+        "tags": "waterfall, Brazil, nature, Iguazu, river, Argentina, landscape, cataracts, water, bridge, Paraná, flow, waterfalls, spray, Cataratas, Iguaçu, impressive, wild, environment, natural",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260549_small.jpg"
+      },
+      {
+        "id": "pixabay-260537",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260537_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-260537/",
+        "vertical": true,
+        "tags": "waterfall, brazil, nature, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, wild",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260537_large.jpg"
+      },
+      {
+        "id": "pixabay-260542",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260542_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-260542/",
+        "vertical": true,
+        "tags": "waterfall, brazil, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, nature, cataratas, impressively, wild",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260542_large.jpg"
+      },
+      {
+        "id": "pixabay-251704",
+        "link": "https://cdn.pixabay.com/video/2025/01/09/251704_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-251704/",
+        "vertical": false,
+        "tags": "sunflower, sunflower field, aerial view, drone footage, agriculture, crop, farmland, countryside, rural landscape, field, dirt road, intersection, green, Argentina, Lincoln, cultivation, farm, overhead, summer, rural road",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/09/251704_small.jpg"
+      },
+      {
+        "id": "pixabay-260540",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260540_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-260540/",
+        "vertical": false,
+        "tags": "waterfall, brazil, nature, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, wild",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260540_large.jpg"
+      },
+      {
+        "id": "pixabay-254928",
+        "link": "https://cdn.pixabay.com/video/2025/01/27/254928_small.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-254928/",
+        "vertical": false,
+        "tags": "ocean, beach, shoreline, sand dunes, off-road tracks, argentina, aerial view, coastal landscape, city skyline, urban contrast, horizon, drone footage",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/27/254928_small.jpg"
+      },
+      {
+        "id": "pixabay-9464",
+        "link": "https://cdn.pixabay.com/video/2017/05/31/9464-865412844_large.mp4",
+        "dur": 55,
+        "url": "https://pixabay.com/videos/id-9464/",
+        "vertical": false,
+        "tags": "beach, ocean, wave, surfer, surfing, coastline, aerial, drone, city, seascape, sunset, cloudy sky, sand, rock, coastal city, apartment building, waterfront, Argentina, Mar del Plata, Atlantic Ocean",
+        "thumb": "https://cdn.pixabay.com/video/2017/05/31/9464-865412844_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "Caminito La Boca": {
+    "t": 1798740582.6975944,
+    "hits": [
+      {
+        "id": "pixabay-226324",
+        "link": "https://cdn.pixabay.com/video/2024/08/14/226324_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-226324/",
+        "vertical": false,
+        "tags": "mountain, drone, aerial-view, Vietnam, Son-La, rice-paddy, rice-field, farmland, agriculture, forest, valley, village, rural, pond, water, landscape, countryside, green, mountain-range, scenic, Vietnam, Son La, Chieng Mung",
+        "thumb": "https://cdn.pixabay.com/video/2024/08/14/226324_large.jpg"
+      },
+      {
+        "id": "pixabay-187862",
+        "link": "https://cdn.pixabay.com/video/2023/11/04/187862-881332114_small.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-187862/",
+        "vertical": false,
+        "tags": "Portugal, Almada, Lisbon, Tagus River, Tagus estuary, Boca do Vento, panoramic elevator, cliff, coastline, sailboat, sailing, aerial view, drone footage, waterfront, cityscape, sunset, architecture, travel, shoreline, calm water",
+        "thumb": "https://cdn.pixabay.com/video/2023/11/04/187862-881332114_small.jpg"
+      },
+      {
+        "id": "pixabay-137389",
+        "link": "https://cdn.pixabay.com/video/2022/11/01/137389-766338374_small.mp4",
+        "dur": 31,
+        "url": "https://pixabay.com/videos/id-137389/",
+        "vertical": false,
+        "tags": "aerial view, drone footage, bay, coastline, coastal home, dock, boat, residential neighborhood, shoreline, Florida, Boca Ciega Bay, South Pasadena, Treasure Island, St. Petersburg, sunny, daylight, greenery, high-rise building, waterfront property, calm water, coastal landscape, aerial video",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/01/137389-766338374_small.jpg"
+      },
+      {
+        "id": "pixabay-43778",
+        "link": "https://cdn.pixabay.com/video/2020/07/03/43778-436252313_small.mp4",
+        "dur": 31,
+        "url": "https://pixabay.com/videos/id-43778/",
+        "vertical": false,
+        "tags": "sunset, ocean, sun-rays, waves, barrier, beach, coast, horizon, mountain, nature, sea, silhouette, sky, splash, tourism, travel, clouds, puerto-de-la-cruz, tenerife, twilight",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/03/43778-436252313_small.jpg"
+      },
+      {
+        "id": "pixabay-32858",
+        "link": "https://cdn.pixabay.com/video/2020/02/25/32858-394513919_large.mp4",
+        "dur": 24,
+        "url": "https://pixabay.com/videos/id-32858/",
+        "vertical": false,
+        "tags": "los angeles, traffic, homes, houses, south central, leimert park, cali, road, urban, city, la, cars, palm trees, drone, buildings, america, vehicle, street, sunshine, residential",
+        "thumb": "https://cdn.pixabay.com/video/2020/02/25/32858-394513919_large.jpg"
+      },
+      {
+        "id": "pixabay-32864",
+        "link": "https://cdn.pixabay.com/video/2020/02/25/32864-394513950_large.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-32864/",
+        "vertical": false,
+        "tags": "Los Angeles, California, residential neighborhood, street, road, traffic, car, vehicle, palm tree, house, aerial view, suburb, city, daylight, sunny, blue sky, moving traffic, sidewalk, urban landscape, distant hills",
+        "thumb": "https://cdn.pixabay.com/video/2020/02/25/32864-394513950_large.jpg"
+      },
+      {
+        "id": "pixabay-8132",
+        "link": "https://cdn.pixabay.com/video/2017/03/03/8132-207209040_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-8132/",
+        "vertical": false,
+        "tags": "Paris, France, boulevard, avenue, street, traffic, car, tree, tree-lined, city, La Défense, skyline, skyscraper, driving, urban, daylight, travel, architecture, road, perspective",
+        "thumb": "https://cdn.pixabay.com/video/2017/03/03/8132-207209040_large.jpg"
+      },
+      {
+        "id": "pixabay-47901",
+        "link": "https://cdn.pixabay.com/video/2020/08/23/47901-452154275_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-47901/",
+        "vertical": false,
+        "tags": "travel, road, car, landscape, bmw, sky view, calm, driving, journey, country road, rural, fields, aerial view, tranquil, motion, nature, outdoors, scenic, france, vehicle, Nouvelle-Aquitaine, Breuil-la-Réorte, France",
+        "thumb": "https://cdn.pixabay.com/video/2020/08/23/47901-452154275_large.jpg"
+      },
+      {
+        "id": "pixabay-39220",
+        "link": "https://cdn.pixabay.com/video/2020/05/16/39220-421020366_large.mp4",
+        "dur": 53,
+        "url": "https://pixabay.com/videos/id-39220/",
+        "vertical": false,
+        "tags": "cloud, ocean, sunlight, sunbeam, horizon, seascape, sea, reflection, shimmer, dramatic-sky, storm-cloud, ray, nature, coast, weather, La Palma, Canary-Islands, tranquility, open-water, light-beam",
+        "thumb": "https://cdn.pixabay.com/video/2020/05/16/39220-421020366_large.jpg"
+      },
+      {
+        "id": "pixabay-32847",
+        "link": "https://cdn.pixabay.com/video/2020/02/25/32847-394513863_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-32847/",
+        "vertical": false,
+        "tags": "los angeles, traffic, homes, houses, south central, leimert park, cali, road, urban, city, la, cars",
+        "thumb": "https://cdn.pixabay.com/video/2020/02/25/32847-394513863_large.jpg"
+      },
+      {
+        "id": "pixabay-282564",
+        "link": "https://cdn.pixabay.com/video/2025/05/29/282564_small.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-282564/",
+        "vertical": false,
+        "tags": "Paris, France, capital, city, aerial view, cityscape, Seine River, river, bridge, Louvre Museum, Tuileries Garden, Place de la Concorde, historic architecture, landmark, tourism, travel, urban landscape, boat, daylight, Europe",
+        "thumb": "https://cdn.pixabay.com/video/2025/05/29/282564_small.jpg"
+      },
+      {
+        "id": "pixabay-32859",
+        "link": "https://cdn.pixabay.com/video/2020/02/25/32859-394513925_large.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-32859/",
+        "vertical": false,
+        "tags": "los angeles, traffic, homes, houses, south central, leimert park, cali, road, urban, city, la, palm trees, drone, buildings, skyline, mountains, america, street, sunshine",
+        "thumb": "https://cdn.pixabay.com/video/2020/02/25/32859-394513925_large.jpg"
+      },
+      {
+        "id": "pixabay-32851",
+        "link": "https://cdn.pixabay.com/video/2020/02/25/32851-394513886_large.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-32851/",
+        "vertical": false,
+        "tags": "los angeles, traffic, homes, houses, south central, leimert park, cali, road, urban, city, la, cars, palm trees, drone, buildings, america, vehicle, street, sunshine, bus",
+        "thumb": "https://cdn.pixabay.com/video/2020/02/25/32851-394513886_large.jpg"
+      },
+      {
+        "id": "pixabay-216951",
+        "link": "https://cdn.pixabay.com/video/2024/06/16/216951_small.mp4",
+        "dur": 33,
+        "url": "https://pixabay.com/videos/id-216951/",
+        "vertical": false,
+        "tags": "historic-street, old-town, architecture, colonial-architecture, townhouse, wooden-balcony, street, paving-stone, pedestrian-street, forward-motion, travel, tourism, Tenerife, La-Laguna, Canary-Islands, Spain, sunlight, blue-sky, summer, building",
+        "thumb": "https://cdn.pixabay.com/video/2024/06/16/216951_small.jpg"
+      },
+      {
+        "id": "pixabay-175183",
+        "link": "https://cdn.pixabay.com/video/2023/08/08/175183-852857812_large.mp4",
+        "dur": 48,
+        "url": "https://pixabay.com/videos/id-175183/",
+        "vertical": false,
+        "tags": "coast, ocean, beach, cityscape, travel, architecture, sky, Puerto de la Cruz, Tenerife, Canary Islands, Spain, elevated view, bay, shoreline, black sand, breakwater, resort, hotel, wave, sunny",
+        "thumb": "https://cdn.pixabay.com/video/2023/08/08/175183-852857812_large.jpg"
+      },
+      {
+        "id": "pixabay-204664",
+        "link": "https://cdn.pixabay.com/video/2024/03/18/204664-925250924_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-204664/",
+        "vertical": false,
+        "tags": "island, ocean, sea, landscape, volcanic-landscape, volcanic-terrain, coastline, turquoise-water, bay, mountain, arid-land, cloud, panorama, viewpoint, travel, nature, La Graciosa, Lanzarote, Canary-Islands, Spain",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/18/204664-925250924_small.jpg"
+      },
+      {
+        "id": "pixabay-246167",
+        "link": "https://cdn.pixabay.com/video/2024/12/11/246167_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-246167/",
+        "vertical": false,
+        "tags": "beach, ocean, sea, coast, shore, cliffs, waves, tide, sunshine, summer, holiday, vacation, reef, nature, resort, la jolla",
+        "thumb": "https://cdn.pixabay.com/video/2024/12/11/246167_small.jpg"
+      },
+      {
+        "id": "pixabay-54180",
+        "link": "https://cdn.pixabay.com/video/2020/11/03/54180-476595224_large.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-54180/",
+        "vertical": false,
+        "tags": "sunrise, sea, beach, La Mata, Spain, Torrevieja, nature, water, sun, cloud, horizon, coast, wave, shoreline, aerial, seascape, dawn, reflection, tranquility, travel, freedom, sky",
+        "thumb": "https://cdn.pixabay.com/video/2020/11/03/54180-476595224_large.jpg"
+      },
+      {
+        "id": "pixabay-29342",
+        "link": "https://cdn.pixabay.com/video/2019/11/22/29342-375445325_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-29342/",
+        "vertical": false,
+        "tags": "observatory, telescope, astronomy, La Palma, Canary Islands, mountain, cloud, cloudscape, sky, twilight, dusk, nightfall, landscape, volcanic, science, research, high-altitude, observatory-dome, stargazing, evening",
+        "thumb": "https://cdn.pixabay.com/video/2019/11/22/29342-375445325_small.jpg"
+      },
+      {
+        "id": "pixabay-159014",
+        "link": "https://cdn.pixabay.com/video/2023/04/15/159014-818026276_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-159014/",
+        "vertical": false,
+        "tags": "La Guajira, Colombia, off-road, four-wheel-drive, SUV, convoy, vehicle, desert, arid, landscape, aerial, drone, dirt-road, driving, travel, expedition, tire-track, plain, wilderness, blue-sky",
+        "thumb": "https://cdn.pixabay.com/video/2023/04/15/159014-818026276_small.jpg"
+      }
+    ],
+    "v": 2
   }
 }
