@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "después: 863 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 860 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -143,7 +143,7 @@
       "aplica_el": "2026-11-05",
       "aplicada_el": "2026-11-05",
       "como": "automática (sin respuesta)",
-      "balance": "antes 273 vistas promedio (1 videos) → después 1991 (5 videos): mejoró"
+      "balance": "antes 273 vistas promedio (1 videos) → después 2397 (4 videos): mejoró"
     },
     {
       "tipo": "cambiar_serie_dia",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 863 (10 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 860 (10 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "después: 863 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 860 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "cambiar_horario",
@@ -936,7 +936,7 @@
       "aplica_el": "2026-12-21",
       "aplicada_el": "2026-12-21",
       "como": "automática (sin respuesta)",
-      "balance": "antes 909 vistas promedio (4 videos) → después 832 (6 videos): quedó igual"
+      "balance": "antes 1089 vistas promedio (3 videos) → después 762 (7 videos): empeoró"
     },
     {
       "tipo": "deshacer_cambio",
@@ -992,12 +992,14 @@
       "por_que": "«Plata y fútbol» rinde excelente con 1245 vistas promedio en sus 2 videos («El peor negocio de River» con 1250 y «Barcelona» con 1241), pero no genera comentarios ni compartidos. Aplicando hooks de debate futbolero podemos disparar la interacción.",
       "id": 57,
       "fecha": "2026-12-22",
-      "estado": "aplicada",
+      "estado": "deshecha",
       "enviada_el": "2026-12-22",
       "aplica_el": "2026-12-24",
       "aplicada_el": "2026-12-24",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1247 vistas promedio (2 videos) → después 275 (2 videos): empeoró"
+      "balance": "antes 1247 vistas promedio (2 videos) → después 275 (2 videos): empeoró",
+      "deshecha_el": "2026-12-31",
+      "por": "#65"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1118,9 +1120,11 @@
       "por_que": "El cambio #57 arruinó la serie: pasó de 1247 vistas promedio en 2 videos a apenas 275 vistas en los 2 videos posteriores (como Boca con 380 y Messi con 170). Conviene volver al formato anterior.",
       "id": 65,
       "fecha": "2026-12-29",
-      "estado": "enviada",
+      "estado": "aplicada",
       "enviada_el": "2026-12-29",
-      "aplica_el": "2026-12-31"
+      "aplica_el": "2026-12-31",
+      "aplicada_el": "2026-12-31",
+      "como": "automática (sin respuesta)"
     },
     {
       "tipo": "deshacer_cambio",
@@ -1145,7 +1149,9 @@
       "por_que": "Series de monotributo apenas promedia 164 vistas y 0 guardados. Aplicar una calculadora visual paso a paso de lo que te descuentan y cómo evitar multas subirá la retención y los guardados.",
       "id": 67,
       "fecha": "2026-12-30",
-      "estado": "pendiente"
+      "estado": "enviada",
+      "enviada_el": "2026-12-31",
+      "aplica_el": "2027-01-02"
     }
   ]
 }
