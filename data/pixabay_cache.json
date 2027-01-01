@@ -1,1492 +1,4 @@
 {
-  "ice cream cone": {
-    "t": 1798746050.1321137,
-    "hits": [
-      {
-        "id": "pixabay-47146",
-        "link": "https://cdn.pixabay.com/video/2020/08/14/47146-450995518_large.mp4",
-        "dur": 61,
-        "url": "https://pixabay.com/videos/id-47146/",
-        "vertical": false,
-        "tags": "macro, abstract, psychedelic, liquid, ink, swirl, pink, purple, movement, texture, pattern, ice cream, dessert, waffle cone, melting, food coloring, close-up, creative, fluid, golden, artistic",
-        "thumb": "https://cdn.pixabay.com/video/2020/08/14/47146-450995518_large.jpg"
-      },
-      {
-        "id": "pixabay-1409",
-        "link": "https://cdn.pixabay.com/video/2015/11/27/1409-147170113_medium.mp4",
-        "dur": 19,
-        "url": "https://pixabay.com/videos/id-1409/",
-        "vertical": false,
-        "tags": "mountaineering, ice climbing, ice climber, ice, Himalayas, clouds, mountain, ice pick, ice axe, adventure, climbing, extreme sports, cold, altitude, height, crampons, spurs, outdoor, winter, exploration",
-        "thumb": ""
-      },
-      {
-        "id": "pixabay-222120",
-        "link": "https://cdn.pixabay.com/video/2024/07/20/222120_small.mp4",
-        "dur": 17,
-        "url": "https://pixabay.com/videos/id-222120/",
-        "vertical": false,
-        "tags": "ice cream, ice cream bar, chocolate, chocolate coating, dessert, melting, hot pan, heat, bubble, sizzling, close-up, macro, food, sweet, topping, nut, brown, liquid, cooking, frozen dessert, texture, hot surface, chocolate bar, ice cream melting",
-        "thumb": "https://cdn.pixabay.com/video/2024/07/20/222120_small.jpg"
-      },
-      {
-        "id": "pixabay-21",
-        "link": "https://cdn.pixabay.com/video/2015/08/07/21-135711412_medium.mp4",
-        "dur": 45,
-        "url": "https://pixabay.com/videos/id-21/",
-        "vertical": false,
-        "tags": "ice, cold, winter, frozen, river, water, shore, lake, icy, icicles, ice-floes, sheets-of-ice, floating, freezing, sunset, beautiful, atmosphere, evening, outdoors, natural",
-        "thumb": ""
-      },
-      {
-        "id": "pixabay-7141",
-        "link": "https://cdn.pixabay.com/video/2017/01/07/7141-198606872_large.mp4",
-        "dur": 40,
-        "url": "https://pixabay.com/videos/id-7141/",
-        "vertical": false,
-        "tags": "soap bubble, freezing, winter, cold, icy, ice, frozen, frost, blue, wintery, crystals, nature, bubble, branch, delicate, transparent, sparkle, outdoors, reflection, ice crystal",
-        "thumb": "https://cdn.pixabay.com/video/2017/01/07/7141-198606872_large.jpg"
-      },
-      {
-        "id": "pixabay-149479",
-        "link": "https://cdn.pixabay.com/video/2023/02/05/149479-796105907_large.mp4",
-        "dur": 11,
-        "url": "https://pixabay.com/videos/id-149479/",
-        "vertical": false,
-        "tags": "women, girls, ice-cream, park, eating, sunglasses, summer, nature, outdoors, friends, enjoyment, sunshine, leisure, casual, smiles, relaxation, dessert, trees, happy, warm",
-        "thumb": "https://cdn.pixabay.com/video/2023/02/05/149479-796105907_large.jpg"
-      },
-      {
-        "id": "pixabay-336603",
-        "link": "https://cdn.pixabay.com/video/2026/02/25/336603_small.mp4",
-        "dur": 18,
-        "url": "https://pixabay.com/videos/id-336603/",
-        "vertical": true,
-        "tags": "winter, snow, nature, cold, frost, trees, bridge, white, ice, frozen, wintry, pathway, forest, wooden, scenic, outdoors, peaceful, wintertime, serene, chilly",
-        "thumb": "https://cdn.pixabay.com/video/2026/02/25/336603_small.jpg"
-      },
-      {
-        "id": "pixabay-91545",
-        "link": "https://cdn.pixabay.com/video/2021/10/10/91545-635675488_small.mp4",
-        "dur": 40,
-        "url": "https://pixabay.com/videos/id-91545/",
-        "vertical": false,
-        "tags": "mountains, alps, fog, snow, clouds, winter, skiing, cold, frost, ice, titlis, panorama, tourism, outdoors, nature, landscape, switzerland, scenic, majestic, travel",
-        "thumb": "https://cdn.pixabay.com/video/2021/10/10/91545-635675488_small.jpg"
-      },
-      {
-        "id": "pixabay-327101",
-        "link": "https://cdn.pixabay.com/video/2026/01/11/327101_small.mp4",
-        "dur": 13,
-        "url": "https://pixabay.com/videos/id-327101/",
-        "vertical": false,
-        "tags": "penguin, nature, animal, wildlife, antarctica, kawaii, fauna, winter, birds, snow, cold, outdoors, ice, landscape, natural, wild, polar, rock, adorable",
-        "thumb": "https://cdn.pixabay.com/video/2026/01/11/327101_small.jpg"
-      },
-      {
-        "id": "pixabay-385077",
-        "link": "https://cdn.pixabay.com/video/2026/10/25/385077_small.mp4",
-        "dur": 12,
-        "url": "https://pixabay.com/videos/id-385077/",
-        "vertical": false,
-        "tags": "glacier, landscape, ice, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icy, cloudy, overcast, wilderness, environment, cold, remote",
-        "thumb": "https://cdn.pixabay.com/video/2026/10/25/385077_small.jpg"
-      },
-      {
-        "id": "pixabay-236893",
-        "link": "https://cdn.pixabay.com/video/2024/10/18/236893_small.mp4",
-        "dur": 23,
-        "url": "https://pixabay.com/videos/id-236893/",
-        "vertical": false,
-        "tags": "drone, landscape, greenland, iceberg, sea, arctic, ice, fjord, boat, polar, winter, cold, change, environment, earth, navigation, nature, glacier, climate",
-        "thumb": "https://cdn.pixabay.com/video/2024/10/18/236893_small.jpg"
-      },
-      {
-        "id": "pixabay-199958",
-        "link": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_medium.mp4",
-        "dur": 23,
-        "url": "https://pixabay.com/videos/id-199958/",
-        "vertical": false,
-        "tags": "mountain, Himalayas, snow, cliff, landscape, winter, frozen, ice, travel, scenic, nature, remote, rugged, sky, outdoor, wilderness, majestic, natural, rock, adventure",
-        "thumb": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_medium.jpg"
-      },
-      {
-        "id": "pixabay-328167",
-        "link": "https://cdn.pixabay.com/video/2026/01/16/328167_small.mp4",
-        "dur": 12,
-        "url": "https://pixabay.com/videos/id-328167/",
-        "vertical": false,
-        "tags": "moose, wildlife, nature, forest, snow, animals, outdoors, antlers, winter, cold, wilderness, natural, ice, woodland, fauna, forest, quiet, peaceful, serene, majestic",
-        "thumb": "https://cdn.pixabay.com/video/2026/01/16/328167_small.jpg"
-      },
-      {
-        "id": "pixabay-154726",
-        "link": "https://cdn.pixabay.com/video/2023/03/14/154726-808562497_small.mp4",
-        "dur": 8,
-        "url": "https://pixabay.com/videos/id-154726/",
-        "vertical": false,
-        "tags": "waterfall, ice, water, melting, cold, spring, landscape, nature, snow, rock, freeze, cascade, flow, outdoors, white, temperature, cliff, scenic, natural, formation",
-        "thumb": "https://cdn.pixabay.com/video/2023/03/14/154726-808562497_small.jpg"
-      },
-      {
-        "id": "pixabay-15245",
-        "link": "https://cdn.pixabay.com/video/2018/03/29/15245-262576412_large.mp4",
-        "dur": 23,
-        "url": "https://pixabay.com/videos/id-15245/",
-        "vertical": false,
-        "tags": "winter, waterfall, ice, nature, water, river, snow, cold, landscape, natural, white, frost, blue, outdoor, freeze, cascade, quebec, bridge, forest, aerial",
-        "thumb": "https://cdn.pixabay.com/video/2018/03/29/15245-262576412_large.jpg"
-      },
-      {
-        "id": "pixabay-348057",
-        "link": "https://cdn.pixabay.com/video/2026/04/21/348057_small.mp4",
-        "dur": 22,
-        "url": "https://pixabay.com/videos/id-348057/",
-        "vertical": false,
-        "tags": "geothermal, iceland, nature, steam, landscape, mountain, waterfall, snow, winter, cold, frozen, ice, cliffs, blue sky, river, mist, scenic, outdoors, tranquil, natural beauty",
-        "thumb": "https://cdn.pixabay.com/video/2026/04/21/348057_small.jpg"
-      },
-      {
-        "id": "pixabay-211700",
-        "link": "https://cdn.pixabay.com/video/2024/05/12/211700_small.mp4",
-        "dur": 17,
-        "url": "https://pixabay.com/videos/id-211700/",
-        "vertical": false,
-        "tags": "volcano, crater, spatter cone, volcanic eruption, Iceland, lava, magma, volcanic gas, smoke, steam, geology, volcanology, volcanic landscape, aerial view, basalt, glowing, molten rock, fire, volcanic cone, nature",
-        "thumb": "https://cdn.pixabay.com/video/2024/05/12/211700_small.jpg"
-      },
-      {
-        "id": "pixabay-345020",
-        "link": "https://cdn.pixabay.com/video/2026/04/07/345020_small.mp4",
-        "dur": 8,
-        "url": "https://pixabay.com/videos/id-345020/",
-        "vertical": false,
-        "tags": "winter, snow, nature, ice, landscape, mountain, blizzard, cold, wilderness, rural, wind, snowstorm, outdoors, white, freezing, overcast, chill, weather, storm, serene",
-        "thumb": "https://cdn.pixabay.com/video/2026/04/07/345020_small.jpg"
-      },
-      {
-        "id": "pixabay-200324",
-        "link": "https://cdn.pixabay.com/video/2024/02/12/200324-912384841_small.mp4",
-        "dur": 20,
-        "url": "https://pixabay.com/videos/id-200324/",
-        "vertical": false,
-        "tags": "spruce, conifer, evergreen, tree, branch, needle, cone, seed cone, snowfall, snow, winter, cold, forest, nature, close-up, macro, weather, precipitation, orange, green",
-        "thumb": "https://cdn.pixabay.com/video/2024/02/12/200324-912384841_small.jpg"
-      },
-      {
-        "id": "pixabay-213351",
-        "link": "https://cdn.pixabay.com/video/2024/05/23/213351_large.mp4",
-        "dur": 11,
-        "url": "https://pixabay.com/videos/id-213351/",
-        "vertical": false,
-        "tags": "iceberg, glacier, sea, ice, Antarctica, polar landscape, ice floe, meltwater, water reflection, seascape, frozen, cold, wilderness, remote, nature, blue ice, floating ice, coastline, calm water, ice landscape",
-        "thumb": "https://cdn.pixabay.com/video/2024/05/23/213351_large.jpg"
-      }
-    ],
-    "v": 2
-  },
-  "hands holding ice cream": {
-    "t": 1798746050.6279497,
-    "hits": [
-      {
-        "id": "pixabay-152798",
-        "link": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.mp4",
-        "dur": 27,
-        "url": "https://pixabay.com/videos/id-152798/",
-        "vertical": false,
-        "tags": "couple, holding-hands, love, romance, silhouette, sunset, street, intimate, sunlight, together, bond, romantic, outdoors, connection, evening, tenderness, affection, warmth, passion, shared-moment",
-        "thumb": "https://cdn.pixabay.com/video/2023/03/01/152798-803733100_large.jpg"
-      },
-      {
-        "id": "pixabay-38084",
-        "link": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.mp4",
-        "dur": 8,
-        "url": "https://pixabay.com/videos/id-38084/",
-        "vertical": false,
-        "tags": "woman, phone, smartphone, technology, mobile, telephone, cellphone, person, female, wireless, device, media, communication, people, holding, business, hands, nailpolish, focus, screen",
-        "thumb": "https://cdn.pixabay.com/video/2020/05/04/38084-416330724_large.jpg"
-      },
-      {
-        "id": "pixabay-1409",
-        "link": "https://cdn.pixabay.com/video/2015/11/27/1409-147170113_medium.mp4",
-        "dur": 19,
-        "url": "https://pixabay.com/videos/id-1409/",
-        "vertical": false,
-        "tags": "mountaineering, ice climbing, ice climber, ice, Himalayas, clouds, mountain, ice pick, ice axe, adventure, climbing, extreme sports, cold, altitude, height, crampons, spurs, outdoor, winter, exploration",
-        "thumb": ""
-      },
-      {
-        "id": "pixabay-222120",
-        "link": "https://cdn.pixabay.com/video/2024/07/20/222120_small.mp4",
-        "dur": 17,
-        "url": "https://pixabay.com/videos/id-222120/",
-        "vertical": false,
-        "tags": "ice cream, ice cream bar, chocolate, chocolate coating, dessert, melting, hot pan, heat, bubble, sizzling, close-up, macro, food, sweet, topping, nut, brown, liquid, cooking, frozen dessert, texture, hot surface, chocolate bar, ice cream melting",
-        "thumb": "https://cdn.pixabay.com/video/2024/07/20/222120_small.jpg"
-      },
-      {
-        "id": "pixabay-21",
-        "link": "https://cdn.pixabay.com/video/2015/08/07/21-135711412_medium.mp4",
-        "dur": 45,
-        "url": "https://pixabay.com/videos/id-21/",
-        "vertical": false,
-        "tags": "ice, cold, winter, frozen, river, water, shore, lake, icy, icicles, ice-floes, sheets-of-ice, floating, freezing, sunset, beautiful, atmosphere, evening, outdoors, natural",
-        "thumb": ""
-      },
-      {
-        "id": "pixabay-47551",
-        "link": "https://cdn.pixabay.com/video/2020/08/18/47551-451623797_large.mp4",
-        "dur": 10,
-        "url": "https://pixabay.com/videos/id-47551/",
-        "vertical": false,
-        "tags": "pot, flowers, hand, woman, garden, nature, gardening, holding, smelling, springtime, green, natural, flower-pot, environment, plant, blooming, outdoors, leaves, beauty, relaxation",
-        "thumb": "https://cdn.pixabay.com/video/2020/08/18/47551-451623797_large.jpg"
-      },
-      {
-        "id": "pixabay-177254",
-        "link": "https://cdn.pixabay.com/video/2023/08/22/177254-857376654_small.mp4",
-        "dur": 17,
-        "url": "https://pixabay.com/videos/id-177254/",
-        "vertical": false,
-        "tags": "couple, hand, holding hands, love, winter, snow, walking, romance, relationship, togetherness, affection, outdoors, forest, sunlight, backlight, sweater, jacket, close-up, vertical video, cold, wintry",
-        "thumb": "https://cdn.pixabay.com/video/2023/08/22/177254-857376654_small.jpg"
-      },
-      {
-        "id": "pixabay-7817",
-        "link": "https://cdn.pixabay.com/video/2017/02/15/7817-204510030_large.mp4",
-        "dur": 10,
-        "url": "https://pixabay.com/videos/id-7817/",
-        "vertical": false,
-        "tags": "sparkler, sparkles, cinemagraph, holding, hands, firework, fire, celebration, dark, evening, night, festive, twilight, glow, hand-held, winter, warmth, joy, outdoors, blurred",
-        "thumb": "https://cdn.pixabay.com/video/2017/02/15/7817-204510030_large.jpg"
-      },
-      {
-        "id": "pixabay-263962",
-        "link": "https://cdn.pixabay.com/video/2025/03/11/263962_large.mp4",
-        "dur": 18,
-        "url": "https://pixabay.com/videos/id-263962/",
-        "vertical": true,
-        "tags": "Quran, Islam, book, reading, knowledge, wisdom, learning, focus, woman, headscarf, text, hand, holding, traditional, spiritual, religious, scripture, teaching, study",
-        "thumb": "https://cdn.pixabay.com/video/2025/03/11/263962_large.jpg"
-      },
-      {
-        "id": "pixabay-7141",
-        "link": "https://cdn.pixabay.com/video/2017/01/07/7141-198606872_large.mp4",
-        "dur": 40,
-        "url": "https://pixabay.com/videos/id-7141/",
-        "vertical": false,
-        "tags": "soap bubble, freezing, winter, cold, icy, ice, frozen, frost, blue, wintery, crystals, nature, bubble, branch, delicate, transparent, sparkle, outdoors, reflection, ice crystal",
-        "thumb": "https://cdn.pixabay.com/video/2017/01/07/7141-198606872_large.jpg"
-      },
-      {
-        "id": "pixabay-101795",
-        "link": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_large.mp4",
-        "dur": 9,
-        "url": "https://pixabay.com/videos/id-101795/",
-        "vertical": false,
-        "tags": "cigarette, tobacco, smoke, smoking, hand, addiction, burning, holding, close-up, nicotine, health, habit, relaxation, burn, ash, danger, unhealthy, fingers, grip, habitual",
-        "thumb": "https://cdn.pixabay.com/video/2021/12/17/101795-658820227_large.jpg"
-      },
-      {
-        "id": "pixabay-149479",
-        "link": "https://cdn.pixabay.com/video/2023/02/05/149479-796105907_large.mp4",
-        "dur": 11,
-        "url": "https://pixabay.com/videos/id-149479/",
-        "vertical": false,
-        "tags": "women, girls, ice-cream, park, eating, sunglasses, summer, nature, outdoors, friends, enjoyment, sunshine, leisure, casual, smiles, relaxation, dessert, trees, happy, warm",
-        "thumb": "https://cdn.pixabay.com/video/2023/02/05/149479-796105907_large.jpg"
-      },
-      {
-        "id": "pixabay-552",
-        "link": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_large.mp4",
-        "dur": 4,
-        "url": "https://pixabay.com/videos/id-552/",
-        "vertical": false,
-        "tags": "hands, support, marriage, love, romance, together, romantic, touch, fingers, husband, wife, man, woman, couple, gentle, holding-hands, rings, intimacy, commitment, affection",
-        "thumb": "https://cdn.pixabay.com/video/2015/08/24/552-137115422_large.jpg"
-      },
-      {
-        "id": "pixabay-43630",
-        "link": "https://cdn.pixabay.com/video/2020/07/02/43630-436237633_large.mp4",
-        "dur": 7,
-        "url": "https://pixabay.com/videos/id-43630/",
-        "vertical": false,
-        "tags": "hand, kite, kite string, string, grip, fingernail, pink nail polish, close-up, outdoors, green, blurred background, bokeh, shallow depth of field, sunlight, leisure, recreation, flying, holding, hobby, feminine hand",
-        "thumb": "https://cdn.pixabay.com/video/2020/07/02/43630-436237633_large.jpg"
-      },
-      {
-        "id": "pixabay-168343",
-        "link": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_small.mp4",
-        "dur": 11,
-        "url": "https://pixabay.com/videos/id-168343/",
-        "vertical": false,
-        "tags": "smartphone, mobile phone, hand, holding, touchscreen, tapping, communication, technology, device, mobile communication, close-up, isolated, white background, minimalism, lifestyle, wireless, connection, message, mobile device, silver",
-        "thumb": "https://cdn.pixabay.com/video/2023/06/22/168343-838892838_small.jpg"
-      },
-      {
-        "id": "pixabay-421",
-        "link": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_large.mp4",
-        "dur": 5,
-        "url": "https://pixabay.com/videos/id-421/",
-        "vertical": false,
-        "tags": "hands, wedding, bride, touching, wedding-ring, marriage, love, couple, romance, romantic, holding-hands, together, bound, promise, groom, husband, wife, loving, commitment, bond",
-        "thumb": "https://cdn.pixabay.com/video/2015/08/13/421-136181633_large.jpg"
-      },
-      {
-        "id": "pixabay-101929",
-        "link": "https://cdn.pixabay.com/video/2021/12/18/101929-658840398_large.mp4",
-        "dur": 15,
-        "url": "https://pixabay.com/videos/id-101929/",
-        "vertical": false,
-        "tags": "cigarette, tobacco, hand, holding, lighting, flame, ember, smoke, smoking, nicotine, addiction, burning, ash, close-up, macro, cigarette filter, fire, health risk, indoor, habit",
-        "thumb": "https://cdn.pixabay.com/video/2021/12/18/101929-658840398_large.jpg"
-      },
-      {
-        "id": "pixabay-43295",
-        "link": "https://cdn.pixabay.com/video/2020/06/27/43295-436026111_large.mp4",
-        "dur": 20,
-        "url": "https://pixabay.com/videos/id-43295/",
-        "vertical": false,
-        "tags": "watch, wristwatch, time, clock, analog, watch-dial, watch-hand, second-hand, minute-hand, hour-hand, chronograph, stopwatch, close-up, macro, ticking, movement, precision, timekeeping, silver, cream, thirty",
-        "thumb": "https://cdn.pixabay.com/video/2020/06/27/43295-436026111_large.jpg"
-      },
-      {
-        "id": "pixabay-181864",
-        "link": "https://cdn.pixabay.com/video/2023/09/22/181864-867378698_large.mp4",
-        "dur": 39,
-        "url": "https://pixabay.com/videos/id-181864/",
-        "vertical": false,
-        "tags": "man, pipe, smoking, tobacco, beard, mustache, fedora, hat, portrait, close-up, contemplative, hand, holding, white-shirt, vintage, camera, photograph, wall-art, indoor, profile",
-        "thumb": "https://cdn.pixabay.com/video/2023/09/22/181864-867378698_large.jpg"
-      },
-      {
-        "id": "pixabay-62556",
-        "link": "https://cdn.pixabay.com/video/2021/01/21/62556-504654653_small.mp4",
-        "dur": 60,
-        "url": "https://pixabay.com/videos/id-62556/",
-        "vertical": false,
-        "tags": "man, bald, beard, sparkler, holding, celebration, party, festive, light, red-light, darkness, portrait, face, black-background, night, hand, glowing, close-up, black-shirt, firework",
-        "thumb": "https://cdn.pixabay.com/video/2021/01/21/62556-504654653_small.jpg"
-      }
-    ],
-    "v": 2
-  },
-  "storefront street": {
-    "t": 1798746050.8532739,
-    "hits": [
-      {
-        "id": "pixabay-126845",
-        "link": "https://cdn.pixabay.com/video/2022/08/05/126845-737020193_large.mp4",
-        "dur": 53,
-        "url": "https://pixabay.com/videos/id-126845/",
-        "vertical": false,
-        "tags": "street, Funchal, Madeira, Portugal, city, old-town, pedestrian-street, cobblestone, pavement, mosaic, wave-pattern, architecture, building, balcony, storefront, potted-tree, empty-street, daylight, urban, tracking-shot",
-        "thumb": "https://cdn.pixabay.com/video/2022/08/05/126845-737020193_large.jpg"
-      },
-      {
-        "id": "pixabay-28889",
-        "link": "https://cdn.pixabay.com/video/2019/11/08/28889-372617786_large.mp4",
-        "dur": 31,
-        "url": "https://pixabay.com/videos/id-28889/",
-        "vertical": false,
-        "tags": "Liverpool, Lord Street, pedestrian street, shopping street, city, urban, England, United Kingdom, architecture, storefront, building, pedestrian, crowd, walking, stroller, retail, tourism, overcast, paved street, street scene",
-        "thumb": "https://cdn.pixabay.com/video/2019/11/08/28889-372617786_large.jpg"
-      },
-      {
-        "id": "pixabay-63967",
-        "link": "https://cdn.pixabay.com/video/2021/02/03/63967-509068413_small.mp4",
-        "dur": 21,
-        "url": "https://pixabay.com/videos/id-63967/",
-        "vertical": false,
-        "tags": "snowfall, winter, night, city, street, pedestrian-zone, shop, storefront, illuminated-tree, festive-light, snow-cover, streetlight, evening, urban, architecture, empty-street, peaceful, reflection, forward-motion, light, snow-track",
-        "thumb": "https://cdn.pixabay.com/video/2021/02/03/63967-509068413_small.jpg"
-      },
-      {
-        "id": "pixabay-126835",
-        "link": "https://cdn.pixabay.com/video/2022/08/05/126835-737020163_large.mp4",
-        "dur": 47,
-        "url": "https://pixabay.com/videos/id-126835/",
-        "vertical": false,
-        "tags": "city, Funchal, Madeira, Portugal, pedestrian street, couple, walking, storefront, building, balcony, urban, tourism, sunny, daylight, architecture, narrow street, shopping, tree, flower basket, camera movement",
-        "thumb": "https://cdn.pixabay.com/video/2022/08/05/126835-737020163_large.jpg"
-      },
-      {
-        "id": "pixabay-33569",
-        "link": "https://cdn.pixabay.com/video/2020/03/12/33569-397143928_large.mp4",
-        "dur": 36,
-        "url": "https://pixabay.com/videos/id-33569/",
-        "vertical": false,
-        "tags": "street, sidewalk, pedestrian, walking, city, urban, crowd, people, traffic, car, storefront, shopping, building, sunlight, backlight, shadow, afternoon, commute, street-level, urban-life",
-        "thumb": "https://cdn.pixabay.com/video/2020/03/12/33569-397143928_large.jpg"
-      },
-      {
-        "id": "pixabay-127690",
-        "link": "https://cdn.pixabay.com/video/2022/08/12/127690-739144743_small.mp4",
-        "dur": 18,
-        "url": "https://pixabay.com/videos/id-127690/",
-        "vertical": false,
-        "tags": "street, pedestrian, crowd, shopping street, Seoul, South Korea, night, storefront, neon sign, illuminated, urban, tourism, walking, motion blur, long exposure, restaurant, food stall, pavement, billboard, Korean sign, city, evening",
-        "thumb": "https://cdn.pixabay.com/video/2022/08/12/127690-739144743_small.jpg"
-      },
-      {
-        "id": "pixabay-2121",
-        "link": "https://cdn.pixabay.com/video/2016/02/11/2121-155244120_large.mp4",
-        "dur": 32,
-        "url": "https://pixabay.com/videos/id-2121/",
-        "vertical": false,
-        "tags": "shopping, time-lapse, city, pedestrian, storefront, marketplace, busy, urban, crowd, retail, outdoor, commercial, street, daylight, architecture, social, public, walking, movement, activity",
-        "thumb": "https://cdn.pixabay.com/video/2016/02/11/2121-155244120_large.jpg"
-      },
-      {
-        "id": "pixabay-425",
-        "link": "https://cdn.pixabay.com/video/2015/08/13/425-136184259_large.mp4",
-        "dur": 22,
-        "url": "https://pixabay.com/videos/id-425/",
-        "vertical": false,
-        "tags": "rain, umbrella, red umbrella, pedestrian, walking, street, city, rainy-day, wet pavement, storefront, urban, traffic, car, reflection, sidewalk, overcast, coat, commute, daily-life, commercial-district, rainfall, gray",
-        "thumb": "https://cdn.pixabay.com/video/2015/08/13/425-136184259_large.jpg"
-      },
-      {
-        "id": "pixabay-28766",
-        "link": "https://cdn.pixabay.com/video/2019/11/06/28766-372045645_large.mp4",
-        "dur": 9,
-        "url": "https://pixabay.com/videos/id-28766/",
-        "vertical": false,
-        "tags": "night, street, car, traffic, intersection, city, urban, vehicle, SUV, headlight, traffic-light, green-light, sidewalk, storefront, pedestrian, streetlight, road, reflection, evening, city-life",
-        "thumb": "https://cdn.pixabay.com/video/2019/11/06/28766-372045645_large.jpg"
-      },
-      {
-        "id": "pixabay-47086",
-        "link": "https://cdn.pixabay.com/video/2020/08/13/47086-450120544_small.mp4",
-        "dur": 6,
-        "url": "https://pixabay.com/videos/id-47086/",
-        "vertical": false,
-        "tags": "European, city, old-town, street, alley, architecture, historic-building, facade, building, pedestrian, urban, travel, tourism, storefront, shop, narrow-street, sunlight, shadow, blue-sky, daylight, colorful, historic",
-        "thumb": "https://cdn.pixabay.com/video/2020/08/13/47086-450120544_small.jpg"
-      },
-      {
-        "id": "pixabay-120682",
-        "link": "https://cdn.pixabay.com/video/2022/06/18/120682-721759767_large.mp4",
-        "dur": 22,
-        "url": "https://pixabay.com/videos/id-120682/",
-        "vertical": false,
-        "tags": "runner, running race, running, race, street, city, urban, spectator, crowd, athlete, sport, competition, barrier, storefront, daylight, sunny, outdoor, fitness, cheering, motion, sportswear",
-        "thumb": "https://cdn.pixabay.com/video/2022/06/18/120682-721759767_large.jpg"
-      },
-      {
-        "id": "pixabay-124381",
-        "link": "https://cdn.pixabay.com/video/2022/07/16/124381-730756781_large.mp4",
-        "dur": 36,
-        "url": "https://pixabay.com/videos/id-124381/",
-        "vertical": false,
-        "tags": "street, alley, Madeira, Portugal, festival, decoration, hanging-decoration, green-canopy, paper-banner, cobblestone, architecture, building, storefront, potted-tree, sunlight, daylight, empty-street, forward-motion, wall-art, bird-illustration",
-        "thumb": "https://cdn.pixabay.com/video/2022/07/16/124381-730756781_large.jpg"
-      },
-      {
-        "id": "pixabay-95185",
-        "link": "https://cdn.pixabay.com/video/2021/11/09/95185-644716841_small.mp4",
-        "dur": 60,
-        "url": "https://pixabay.com/videos/id-95185/",
-        "vertical": false,
-        "tags": "pedestrian, woman, man, walking, beautiful wallpaper, sidewalk, street, city, urban, traffic, car, metal shutter, storefront, grille, depth of field, foreground, background, commute, daily life, pavement, public space",
-        "thumb": "https://cdn.pixabay.com/video/2021/11/09/95185-644716841_small.jpg"
-      },
-      {
-        "id": "pixabay-26208",
-        "link": "https://cdn.pixabay.com/video/2019/08/23/26208-357512365_large.mp4",
-        "dur": 31,
-        "url": "https://pixabay.com/videos/id-26208/",
-        "vertical": false,
-        "tags": "city, Mexico, night, street, architecture, building, historic-building, urban, traffic, car, pedestrian, sidewalk, streetlight, bollard, storefront, flag, decoration, walking, headlight, downtown, tourism, nighttime",
-        "thumb": "https://cdn.pixabay.com/video/2019/08/23/26208-357512365_large.jpg"
-      },
-      {
-        "id": "pixabay-1052",
-        "link": "https://cdn.pixabay.com/video/2015/10/16/1052-142621416_large.mp4",
-        "dur": 14,
-        "url": "https://pixabay.com/videos/id-1052/",
-        "vertical": false,
-        "tags": "street, traffic, car, van, city, urban, road, vehicle, transportation, passing, out-of-focus, blur, motion, storefront, pedestrian, bokeh, daytime, city-street, yellow, white, black, city-traffic",
-        "thumb": "https://cdn.pixabay.com/video/2015/10/16/1052-142621416_large.jpg"
-      },
-      {
-        "id": "pixabay-28693",
-        "link": "https://cdn.pixabay.com/video/2019/11/04/28693-371200532_large.mp4",
-        "dur": 10,
-        "url": "https://pixabay.com/videos/id-28693/",
-        "vertical": false,
-        "tags": "street, London, traffic, car, van, pedestrian, traffic-light, intersection, urban, building, brick, storefront, road, reflective-road, tilt-shift, miniature-effect, motion-blur, cityscape, daytime, commercial-area",
-        "thumb": "https://cdn.pixabay.com/video/2019/11/04/28693-371200532_large.jpg"
-      },
-      {
-        "id": "pixabay-141317",
-        "link": "https://cdn.pixabay.com/video/2022/12/01/141317-777508148_large.mp4",
-        "dur": 25,
-        "url": "https://pixabay.com/videos/id-141317/",
-        "vertical": false,
-        "tags": "coffee shop, snowfall, winter, Seoul, neon sign, cafe, storefront, wooden building, falling snow, snowflake, urban, street, cozy, warm light, red, exterior, tree, daytime, coffee, sign",
-        "thumb": "https://cdn.pixabay.com/video/2022/12/01/141317-777508148_large.jpg"
-      },
-      {
-        "id": "pixabay-190486",
-        "link": "https://cdn.pixabay.com/video/2023/11/24/190486-888122637_small.mp4",
-        "dur": 10,
-        "url": "https://pixabay.com/videos/id-190486/",
-        "vertical": false,
-        "tags": "city, night, urban, street, traffic, car, light trail, intersection, road, high-rise, building, storefront, illumination, long exposure, viewpoint, cityscape, traffic signal, yellow marking, motion, city traffic, night scene",
-        "thumb": "https://cdn.pixabay.com/video/2023/11/24/190486-888122637_small.jpg"
-      },
-      {
-        "id": "pixabay-29773",
-        "link": "https://cdn.pixabay.com/video/2019/12/03/29773-377520650_large.mp4",
-        "dur": 28,
-        "url": "https://pixabay.com/videos/id-29773/",
-        "vertical": false,
-        "tags": "winter, Switzerland, alpine, village, mountain, snow, chalet, wooden-house, street, road, forward-motion, tracking-shot, Swiss-flag, storefront, cafe, snow-covered-roof, mountain-range, tourism, European, wet-pavement",
-        "thumb": "https://cdn.pixabay.com/video/2019/12/03/29773-377520650_large.jpg"
-      },
-      {
-        "id": "pixabay-132072",
-        "link": "https://cdn.pixabay.com/video/2022/09/21/132072-752333864_small.mp4",
-        "dur": 30,
-        "url": "https://pixabay.com/videos/id-132072/",
-        "vertical": false,
-        "tags": "bar, neon sign, nightlife, downtown, San Jose, California, city, urban, night, clock, string light, storefront, brick building, tree, illuminated, green, street, exterior, hospitality, evening",
-        "thumb": "https://cdn.pixabay.com/video/2022/09/21/132072-752333864_small.jpg"
-      }
-    ],
-    "v": 2
-  },
-  "delivery truck moving": {
-    "t": 1798746051.077846,
-    "hits": [
-      {
-        "id": "pixabay-90727",
-        "link": "https://cdn.pixabay.com/video/2021/10/03/90727-626984931_small.mp4",
-        "dur": 14,
-        "url": "https://pixabay.com/videos/id-90727/",
-        "vertical": false,
-        "tags": "articulated truck, lorry, semi-trailer, supermarket delivery, freight transport, logistics, highway, road, driving, moving vehicle, commercial vehicle, rural landscape, countryside, United Kingdom, truck convoy, side view, tracking shot, green trailer, blue trailer, cloudy sky",
-        "thumb": "https://cdn.pixabay.com/video/2021/10/03/90727-626984931_small.jpg"
-      },
-      {
-        "id": "pixabay-11987",
-        "link": "https://cdn.pixabay.com/video/2017/09/14/11987-234530469_large.mp4",
-        "dur": 7,
-        "url": "https://pixabay.com/videos/id-11987/",
-        "vertical": false,
-        "tags": "tap, box, move, mirror, glass, blue nebo, unloading, transfer, moving, transportation, arrow, tower, sling, hitch, chain, industry, building, cargo, heavy, machine, business, equipment, hook, transport, climb, delivery, technique, container, steel, metal, logistics, truck, rope, loading, weight, engineer, storage, structure, up, import",
-        "thumb": "https://cdn.pixabay.com/video/2017/09/14/11987-234530469_large.jpg"
-      },
-      {
-        "id": "pixabay-77240",
-        "link": "https://cdn.pixabay.com/video/2021/06/10/77240-562009732_small.mp4",
-        "dur": 20,
-        "url": "https://pixabay.com/videos/id-77240/",
-        "vertical": false,
-        "tags": "road, traffic, car, truck, delivery-truck, van, highway, urban-road, vehicle, transportation, commute, asphalt, lane, roadside, tree, evening, blue-hour, moving-vehicle, static-shot, red-truck",
-        "thumb": "https://cdn.pixabay.com/video/2021/06/10/77240-562009732_small.jpg"
-      },
-      {
-        "id": "pixabay-209542",
-        "link": "https://cdn.pixabay.com/video/2024/04/26/209542_small.mp4",
-        "dur": 39,
-        "url": "https://pixabay.com/videos/id-209542/",
-        "vertical": false,
-        "tags": "highway, traffic, car, truck, semi-truck, roadway, freeway, interstate, commute, transportation, aerial-view, drone-shot, moving-vehicle, lane, autumn, foliage, tree, woodland, urban-fringe, daylight",
-        "thumb": "https://cdn.pixabay.com/video/2024/04/26/209542_small.jpg"
-      },
-      {
-        "id": "pixabay-8764",
-        "link": "https://cdn.pixabay.com/video/2017/04/19/8764-214077340_large.mp4",
-        "dur": 20,
-        "url": "https://pixabay.com/videos/id-8764/",
-        "vertical": false,
-        "tags": "truck, lorry, freight, delivery, transport, logistics, warehouse, loading-dock, box-truck, trailer, cargo, commercial-vehicle, driving, road, industrial, distribution, red, white, out-of-focus, motion-blur",
-        "thumb": "https://cdn.pixabay.com/video/2017/04/19/8764-214077340_large.jpg"
-      },
-      {
-        "id": "pixabay-3572",
-        "link": "https://cdn.pixabay.com/video/2016/06/27/3572-172488159_large.mp4",
-        "dur": 22,
-        "url": "https://pixabay.com/videos/id-3572/",
-        "vertical": false,
-        "tags": "road, railway track, traffic, car, truck, vehicle, transport, railroad, highway, roadside, suburb, countryside, landscape, grass, tree, building, sky, daytime, wide shot, moving traffic, freight truck",
-        "thumb": "https://cdn.pixabay.com/video/2016/06/27/3572-172488159_large.jpg"
-      },
-      {
-        "id": "pixabay-209541",
-        "link": "https://cdn.pixabay.com/video/2024/04/26/209541_small.mp4",
-        "dur": 19,
-        "url": "https://pixabay.com/videos/id-209541/",
-        "vertical": false,
-        "tags": "aerial view, highway, traffic, car, truck, semi-truck, freeway, interstate, road, commute, transportation, overpass, suburb, autumn, tree, building, moving vehicle, transport infrastructure, bird's-eye view, drone",
-        "thumb": "https://cdn.pixabay.com/video/2024/04/26/209541_small.jpg"
-      },
-      {
-        "id": "pixabay-14915",
-        "link": "https://cdn.pixabay.com/video/2018/03/10/14915-259623347_large.mp4",
-        "dur": 22,
-        "url": "https://pixabay.com/videos/id-14915/",
-        "vertical": false,
-        "tags": "Taiwan, Kaohsiung, Fengshan, highway, freeway, traffic, car, truck, tanker truck, road, transportation, urban, cityscape, industrial building, rooftop, elevated view, moving vehicle, sound barrier, tree, daytime",
-        "thumb": "https://cdn.pixabay.com/video/2018/03/10/14915-259623347_large.jpg"
-      },
-      {
-        "id": "pixabay-3593",
-        "link": "https://cdn.pixabay.com/video/2016/06/27/3593-172488287_large.mp4",
-        "dur": 20,
-        "url": "https://pixabay.com/videos/id-3593/",
-        "vertical": false,
-        "tags": "escalator, airport, terminal, moving, transport, technology, modern, walkway, perspective, architecture, indoors, glass, light, motion, travel, pathway, conveyor, ceiling, corridor, design",
-        "thumb": "https://cdn.pixabay.com/video/2016/06/27/3593-172488287_large.jpg"
-      },
-      {
-        "id": "pixabay-280",
-        "link": "https://cdn.pixabay.com/video/2015/08/10/280-135879343_large.mp4",
-        "dur": 22,
-        "url": "https://pixabay.com/videos/id-280/",
-        "vertical": false,
-        "tags": "escalators, shopping center, moving stairs, moving stairway, moving staircase, up, down, automatic, transport",
-        "thumb": "https://cdn.pixabay.com/video/2015/08/10/280-135879343_large.jpg"
-      },
-      {
-        "id": "pixabay-286",
-        "link": "https://cdn.pixabay.com/video/2015/08/10/286-135881772_large.mp4",
-        "dur": 64,
-        "url": "https://pixabay.com/videos/id-286/",
-        "vertical": false,
-        "tags": "escalators, blur, bokeh, moving stairs, out of focus, blurred, moving stairway, moving staircase, shopping center, up, down, automatic, transport, people, station, city",
-        "thumb": "https://cdn.pixabay.com/video/2015/08/10/286-135881772_large.jpg"
-      },
-      {
-        "id": "pixabay-3741",
-        "link": "https://cdn.pixabay.com/video/2016/07/08/3741-174188012_large.mp4",
-        "dur": 20,
-        "url": "https://pixabay.com/videos/id-3741/",
-        "vertical": false,
-        "tags": "construction site, excavator, digger, earthmoving, heavy equipment, aerial view, excavation, dump truck, construction machinery, muddy water, hillside, rock, soil, land development, site preparation, road, forest, industrial, earthwork, construction vehicle",
-        "thumb": "https://cdn.pixabay.com/video/2016/07/08/3741-174188012_large.jpg"
-      },
-      {
-        "id": "pixabay-143479",
-        "link": "https://cdn.pixabay.com/video/2022/12/18/143479-782374009_small.mp4",
-        "dur": 9,
-        "url": "https://pixabay.com/videos/id-143479/",
-        "vertical": false,
-        "tags": "road, cargo, trailer, truck",
-        "thumb": "https://cdn.pixabay.com/video/2022/12/18/143479-782374009_small.jpg"
-      },
-      {
-        "id": "pixabay-217279",
-        "link": "https://cdn.pixabay.com/video/2024/06/19/217279_small.mp4",
-        "dur": 13,
-        "url": "https://pixabay.com/videos/id-217279/",
-        "vertical": false,
-        "tags": "truck, military vehicle, off-road, utility truck, cargo truck, flatbed truck, vintage vehicle, beige, driving, mud, muddy terrain, field, countryside, rural landscape, four-wheel drive, heavy vehicle, tire, fence, tree, overcast sky",
-        "thumb": "https://cdn.pixabay.com/video/2024/06/19/217279_small.jpg"
-      },
-      {
-        "id": "pixabay-142032",
-        "link": "https://cdn.pixabay.com/video/2022/12/07/142032-779071806_small.mp4",
-        "dur": 22,
-        "url": "https://pixabay.com/videos/id-142032/",
-        "vertical": false,
-        "tags": "dance, group, music, fitness, party, happy, dancing, moving, streets, crowd, celebration, boulevard, daylight, art, life, outdoor, performance, entertainment, urban, festival",
-        "thumb": "https://cdn.pixabay.com/video/2022/12/07/142032-779071806_small.jpg"
-      },
-      {
-        "id": "pixabay-218016",
-        "link": "https://cdn.pixabay.com/video/2024/06/24/218016_small.mp4",
-        "dur": 7,
-        "url": "https://pixabay.com/videos/id-218016/",
-        "vertical": false,
-        "tags": "moon, full moon, cloud, moving cloud, night, night sky, astronomy, lunar, moonlight, celestial, golden, amber, glowing, dark, atmosphere, sky, nature, moon glow, cloud cover, dramatic",
-        "thumb": "https://cdn.pixabay.com/video/2024/06/24/218016_small.jpg"
-      },
-      {
-        "id": "pixabay-142033",
-        "link": "https://cdn.pixabay.com/video/2022/12/07/142033-779071809_small.mp4",
-        "dur": 24,
-        "url": "https://pixabay.com/videos/id-142033/",
-        "vertical": false,
-        "tags": "dance, group, music, fitness, party, happy, dancing, moving, streets, crowd, celebration, boulevard, daylight, art, life, gran canaria, spain",
-        "thumb": "https://cdn.pixabay.com/video/2022/12/07/142033-779071809_small.jpg"
-      },
-      {
-        "id": "pixabay-23759",
-        "link": "https://cdn.pixabay.com/video/2019/05/17/23759-337232393_small.mp4",
-        "dur": 19,
-        "url": "https://pixabay.com/videos/id-23759/",
-        "vertical": false,
-        "tags": "cargo port, container, container ship, harbor, crane, dock, shipping, freight, logistics, maritime, trade, export, industry, transport, water, night, aerial view, illumination, reflection, cityscape, waterfront",
-        "thumb": "https://cdn.pixabay.com/video/2019/05/17/23759-337232393_small.jpg"
-      },
-      {
-        "id": "pixabay-94823",
-        "link": "https://cdn.pixabay.com/video/2021/11/06/94823-643092459_small.mp4",
-        "dur": 28,
-        "url": "https://pixabay.com/videos/id-94823/",
-        "vertical": false,
-        "tags": "desert, road, truck, car, aerial, drone, top-down, sand, vehicle, off-road, travel, landscape, remote, tire-track, dusty, transport, wilderness, overhead, camera-move, brown",
-        "thumb": "https://cdn.pixabay.com/video/2021/11/06/94823-643092459_small.jpg"
-      },
-      {
-        "id": "pixabay-142034",
-        "link": "https://cdn.pixabay.com/video/2022/12/07/142034-779071811_small.mp4",
-        "dur": 29,
-        "url": "https://pixabay.com/videos/id-142034/",
-        "vertical": false,
-        "tags": "dance, group, music, fitness, party, happy, dancing, moving, streets, crowd, celebration, boulevard, daylight, art, life, gran canaria, spain",
-        "thumb": "https://cdn.pixabay.com/video/2022/12/07/142034-779071811_small.jpg"
-      }
-    ],
-    "v": 2
-  },
-  "logistics center": {
-    "t": 1798746051.3363338,
-    "hits": [
-      {
-        "id": "pixabay-204218",
-        "link": "https://cdn.pixabay.com/video/2024/03/14/204218-923582495_small.mp4",
-        "dur": 21,
-        "url": "https://pixabay.com/videos/id-204218/",
-        "vertical": false,
-        "tags": "aerial, night, truck, trailer, freight, logistics, transport, cargo, warehouse, distribution-center, loading, parking-lot, industrial, headlight, yellow, delivery, fleet, semi-truck, freight-yard, maneuvering",
-        "thumb": "https://cdn.pixabay.com/video/2024/03/14/204218-923582495_small.jpg"
-      },
-      {
-        "id": "pixabay-217276",
-        "link": "https://cdn.pixabay.com/video/2024/06/19/217276_small.mp4",
-        "dur": 23,
-        "url": "https://pixabay.com/videos/id-217276/",
-        "vertical": false,
-        "tags": "truck, lorry, transport, logistics, cargo, fleet, commercial-vehicle, industrial-building, service-center, parking-lot, aerial-view, drone, driving, maneuver, orange, road, warehouse, outdoor, countryside, vehicle",
-        "thumb": "https://cdn.pixabay.com/video/2024/06/19/217276_small.jpg"
-      },
-      {
-        "id": "pixabay-217277",
-        "link": "https://cdn.pixabay.com/video/2024/06/19/217277_small.mp4",
-        "dur": 26,
-        "url": "https://pixabay.com/videos/id-217277/",
-        "vertical": false,
-        "tags": "truck, commercial vehicle, dealership, workshop, service center, industrial building, parking lot, aerial view, drone, fleet, lorry, van, car, logistics, transport, countryside, asphalt, warehouse, business, vehicle lineup",
-        "thumb": "https://cdn.pixabay.com/video/2024/06/19/217277_small.jpg"
-      },
-      {
-        "id": "pixabay-180615",
-        "link": "https://cdn.pixabay.com/video/2023/09/14/180615-864656616_small.mp4",
-        "dur": 11,
-        "url": "https://pixabay.com/videos/id-180615/",
-        "vertical": false,
-        "tags": "industrial zone, railway, freight train, warehouse, distribution center, oil tank, storage tank, rail yard, aerial view, drone, city, city skyline, highway, highway interchange, logistics, infrastructure, transportation, industry, suburb, daylight, cloud, United States",
-        "thumb": "https://cdn.pixabay.com/video/2023/09/14/180615-864656616_small.jpg"
-      },
-      {
-        "id": "pixabay-23544",
-        "link": "https://cdn.pixabay.com/video/2019/05/12/23544-335833111_small.mp4",
-        "dur": 32,
-        "url": "https://pixabay.com/videos/id-23544/",
-        "vertical": false,
-        "tags": "bridge, terminal, architecture, traffic, cargo, lights, city, container, evening, port, shipping, ship, sea, aerial, cranes, transport, urban, water, infrastructure, logistics",
-        "thumb": "https://cdn.pixabay.com/video/2019/05/12/23544-335833111_small.jpg"
-      },
-      {
-        "id": "pixabay-8359",
-        "link": "https://cdn.pixabay.com/video/2017/03/12/8359-208052066_large.mp4",
-        "dur": 76,
-        "url": "https://pixabay.com/videos/id-8359/",
-        "vertical": false,
-        "tags": "driving, rain, highway, truck, dashcam, windshield-wiper, wet-road, traffic, freight-truck, tanker-truck, overtaking, road-spray, overcast, rainy-weather, motorway, vehicle, transportation, headlight, point-of-view, wiper-motion",
-        "thumb": "https://cdn.pixabay.com/video/2017/03/12/8359-208052066_large.jpg"
-      },
-      {
-        "id": "pixabay-8357",
-        "link": "https://cdn.pixabay.com/video/2017/03/12/8357-208052048_large.mp4",
-        "dur": 42,
-        "url": "https://pixabay.com/videos/id-8357/",
-        "vertical": false,
-        "tags": "freeway, highway, traffic, cars, sun, truck, dashcam, transport, transportation, vehicle, logistic, road, sunny day, light, driving, weather, sunrise, sunset, travel, landscape",
-        "thumb": "https://cdn.pixabay.com/video/2017/03/12/8357-208052048_large.jpg"
-      },
-      {
-        "id": "pixabay-3735",
-        "link": "https://cdn.pixabay.com/video/2016/07/07/3735-173719892_large.mp4",
-        "dur": 46,
-        "url": "https://pixabay.com/videos/id-3735/",
-        "vertical": false,
-        "tags": "elevator, glass elevator, atrium, architecture, interior, upward view, motion, vertical, golden light, gold, amber, illuminated ceiling, marble, luxury, modern, building, perspective, high-rise, geometric, elevator shaft, lighting",
-        "thumb": "https://cdn.pixabay.com/video/2016/07/07/3735-173719892_large.jpg"
-      },
-      {
-        "id": "pixabay-174459",
-        "link": "https://cdn.pixabay.com/video/2023/08/03/174459-851502066_medium.mp4",
-        "dur": 30,
-        "url": "https://pixabay.com/videos/id-174459/",
-        "vertical": false,
-        "tags": "seaport, harbor, container terminal, container, crane, cargo ship, shipping, bay, sea, mountain, coastline, peninsula, boat, aerial view, drone, aerial footage, Vietnam, Da Nang, Tien Sa Port, maritime transport, logistics",
-        "thumb": "https://cdn.pixabay.com/video/2023/08/03/174459-851502066_medium.jpg"
-      },
-      {
-        "id": "pixabay-202749",
-        "link": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_small.mp4",
-        "dur": 30,
-        "url": "https://pixabay.com/videos/id-202749/",
-        "vertical": false,
-        "tags": "soccer field, football, aerial view, drone, top-down, sport, training, player, goal, grass, green, outdoor, Netherlands, Drenthe, Hoogeveen, soccer pitch, center circle, penalty area, white line, sports ground, empty field, geometric pattern, recreation",
-        "thumb": "https://cdn.pixabay.com/video/2024/03/03/202749-918944227_small.jpg"
-      },
-      {
-        "id": "pixabay-272515",
-        "link": "https://cdn.pixabay.com/video/2025/04/17/272515_small.mp4",
-        "dur": 14,
-        "url": "https://pixabay.com/videos/id-272515/",
-        "vertical": false,
-        "tags": "urban, skyscraper, one world trade center, nyc, new york city, america, usa, united states, tower, skyline, new york, manhattan, financial, downtown, district, city, architecture, world trade center, metropolis, lower manhattan",
-        "thumb": "https://cdn.pixabay.com/video/2025/04/17/272515_small.jpg"
-      },
-      {
-        "id": "pixabay-23232",
-        "link": "https://cdn.pixabay.com/video/2019/05/01/23232-333604632_small.mp4",
-        "dur": 26,
-        "url": "https://pixabay.com/videos/id-23232/",
-        "vertical": false,
-        "tags": "transport, traffic, highway, road, transportation, city, travel, driving, vehicles, architecture, industry, logistics, bridge, port, container, terminal, cars, urban, skyline, harbor",
-        "thumb": "https://cdn.pixabay.com/video/2019/05/01/23232-333604632_small.jpg"
-      },
-      {
-        "id": "pixabay-3586",
-        "link": "https://cdn.pixabay.com/video/2016/06/27/3586-172490363_large.mp4",
-        "dur": 53,
-        "url": "https://pixabay.com/videos/id-3586/",
-        "vertical": false,
-        "tags": "airport, airliner, airplane, aviation, airport-apron, taxiing, ground-crew, service-vehicle, fuel-tanker, rain, wet-tarmac, overcast, fog, commercial-aircraft, passenger-jet, regional-jet, reflection, airport-operation, transport, travel",
-        "thumb": "https://cdn.pixabay.com/video/2016/06/27/3586-172490363_large.jpg"
-      },
-      {
-        "id": "pixabay-1103",
-        "link": "https://cdn.pixabay.com/video/2015/10/19/1103-143052501_medium.mp4",
-        "dur": 54,
-        "url": "https://pixabay.com/videos/id-1103/",
-        "vertical": false,
-        "tags": "navigation buoy, harbor, marina, sailboat, yacht, cruise ship, passenger ship, water, sea, maritime, navigation, channel, marker, vessel, boat, floating, red, waterfront, sailing, ship, red buoy, harbor traffic",
-        "thumb": ""
-      },
-      {
-        "id": "pixabay-29789",
-        "link": "https://cdn.pixabay.com/video/2019/12/03/29789-377520713_small.mp4",
-        "dur": 36,
-        "url": "https://pixabay.com/videos/id-29789/",
-        "vertical": false,
-        "tags": "drone, aerial, city, traffic, portland, oregon, freeway, convention center, downtown",
-        "thumb": "https://cdn.pixabay.com/video/2019/12/03/29789-377520713_small.jpg"
-      },
-      {
-        "id": "pixabay-88258",
-        "link": "https://cdn.pixabay.com/video/2021/09/11/88258-607013187_small.mp4",
-        "dur": 39,
-        "url": "https://pixabay.com/videos/id-88258/",
-        "vertical": false,
-        "tags": "cosmos, flower, magenta, pink, yellow, blossom, bloom, bud, stem, foliage, garden, nature, wind, breeze, swaying, close-up, macro, bokeh, green, outdoor, yellow center",
-        "thumb": "https://cdn.pixabay.com/video/2021/09/11/88258-607013187_small.jpg"
-      },
-      {
-        "id": "pixabay-280",
-        "link": "https://cdn.pixabay.com/video/2015/08/10/280-135879343_large.mp4",
-        "dur": 22,
-        "url": "https://pixabay.com/videos/id-280/",
-        "vertical": false,
-        "tags": "escalators, shopping center, moving stairs, moving stairway, moving staircase, up, down, automatic, transport",
-        "thumb": "https://cdn.pixabay.com/video/2015/08/10/280-135879343_large.jpg"
-      },
-      {
-        "id": "pixabay-221299",
-        "link": "https://cdn.pixabay.com/video/2024/07/15/221299_small.mp4",
-        "dur": 11,
-        "url": "https://pixabay.com/videos/id-221299/",
-        "vertical": true,
-        "tags": "cathedral, church, architecture, religion, faith, historical, dawn, sunrise, flare, light, tradition, catholicism, cross, christianity, jesus, saint, city, town, center, square",
-        "thumb": "https://cdn.pixabay.com/video/2024/07/15/221299_small.jpg"
-      },
-      {
-        "id": "pixabay-3626",
-        "link": "https://cdn.pixabay.com/video/2016/06/27/3626-172488383_large.mp4",
-        "dur": 14,
-        "url": "https://pixabay.com/videos/id-3626/",
-        "vertical": false,
-        "tags": "crowd, people, shopping, busy, blur, shopping mall, shopping center, bokeh, urban, pedestrians, movement, fashion, daylight, public space, outdoors, metropolitan, walking, commerce, social, interaction",
-        "thumb": "https://cdn.pixabay.com/video/2016/06/27/3626-172488383_large.jpg"
-      },
-      {
-        "id": "pixabay-134065",
-        "link": "https://cdn.pixabay.com/video/2022/10/08/134065-758552308_large.mp4",
-        "dur": 11,
-        "url": "https://pixabay.com/videos/id-134065/",
-        "vertical": false,
-        "tags": "historical, historic center, italy, round arch, cars, stones, promenade, plants",
-        "thumb": "https://cdn.pixabay.com/video/2022/10/08/134065-758552308_large.jpg"
-      }
-    ],
-    "v": 2
-  },
-  "storefront shop": {
-    "t": 1798746051.563245,
-    "hits": [
-      {
-        "id": "pixabay-63967",
-        "link": "https://cdn.pixabay.com/video/2021/02/03/63967-509068413_small.mp4",
-        "dur": 21,
-        "url": "https://pixabay.com/videos/id-63967/",
-        "vertical": false,
-        "tags": "snowfall, winter, night, city, street, pedestrian-zone, shop, storefront, illuminated-tree, festive-light, snow-cover, streetlight, evening, urban, architecture, empty-street, peaceful, reflection, forward-motion, light, snow-track",
-        "thumb": "https://cdn.pixabay.com/video/2021/02/03/63967-509068413_small.jpg"
-      },
-      {
-        "id": "pixabay-132069",
-        "link": "https://cdn.pixabay.com/video/2022/09/21/132069-752333849_small.mp4",
-        "dur": 40,
-        "url": "https://pixabay.com/videos/id-132069/",
-        "vertical": false,
-        "tags": "tattoo studio, storefront, closed, security gate, metal grille, neon light, red light, night, city, downtown, sidewalk, pavement, entrance, shop window, business, street, empty, California, San Jose, nightlife",
-        "thumb": "https://cdn.pixabay.com/video/2022/09/21/132069-752333849_small.jpg"
-      },
-      {
-        "id": "pixabay-47086",
-        "link": "https://cdn.pixabay.com/video/2020/08/13/47086-450120544_small.mp4",
-        "dur": 6,
-        "url": "https://pixabay.com/videos/id-47086/",
-        "vertical": false,
-        "tags": "European, city, old-town, street, alley, architecture, historic-building, facade, building, pedestrian, urban, travel, tourism, storefront, shop, narrow-street, sunlight, shadow, blue-sky, daylight, colorful, historic",
-        "thumb": "https://cdn.pixabay.com/video/2020/08/13/47086-450120544_small.jpg"
-      },
-      {
-        "id": "pixabay-2121",
-        "link": "https://cdn.pixabay.com/video/2016/02/11/2121-155244120_large.mp4",
-        "dur": 32,
-        "url": "https://pixabay.com/videos/id-2121/",
-        "vertical": false,
-        "tags": "shopping, time-lapse, city, pedestrian, storefront, marketplace, busy, urban, crowd, retail, outdoor, commercial, street, daylight, architecture, social, public, walking, movement, activity",
-        "thumb": "https://cdn.pixabay.com/video/2016/02/11/2121-155244120_large.jpg"
-      },
-      {
-        "id": "pixabay-33569",
-        "link": "https://cdn.pixabay.com/video/2020/03/12/33569-397143928_large.mp4",
-        "dur": 36,
-        "url": "https://pixabay.com/videos/id-33569/",
-        "vertical": false,
-        "tags": "street, sidewalk, pedestrian, walking, city, urban, crowd, people, traffic, car, storefront, shopping, building, sunlight, backlight, shadow, afternoon, commute, street-level, urban-life",
-        "thumb": "https://cdn.pixabay.com/video/2020/03/12/33569-397143928_large.jpg"
-      },
-      {
-        "id": "pixabay-126835",
-        "link": "https://cdn.pixabay.com/video/2022/08/05/126835-737020163_large.mp4",
-        "dur": 47,
-        "url": "https://pixabay.com/videos/id-126835/",
-        "vertical": false,
-        "tags": "city, Funchal, Madeira, Portugal, pedestrian street, couple, walking, storefront, building, balcony, urban, tourism, sunny, daylight, architecture, narrow street, shopping, tree, flower basket, camera movement",
-        "thumb": "https://cdn.pixabay.com/video/2022/08/05/126835-737020163_large.jpg"
-      },
-      {
-        "id": "pixabay-5633",
-        "link": "https://cdn.pixabay.com/video/2016/09/22/5633-183849786_large.mp4",
-        "dur": 15,
-        "url": "https://pixabay.com/videos/id-5633/",
-        "vertical": false,
-        "tags": "escalator, shopping mall, shopper, person, defocused, blur, bokeh, retail, shopping, interior, movement, staircase, floor, storefront, light, crowd, commercial, urban, ascending, light spot",
-        "thumb": "https://cdn.pixabay.com/video/2016/09/22/5633-183849786_large.jpg"
-      },
-      {
-        "id": "pixabay-141317",
-        "link": "https://cdn.pixabay.com/video/2022/12/01/141317-777508148_large.mp4",
-        "dur": 25,
-        "url": "https://pixabay.com/videos/id-141317/",
-        "vertical": false,
-        "tags": "coffee shop, snowfall, winter, Seoul, neon sign, cafe, storefront, wooden building, falling snow, snowflake, urban, street, cozy, warm light, red, exterior, tree, daytime, coffee, sign",
-        "thumb": "https://cdn.pixabay.com/video/2022/12/01/141317-777508148_large.jpg"
-      },
-      {
-        "id": "pixabay-127690",
-        "link": "https://cdn.pixabay.com/video/2022/08/12/127690-739144743_small.mp4",
-        "dur": 18,
-        "url": "https://pixabay.com/videos/id-127690/",
-        "vertical": false,
-        "tags": "street, pedestrian, crowd, shopping street, Seoul, South Korea, night, storefront, neon sign, illuminated, urban, tourism, walking, motion blur, long exposure, restaurant, food stall, pavement, billboard, Korean sign, city, evening",
-        "thumb": "https://cdn.pixabay.com/video/2022/08/12/127690-739144743_small.jpg"
-      },
-      {
-        "id": "pixabay-28889",
-        "link": "https://cdn.pixabay.com/video/2019/11/08/28889-372617786_large.mp4",
-        "dur": 31,
-        "url": "https://pixabay.com/videos/id-28889/",
-        "vertical": false,
-        "tags": "Liverpool, Lord Street, pedestrian street, shopping street, city, urban, England, United Kingdom, architecture, storefront, building, pedestrian, crowd, walking, stroller, retail, tourism, overcast, paved street, street scene",
-        "thumb": "https://cdn.pixabay.com/video/2019/11/08/28889-372617786_large.jpg"
-      },
-      {
-        "id": "pixabay-47600",
-        "link": "https://cdn.pixabay.com/video/2020/08/19/47600-451623942_small.mp4",
-        "dur": 59,
-        "url": "https://pixabay.com/videos/id-47600/",
-        "vertical": false,
-        "tags": "market, shop, shopping, cart, basket, food, product, store, retail, supermarket, customer, aisle, grocery, purchase, checkout, storefront, shopping-cart, store-interior, consumer, shopping-experience",
-        "thumb": "https://cdn.pixabay.com/video/2020/08/19/47600-451623942_small.jpg"
-      },
-      {
-        "id": "pixabay-95069",
-        "link": "https://cdn.pixabay.com/video/2021/11/08/95069-645704249_small.mp4",
-        "dur": 60,
-        "url": "https://pixabay.com/videos/id-95069/",
-        "vertical": false,
-        "tags": "television, CRT television, vintage, retro, static, interference, analog, screen, storefront, shop window, reflection, glass, street, antique, furniture, cabinet, clock, signal, flicker, nostalgia",
-        "thumb": "https://cdn.pixabay.com/video/2021/11/08/95069-645704249_small.jpg"
-      },
-      {
-        "id": "pixabay-28206",
-        "link": "https://cdn.pixabay.com/video/2019/10/23/28206-368763910_large.mp4",
-        "dur": 14,
-        "url": "https://pixabay.com/videos/id-28206/",
-        "vertical": false,
-        "tags": "Venice, Italy, street, alley, pedestrian, crowd, tourism, travel, architecture, historic, building, storefront, shopping, balcony, narrow, walking, urban, Europe, camera-tilt, sunlight, shop",
-        "thumb": "https://cdn.pixabay.com/video/2019/10/23/28206-368763910_large.jpg"
-      },
-      {
-        "id": "pixabay-23041",
-        "link": "https://cdn.pixabay.com/video/2019/04/24/23041-332495908_small.mp4",
-        "dur": 41,
-        "url": "https://pixabay.com/videos/id-23041/",
-        "vertical": false,
-        "tags": "tram, city, urban, night, street, storefront, shop, restaurant, pedestrian, passenger, window, reflection, glass, movement, motion-blur, public-transport, transit, black-and-white, documentary, travel, Antalya, Turkey, night-street, city-transport, tram-ride",
-        "thumb": "https://cdn.pixabay.com/video/2019/04/24/23041-332495908_small.jpg"
-      },
-      {
-        "id": "pixabay-29748",
-        "link": "https://cdn.pixabay.com/video/2019/12/02/29748-377510658_large.mp4",
-        "dur": 30,
-        "url": "https://pixabay.com/videos/id-29748/",
-        "vertical": false,
-        "tags": "Lord Street, Liverpool, pedestrian street, shopping, pedestrian, city centre, England, Merseyside, United Kingdom, street, autumn, crowd, walking, shop, storefront, architecture, urban, travel, shopping bag, overcast",
-        "thumb": "https://cdn.pixabay.com/video/2019/12/02/29748-377510658_large.jpg"
-      },
-      {
-        "id": "pixabay-37241",
-        "link": "https://cdn.pixabay.com/video/2020/04/26/37241-413536393_large.mp4",
-        "dur": 26,
-        "url": "https://pixabay.com/videos/id-37241/",
-        "vertical": false,
-        "tags": "Istanbul, Turkey, pedestrian street, street, pedestrian, walking, tram track, avenue, historic architecture, building, facade, storefront, shop, city center, urban, tourism, daytime, blue sky, low angle, forward movement",
-        "thumb": "https://cdn.pixabay.com/video/2020/04/26/37241-413536393_large.jpg"
-      },
-      {
-        "id": "pixabay-216979",
-        "link": "https://cdn.pixabay.com/video/2024/06/16/216979_small.mp4",
-        "dur": 5,
-        "url": "https://pixabay.com/videos/id-216979/",
-        "vertical": true,
-        "tags": "train, commuter train, railway, elevated railway, pedestrian, crowd, crosswalk, city, Tokyo, Japan, urban, street, commute, shopping, storefront, traffic, power line, daylight, walking, public transport",
-        "thumb": "https://cdn.pixabay.com/video/2024/06/16/216979_small.jpg"
-      },
-      {
-        "id": "pixabay-28207",
-        "link": "https://cdn.pixabay.com/video/2019/10/23/28207-368763905_large.mp4",
-        "dur": 16,
-        "url": "https://pixabay.com/videos/id-28207/",
-        "vertical": false,
-        "tags": "Venice, alley, street, tourist, pedestrian, shop, storefront, awning, architecture, Italy, urban, historic, building, narrow, walkway, poster, travel, crowd, sunlight, yellow, brick, European",
-        "thumb": "https://cdn.pixabay.com/video/2019/10/23/28207-368763905_large.jpg"
-      },
-      {
-        "id": "pixabay-171103",
-        "link": "https://cdn.pixabay.com/video/2023/07/11/171103-844787870_small.mp4",
-        "dur": 52,
-        "url": "https://pixabay.com/videos/id-171103/",
-        "vertical": false,
-        "tags": "street, Amsterdam, Netherlands, night, walking, crowd, pedestrian, storefront, shop, restaurant, neon light, historic building, tourism, nightlife, narrow street, city, urban, travel, illuminated, handheld video, city center",
-        "thumb": "https://cdn.pixabay.com/video/2023/07/11/171103-844787870_small.jpg"
-      },
-      {
-        "id": "pixabay-11097",
-        "link": "https://cdn.pixabay.com/video/2017/08/02/11097-228192354_large.mp4",
-        "dur": 17,
-        "url": "https://pixabay.com/videos/id-11097/",
-        "vertical": false,
-        "tags": "London, street, traffic, double-decker bus, bus, car, pedestrian, shop, storefront, urban, city, plaza, road, cloudy sky, overcast, streetlight, building, public transport, commuter, elevated view",
-        "thumb": "https://cdn.pixabay.com/video/2017/08/02/11097-228192354_large.jpg"
-      }
-    ],
-    "v": 2
-  },
-  "crowded street": {
-    "t": 1798746051.8270469,
-    "hits": [
-      {
-        "id": "pixabay-24603",
-        "link": "https://cdn.pixabay.com/video/2019/06/23/24603-344986224_small.mp4",
-        "dur": 9,
-        "url": "https://pixabay.com/videos/id-24603/",
-        "vertical": false,
-        "tags": "Seoul, night street, Korea, tourism, neon lights, nightlife, people walking, urban, shopping district, crowded, city, street signs, vibrant, city spirit, street shopping, colorful, animated, city energy, nighttime, bustle",
-        "thumb": "https://cdn.pixabay.com/video/2019/06/23/24603-344986224_small.jpg"
-      },
-      {
-        "id": "pixabay-27",
-        "link": "https://cdn.pixabay.com/video/2015/08/08/27-135712219_medium.mp4",
-        "dur": 35,
-        "url": "https://pixabay.com/videos/id-27/",
-        "vertical": false,
-        "tags": "Stockholm, river, street, busy, city, night, Sweden, lights, cars, traffic, nightlife, streets, dark, town, crowded, building, bridge, urban, architecture, skyline",
-        "thumb": ""
-      },
-      {
-        "id": "pixabay-3627",
-        "link": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.mp4",
-        "dur": 16,
-        "url": "https://pixabay.com/videos/id-3627/",
-        "vertical": false,
-        "tags": "shoes, walking, feet, legs, crowd, people, city, urban, movement, footwear, street, busy, activity, fashion, sidewalk, shopping, outdoors, daylight, casual, stroll",
-        "thumb": "https://cdn.pixabay.com/video/2016/06/27/3627-172488393_large.jpg"
-      },
-      {
-        "id": "pixabay-958",
-        "link": "https://cdn.pixabay.com/video/2015/10/12/958-142611973_medium.mp4",
-        "dur": 11,
-        "url": "https://pixabay.com/videos/id-958/",
-        "vertical": false,
-        "tags": "roller skate, quad skate, roller skating, shoelace, boot, wheel, hand, preparation, sport, recreation, urban, square, Warsaw, Poland, Royal Castle, Sigismund's Column, historic architecture, yellow, close-up, travel",
-        "thumb": ""
-      },
-      {
-        "id": "pixabay-23258",
-        "link": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_small.mp4",
-        "dur": 18,
-        "url": "https://pixabay.com/videos/id-23258/",
-        "vertical": false,
-        "tags": "seoul, people, night, cityscape, illuminated, urban, market, tourism, crowd, street, evening, colorful, lights, korea, bustling, shopping, signage, asia, nightlife, vendors",
-        "thumb": "https://cdn.pixabay.com/video/2019/05/03/23258-334228230_small.jpg"
-      },
-      {
-        "id": "pixabay-21782",
-        "link": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.mp4",
-        "dur": 44,
-        "url": "https://pixabay.com/videos/id-21782/",
-        "vertical": false,
-        "tags": "walking, busy, people, bicycle, street, crowd, shoes, pavement, movement, urban, city, commute, footsteps, sidewalk, activity, outdoors, lifestyle, travel, daily, motion",
-        "thumb": "https://cdn.pixabay.com/video/2019/03/04/21782-321298091_large.jpg"
-      },
-      {
-        "id": "pixabay-53902",
-        "link": "https://cdn.pixabay.com/video/2020/10/31/53902-476396222_large.mp4",
-        "dur": 5,
-        "url": "https://pixabay.com/videos/id-53902/",
-        "vertical": false,
-        "tags": "traffic, city, drone, transportation, crowd, driving, megalopolis, urban, street, car, sunset, evening, Switzerland, sunlight, buildings, architecture, aerial, road, congestion, commute",
-        "thumb": "https://cdn.pixabay.com/video/2020/10/31/53902-476396222_large.jpg"
-      },
-      {
-        "id": "pixabay-1643",
-        "link": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.mp4",
-        "dur": 14,
-        "url": "https://pixabay.com/videos/id-1643/",
-        "vertical": false,
-        "tags": "India, street, market, busy, crowd, urban, city, alley, people, culture, road, men, women, bike, vendors, architecture, shop, evening, daily life",
-        "thumb": "https://cdn.pixabay.com/video/2015/12/11/1643-148614430_medium.jpg"
-      },
-      {
-        "id": "pixabay-32287",
-        "link": "https://cdn.pixabay.com/video/2020/02/13/32287-391434445_large.mp4",
-        "dur": 7,
-        "url": "https://pixabay.com/videos/id-32287/",
-        "vertical": false,
-        "tags": "street, Bangalore, India, Karnataka, pedestrian, shop, storefront, sign, temple, shrine, urban, market, sidewalk, crowd, walking, scooter, traffic, commercial district, sunlight, street scene",
-        "thumb": "https://cdn.pixabay.com/video/2020/02/13/32287-391434445_large.jpg"
-      },
-      {
-        "id": "pixabay-30951",
-        "link": "https://cdn.pixabay.com/video/2020/01/06/30951-383991408_large.mp4",
-        "dur": 20,
-        "url": "https://pixabay.com/videos/id-30951/",
-        "vertical": false,
-        "tags": "Bangkok, Thailand, city, traffic, traffic-jam, street, road, vehicle, car, taxi, bus, truck, motorcycle, tuk-tuk, pedestrian, elevated-rail, skytrain, overpass, building, billboard, urban, daylight, elevated-view",
-        "thumb": "https://cdn.pixabay.com/video/2020/01/06/30951-383991408_large.jpg"
-      },
-      {
-        "id": "pixabay-24602",
-        "link": "https://cdn.pixabay.com/video/2019/06/23/24602-344986228_small.mp4",
-        "dur": 9,
-        "url": "https://pixabay.com/videos/id-24602/",
-        "vertical": false,
-        "tags": "Seoul, night, street, Korea, tourism, neon, street-food, food-stall, vendor, people, busy, urban, city-life, lights, nightlife, crowd, shopping, dining, food-market, vibrant",
-        "thumb": "https://cdn.pixabay.com/video/2019/06/23/24602-344986228_small.jpg"
-      },
-      {
-        "id": "pixabay-28889",
-        "link": "https://cdn.pixabay.com/video/2019/11/08/28889-372617786_large.mp4",
-        "dur": 31,
-        "url": "https://pixabay.com/videos/id-28889/",
-        "vertical": false,
-        "tags": "Liverpool, Lord Street, pedestrian street, shopping street, city, urban, England, United Kingdom, architecture, storefront, building, pedestrian, crowd, walking, stroller, retail, tourism, overcast, paved street, street scene",
-        "thumb": "https://cdn.pixabay.com/video/2019/11/08/28889-372617786_large.jpg"
-      },
-      {
-        "id": "pixabay-27999",
-        "link": "https://cdn.pixabay.com/video/2019/10/16/27999-366978301_large.mp4",
-        "dur": 10,
-        "url": "https://pixabay.com/videos/id-27999/",
-        "vertical": false,
-        "tags": "The Hague, Netherlands, shopping, street, urban, cityscape, stores, people, walking, shops, buildings, timelapse, daytime, crowd, retail, fashion, browsing, small-street, urban-life, busy",
-        "thumb": "https://cdn.pixabay.com/video/2019/10/16/27999-366978301_large.jpg"
-      },
-      {
-        "id": "pixabay-181114",
-        "link": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_small.mp4",
-        "dur": 10,
-        "url": "https://pixabay.com/videos/id-181114/",
-        "vertical": false,
-        "tags": "traffic, crowd, crossing, crosswalk, japan, tokyo, shibuya, urban, street, people, skyscrapers, cityscape, light, movement, pedestrians, commercial, busy, travel, architecture, intersection",
-        "thumb": "https://cdn.pixabay.com/video/2023/09/18/181114-865745500_small.jpg"
-      },
-      {
-        "id": "pixabay-1694",
-        "link": "https://cdn.pixabay.com/video/2015/12/18/1694-149530466_large.mp4",
-        "dur": 20,
-        "url": "https://pixabay.com/videos/id-1694/",
-        "vertical": false,
-        "tags": "street, walking, crowd, people, urban, city, blurred, motion, life, travel, traffic, downtown, pedestrian, unrecognizable, bokeh, business, group, busy, blur, sidewalk",
-        "thumb": "https://cdn.pixabay.com/video/2015/12/18/1694-149530466_large.jpg"
-      },
-      {
-        "id": "pixabay-1034",
-        "link": "https://cdn.pixabay.com/video/2015/10/16/1034-142621321_large.mp4",
-        "dur": 15,
-        "url": "https://pixabay.com/videos/id-1034/",
-        "vertical": false,
-        "tags": "street market, pedestrian, crowd, walking, shopping, urban, city, blur, beautiful wallpaper, bokeh, out-of-focus, shallow-depth-of-field, street, storefront, lifestyle, motion, background, daylight, public space, sidewalk, bazaar, commercial-district, human",
-        "thumb": "https://cdn.pixabay.com/video/2015/10/16/1034-142621321_large.jpg"
-      },
-      {
-        "id": "pixabay-148501",
-        "link": "https://cdn.pixabay.com/video/2023/01/29/148501-794344007_small.mp4",
-        "dur": 14,
-        "url": "https://pixabay.com/videos/id-148501/",
-        "vertical": false,
-        "tags": "street market, market, Verona, Italy, pedestrian street, walking, shopper, tourist, clothing, souvenir, market stall, canopy, outdoor, shopping, historic building, city, travel, accessory, crowd, European",
-        "thumb": "https://cdn.pixabay.com/video/2023/01/29/148501-794344007_small.jpg"
-      },
-      {
-        "id": "pixabay-3630",
-        "link": "https://cdn.pixabay.com/video/2016/06/27/3630-172488409_large.mp4",
-        "dur": 15,
-        "url": "https://pixabay.com/videos/id-3630/",
-        "vertical": false,
-        "tags": "crosswalk, crowd, people, busy, city, street, pedestrians, urban, walking, traffic, cars, daytime, bustling, metropolitan, commute, intersection, rush-hour, sidewalk, architecture, movement",
-        "thumb": "https://cdn.pixabay.com/video/2016/06/27/3630-172488409_large.jpg"
-      },
-      {
-        "id": "pixabay-999",
-        "link": "https://cdn.pixabay.com/video/2015/10/16/999-142621149_large.mp4",
-        "dur": 14,
-        "url": "https://pixabay.com/videos/id-999/",
-        "vertical": false,
-        "tags": "city, people, walking, shopping, urban, business, person, lifestyle, women, blurred, town, motion, crowd, men, building, modern, blur, bokeh, street, pedestrian",
-        "thumb": "https://cdn.pixabay.com/video/2015/10/16/999-142621149_large.jpg"
-      },
-      {
-        "id": "pixabay-34411",
-        "link": "https://cdn.pixabay.com/video/2020/03/27/34411-402333375_large.mp4",
-        "dur": 17,
-        "url": "https://pixabay.com/videos/id-34411/",
-        "vertical": false,
-        "tags": "crowd, dancing, party, music, young, teenagers, street, public, people, city, dance, happy, joy, women, men, night, festivity, celebration, social, outdoors",
-        "thumb": "https://cdn.pixabay.com/video/2020/03/27/34411-402333375_large.jpg"
-      }
-    ],
-    "v": 2
-  },
-  "writing with pen": {
-    "t": 1798746052.0901606,
-    "hits": [
-      {
-        "id": "pixabay-4952",
-        "link": "https://cdn.pixabay.com/video/2016/09/05/4952-181538531_large.mp4",
-        "dur": 16,
-        "url": "https://pixabay.com/videos/id-4952/",
-        "vertical": false,
-        "tags": "writing, notebook, pen, girl, hands, diary, journal, bear, soft-toy, striped-shirt, red-nail-polish, orange-pen, paper, creative, desk, notes, study, personal, expression, child",
-        "thumb": "https://cdn.pixabay.com/video/2016/09/05/4952-181538531_large.jpg"
-      },
-      {
-        "id": "pixabay-2340",
-        "link": "https://cdn.pixabay.com/video/2016/02/29/2340-157269921_large.mp4",
-        "dur": 44,
-        "url": "https://pixabay.com/videos/id-2340/",
-        "vertical": false,
-        "tags": "meeting, planning, business, team, office, teamwork, discussion, group, corporate, notebook, camera, pen, strategy, workspace, notepad, brainstorming, writing, idea, organization, potted plant",
-        "thumb": "https://cdn.pixabay.com/video/2016/02/29/2340-157269921_large.jpg"
-      },
-      {
-        "id": "pixabay-107240",
-        "link": "https://cdn.pixabay.com/video/2022/02/09/107240-678130070_small.mp4",
-        "dur": 20,
-        "url": "https://pixabay.com/videos/id-107240/",
-        "vertical": false,
-        "tags": "writing, vintage, ink, pen, poetry, retro, calligraphy, fountain-pen, ink-bottle, artistic, handwriting, script, manuscript, quill, lamp, artistic-shot, letter, craftsmanship, old-fashioned, desk",
-        "thumb": "https://cdn.pixabay.com/video/2022/02/09/107240-678130070_small.jpg"
-      },
-      {
-        "id": "pixabay-107242",
-        "link": "https://cdn.pixabay.com/video/2022/02/09/107242-678130077_small.mp4",
-        "dur": 9,
-        "url": "https://pixabay.com/videos/id-107242/",
-        "vertical": false,
-        "tags": "ink, ink bottle, fountain pen, dip pen, pen nib, glass, bottle, writing, stationery, vintage, retro, macro, close-up, dipping, ink refill, liquid, amber, black, still life, warm light",
-        "thumb": "https://cdn.pixabay.com/video/2022/02/09/107242-678130077_small.jpg"
-      },
-      {
-        "id": "pixabay-8256",
-        "link": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_large.mp4",
-        "dur": 15,
-        "url": "https://pixabay.com/videos/id-8256/",
-        "vertical": false,
-        "tags": "pencil, hand, writing, paper, creativity, office, education, notes, school, author, study, idea, homework, letter, pen, table, stationery, workspace, focus, task",
-        "thumb": "https://cdn.pixabay.com/video/2017/03/08/8256-207598612_large.jpg"
-      },
-      {
-        "id": "pixabay-80",
-        "link": "https://cdn.pixabay.com/video/2015/08/08/80-135733160_large.mp4",
-        "dur": 11,
-        "url": "https://pixabay.com/videos/id-80/",
-        "vertical": false,
-        "tags": "school, scribble, student, drawing, notepad, sketchbook, pupil, learning, pen, write, doodle, hand, paper, notebook, desk, education, art, creativity, pencil, writing",
-        "thumb": "https://cdn.pixabay.com/video/2015/08/08/80-135733160_large.jpg"
-      },
-      {
-        "id": "pixabay-131993",
-        "link": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_large.mp4",
-        "dur": 23,
-        "url": "https://pixabay.com/videos/id-131993/",
-        "vertical": false,
-        "tags": "hand, writing, pen, ballpoint pen, paper, handwriting, study, education, school, homework, student, learning, document, note, desk, close-up, concentration, indoors, black, sheet, movement, shallow depth of field",
-        "thumb": "https://cdn.pixabay.com/video/2022/09/20/131993-751915314_large.jpg"
-      },
-      {
-        "id": "pixabay-26771",
-        "link": "https://cdn.pixabay.com/video/2019/09/11/26771-359604145_large.mp4",
-        "dur": 41,
-        "url": "https://pixabay.com/videos/id-26771/",
-        "vertical": false,
-        "tags": "writing, pen, notebook, desk, handwriting, study, literature, office, creativity, reflection, expression, author, journal, note, manuscript, focus, mindfulness, concentration, routine, quiet",
-        "thumb": "https://cdn.pixabay.com/video/2019/09/11/26771-359604145_large.jpg"
-      },
-      {
-        "id": "pixabay-296169",
-        "link": "https://cdn.pixabay.com/video/2025/08/08/296169_small.mp4",
-        "dur": 7,
-        "url": "https://pixabay.com/videos/id-296169/",
-        "vertical": false,
-        "tags": "student, education, school, classroom, study, learning, writing, notebook, textbook, pen, pencil, desk, exam, concentration, woman, group, academic, lesson, homework, reading",
-        "thumb": "https://cdn.pixabay.com/video/2025/08/08/296169_small.jpg"
-      },
-      {
-        "id": "pixabay-12040",
-        "link": "https://cdn.pixabay.com/video/2017/09/17/12040-236265335_large.mp4",
-        "dur": 10,
-        "url": "https://pixabay.com/videos/id-12040/",
-        "vertical": false,
-        "tags": "notebook, textbook, writing, pen, homework, study, hand, education, note-taking, student, desk, learning, school, pages, paper, book, research, academic, task, assignment",
-        "thumb": "https://cdn.pixabay.com/video/2017/09/17/12040-236265335_large.jpg"
-      },
-      {
-        "id": "pixabay-131990",
-        "link": "https://cdn.pixabay.com/video/2022/09/20/131990-751915304_large.mp4",
-        "dur": 24,
-        "url": "https://pixabay.com/videos/id-131990/",
-        "vertical": false,
-        "tags": "student, writing, studying, notebook, pen, handwriting, education, homework, learning, school, desk, hand, close-up, concentration, assignment, note-taking, paper, stationery, study session, indoors",
-        "thumb": "https://cdn.pixabay.com/video/2022/09/20/131990-751915304_large.jpg"
-      },
-      {
-        "id": "pixabay-131989",
-        "link": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_large.mp4",
-        "dur": 19,
-        "url": "https://pixabay.com/videos/id-131989/",
-        "vertical": false,
-        "tags": "writing, studying, working, desk, office, sitting, man, task, problem, student, school, notebook, pen, focus, learning, education, concentration, hands, casual, activity",
-        "thumb": "https://cdn.pixabay.com/video/2022/09/20/131989-751915301_large.jpg"
-      },
-      {
-        "id": "pixabay-131992",
-        "link": "https://cdn.pixabay.com/video/2022/09/20/131992-751915309_large.mp4",
-        "dur": 9,
-        "url": "https://pixabay.com/videos/id-131992/",
-        "vertical": false,
-        "tags": "ballpoint pen, pen, writing, ink, paper, blank paper, stationery, office, study, education, desk, close-up, shallow depth of field, focus, black, blue, white, horizontal, still life, schoolwork, work tool",
-        "thumb": "https://cdn.pixabay.com/video/2022/09/20/131992-751915309_large.jpg"
-      },
-      {
-        "id": "pixabay-49813",
-        "link": "https://cdn.pixabay.com/video/2020/09/13/49813-458438871_large.mp4",
-        "dur": 12,
-        "url": "https://pixabay.com/videos/id-49813/",
-        "vertical": false,
-        "tags": "doctor, writing, appointment, stethoscope, health, prescription, clipboard, gloves, hospital, patient, bed, medical, nurse, notes, pen, healthcare, treatment, clinic, doctor's-office, examination",
-        "thumb": "https://cdn.pixabay.com/video/2020/09/13/49813-458438871_large.jpg"
-      },
-      {
-        "id": "pixabay-145428",
-        "link": "https://cdn.pixabay.com/video/2023/01/05/145428-787039445_small.mp4",
-        "dur": 13,
-        "url": "https://pixabay.com/videos/id-145428/",
-        "vertical": false,
-        "tags": "student, study, writing, notebook, book, education, homework, learning, concentration, desk, pencil, bookshelf, desk lamp, study room, houseplant, indoor, warm light, knowledge, school, stationery",
-        "thumb": "https://cdn.pixabay.com/video/2023/01/05/145428-787039445_small.jpg"
-      },
-      {
-        "id": "pixabay-130209",
-        "link": "https://cdn.pixabay.com/video/2022/09/04/130209-748134173_large.mp4",
-        "dur": 15,
-        "url": "https://pixabay.com/videos/id-130209/",
-        "vertical": false,
-        "tags": "woman, tablet, stylus, writing, note-taking, drawing, touchscreen, digital, technology, hand, sitting, creativity, productivity, work, indoor, shirt, close-up, mobile-device, electronic-pen, concentration",
-        "thumb": "https://cdn.pixabay.com/video/2022/09/04/130209-748134173_large.jpg"
-      },
-      {
-        "id": "pixabay-9085",
-        "link": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_large.mp4",
-        "dur": 15,
-        "url": "https://pixabay.com/videos/id-9085/",
-        "vertical": false,
-        "tags": "calendar, planner, appointment, reminder, date, hand, writing, handwriting, pen, marker, schedule, notebook, page, paper, spiral-bound, organization, planning, close-up, stationery, Save the date",
-        "thumb": "https://cdn.pixabay.com/video/2017/05/10/9085-217588573_large.jpg"
-      },
-      {
-        "id": "pixabay-107243",
-        "link": "https://cdn.pixabay.com/video/2022/02/09/107243-678130082_small.mp4",
-        "dur": 24,
-        "url": "https://pixabay.com/videos/id-107243/",
-        "vertical": false,
-        "tags": "ink, ink-bottle, candle, flame, match, hand, lighting, writing, fountain-pen, vintage, nostalgia, still-life, warm-light, wood, antique, desk, dark, close-up, shallow-depth-of-field, glass-bottle",
-        "thumb": "https://cdn.pixabay.com/video/2022/02/09/107243-678130082_small.jpg"
-      },
-      {
-        "id": "pixabay-41121",
-        "link": "https://cdn.pixabay.com/video/2020/06/04/41121-427876237_large.mp4",
-        "dur": 13,
-        "url": "https://pixabay.com/videos/id-41121/",
-        "vertical": false,
-        "tags": "book, fountain pen, notebook, pages, reading, literature, writing, glasses, eyewear, stationery, desk, learning, study, vintage, closeup, focus, text, black and white, pattern, red",
-        "thumb": "https://cdn.pixabay.com/video/2020/06/04/41121-427876237_large.jpg"
-      },
-      {
-        "id": "pixabay-140804",
-        "link": "https://cdn.pixabay.com/video/2022/11/28/140804-776043750_small.mp4",
-        "dur": 12,
-        "url": "https://pixabay.com/videos/id-140804/",
-        "vertical": false,
-        "tags": "student, man, reading, writing, book, library, study, learning, education, concentration, desk, bookshelf, pen, notebook, indoors, reading-room, research, lamp, plant, mug, quiet",
-        "thumb": "https://cdn.pixabay.com/video/2022/11/28/140804-776043750_small.jpg"
-      }
-    ],
-    "v": 2
-  },
   "baker hands kneading dough": {
     "t": 1798746598.8404148,
     "hits": [
@@ -75043,6 +73555,1680 @@
         "vertical": false,
         "tags": "zoo, animals, lion, meat, eating, predator, wildlife, nature, feeding, Africa, mane, outdoors, grass, rocky, daylight, carnivore, safari, natural, observation, zoology",
         "thumb": "https://cdn.pixabay.com/video/2019/11/13/29044-373138314_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "ice cream parlor": {
+    "t": 1798832527.6748364,
+    "hits": [
+      {
+        "id": "pixabay-1409",
+        "link": "https://cdn.pixabay.com/video/2015/11/27/1409-147170113_medium.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-1409/",
+        "vertical": false,
+        "tags": "mountaineering, ice climbing, ice climber, ice, Himalayas, clouds, mountain, ice pick, ice axe, adventure, climbing, extreme sports, cold, altitude, height, crampons, spurs, outdoor, winter, exploration",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-222120",
+        "link": "https://cdn.pixabay.com/video/2024/07/20/222120_small.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-222120/",
+        "vertical": false,
+        "tags": "ice cream, ice cream bar, chocolate, chocolate coating, dessert, melting, hot pan, heat, bubble, sizzling, close-up, macro, food, sweet, topping, nut, brown, liquid, cooking, frozen dessert, texture, hot surface, chocolate bar, ice cream melting",
+        "thumb": "https://cdn.pixabay.com/video/2024/07/20/222120_small.jpg"
+      },
+      {
+        "id": "pixabay-21",
+        "link": "https://cdn.pixabay.com/video/2015/08/07/21-135711412_medium.mp4",
+        "dur": 45,
+        "url": "https://pixabay.com/videos/id-21/",
+        "vertical": false,
+        "tags": "ice, cold, winter, frozen, river, water, shore, lake, icy, icicles, ice-floes, sheets-of-ice, floating, freezing, sunset, beautiful, atmosphere, evening, outdoors, natural",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-7141",
+        "link": "https://cdn.pixabay.com/video/2017/01/07/7141-198606872_large.mp4",
+        "dur": 40,
+        "url": "https://pixabay.com/videos/id-7141/",
+        "vertical": false,
+        "tags": "soap bubble, freezing, winter, cold, icy, ice, frozen, frost, blue, wintery, crystals, nature, bubble, branch, delicate, transparent, sparkle, outdoors, reflection, ice crystal",
+        "thumb": "https://cdn.pixabay.com/video/2017/01/07/7141-198606872_large.jpg"
+      },
+      {
+        "id": "pixabay-1194",
+        "link": "https://cdn.pixabay.com/video/2015/10/27/1194-143842667_tiny.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-1194/",
+        "vertical": false,
+        "tags": "water, massage, back, woman, therapist, wellness, relaxation, spa, treatment, muscle, recovery, health, body, hand, touch, pool, turquoise, fitness, care, close-up, back massage, sports massage",
+        "thumb": "https://cdn.pixabay.com/video/2015/10/27/1194-143842667_tiny.jpg"
+      },
+      {
+        "id": "pixabay-149479",
+        "link": "https://cdn.pixabay.com/video/2023/02/05/149479-796105907_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-149479/",
+        "vertical": false,
+        "tags": "women, girls, ice-cream, park, eating, sunglasses, summer, nature, outdoors, friends, enjoyment, sunshine, leisure, casual, smiles, relaxation, dessert, trees, happy, warm",
+        "thumb": "https://cdn.pixabay.com/video/2023/02/05/149479-796105907_large.jpg"
+      },
+      {
+        "id": "pixabay-336603",
+        "link": "https://cdn.pixabay.com/video/2026/02/25/336603_small.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-336603/",
+        "vertical": true,
+        "tags": "winter, snow, nature, cold, frost, trees, bridge, white, ice, frozen, wintry, pathway, forest, wooden, scenic, outdoors, peaceful, wintertime, serene, chilly",
+        "thumb": "https://cdn.pixabay.com/video/2026/02/25/336603_small.jpg"
+      },
+      {
+        "id": "pixabay-91545",
+        "link": "https://cdn.pixabay.com/video/2021/10/10/91545-635675488_small.mp4",
+        "dur": 40,
+        "url": "https://pixabay.com/videos/id-91545/",
+        "vertical": false,
+        "tags": "mountains, alps, fog, snow, clouds, winter, skiing, cold, frost, ice, titlis, panorama, tourism, outdoors, nature, landscape, switzerland, scenic, majestic, travel",
+        "thumb": "https://cdn.pixabay.com/video/2021/10/10/91545-635675488_small.jpg"
+      },
+      {
+        "id": "pixabay-327101",
+        "link": "https://cdn.pixabay.com/video/2026/01/11/327101_small.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-327101/",
+        "vertical": false,
+        "tags": "penguin, nature, animal, wildlife, antarctica, kawaii, fauna, winter, birds, snow, cold, outdoors, ice, landscape, natural, wild, polar, rock, adorable",
+        "thumb": "https://cdn.pixabay.com/video/2026/01/11/327101_small.jpg"
+      },
+      {
+        "id": "pixabay-236893",
+        "link": "https://cdn.pixabay.com/video/2024/10/18/236893_small.mp4",
+        "dur": 23,
+        "url": "https://pixabay.com/videos/id-236893/",
+        "vertical": false,
+        "tags": "drone, landscape, greenland, iceberg, sea, arctic, ice, fjord, boat, polar, winter, cold, change, environment, earth, navigation, nature, glacier, climate",
+        "thumb": "https://cdn.pixabay.com/video/2024/10/18/236893_small.jpg"
+      },
+      {
+        "id": "pixabay-385077",
+        "link": "https://cdn.pixabay.com/video/2026/10/25/385077_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-385077/",
+        "vertical": false,
+        "tags": "glacier, landscape, ice, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icy, cloudy, overcast, wilderness, environment, cold, remote",
+        "thumb": "https://cdn.pixabay.com/video/2026/10/25/385077_small.jpg"
+      },
+      {
+        "id": "pixabay-328167",
+        "link": "https://cdn.pixabay.com/video/2026/01/16/328167_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-328167/",
+        "vertical": false,
+        "tags": "moose, wildlife, nature, forest, snow, animals, outdoors, antlers, winter, cold, wilderness, natural, ice, woodland, fauna, forest, quiet, peaceful, serene, majestic",
+        "thumb": "https://cdn.pixabay.com/video/2026/01/16/328167_small.jpg"
+      },
+      {
+        "id": "pixabay-199958",
+        "link": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_medium.mp4",
+        "dur": 23,
+        "url": "https://pixabay.com/videos/id-199958/",
+        "vertical": false,
+        "tags": "mountain, Himalayas, snow, cliff, landscape, winter, frozen, ice, travel, scenic, nature, remote, rugged, sky, outdoor, wilderness, majestic, natural, rock, adventure",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/09/199958-911694865_medium.jpg"
+      },
+      {
+        "id": "pixabay-154726",
+        "link": "https://cdn.pixabay.com/video/2023/03/14/154726-808562497_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-154726/",
+        "vertical": false,
+        "tags": "waterfall, ice, water, melting, cold, spring, landscape, nature, snow, rock, freeze, cascade, flow, outdoors, white, temperature, cliff, scenic, natural, formation",
+        "thumb": "https://cdn.pixabay.com/video/2023/03/14/154726-808562497_small.jpg"
+      },
+      {
+        "id": "pixabay-348057",
+        "link": "https://cdn.pixabay.com/video/2026/04/21/348057_small.mp4",
+        "dur": 22,
+        "url": "https://pixabay.com/videos/id-348057/",
+        "vertical": false,
+        "tags": "geothermal, iceland, nature, steam, landscape, mountain, waterfall, snow, winter, cold, frozen, ice, cliffs, blue sky, river, mist, scenic, outdoors, tranquil, natural beauty",
+        "thumb": "https://cdn.pixabay.com/video/2026/04/21/348057_small.jpg"
+      },
+      {
+        "id": "pixabay-15245",
+        "link": "https://cdn.pixabay.com/video/2018/03/29/15245-262576412_large.mp4",
+        "dur": 23,
+        "url": "https://pixabay.com/videos/id-15245/",
+        "vertical": false,
+        "tags": "winter, waterfall, ice, nature, water, river, snow, cold, landscape, natural, white, frost, blue, outdoor, freeze, cascade, quebec, bridge, forest, aerial",
+        "thumb": "https://cdn.pixabay.com/video/2018/03/29/15245-262576412_large.jpg"
+      },
+      {
+        "id": "pixabay-345020",
+        "link": "https://cdn.pixabay.com/video/2026/04/07/345020_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-345020/",
+        "vertical": false,
+        "tags": "winter, snow, nature, ice, landscape, mountain, blizzard, cold, wilderness, rural, wind, snowstorm, outdoors, white, freezing, overcast, chill, weather, storm, serene",
+        "thumb": "https://cdn.pixabay.com/video/2026/04/07/345020_small.jpg"
+      },
+      {
+        "id": "pixabay-213351",
+        "link": "https://cdn.pixabay.com/video/2024/05/23/213351_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-213351/",
+        "vertical": false,
+        "tags": "iceberg, glacier, sea, ice, Antarctica, polar landscape, ice floe, meltwater, water reflection, seascape, frozen, cold, wilderness, remote, nature, blue ice, floating ice, coastline, calm water, ice landscape",
+        "thumb": "https://cdn.pixabay.com/video/2024/05/23/213351_large.jpg"
+      },
+      {
+        "id": "pixabay-7105",
+        "link": "https://cdn.pixabay.com/video/2017/01/07/7105-198553615_large.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-7105/",
+        "vertical": false,
+        "tags": "frozen, bubble, ice, formation, winter, crystal, pattern, cold, sphere, double-bubble, backlight, outdoors, nature, frost, chilly, magic, enchanting, sparkling, transparent, snowflake",
+        "thumb": "https://cdn.pixabay.com/video/2017/01/07/7105-198553615_large.jpg"
+      },
+      {
+        "id": "pixabay-204803",
+        "link": "https://cdn.pixabay.com/video/2024/03/20/204803-925552205_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-204803/",
+        "vertical": false,
+        "tags": "peony, flower, white, petal, bloom, close-up, macro, floral, blossom, cream, soft-focus, bokeh, delicate, elegance, romance, spring, botanical, ornamental, nature, freshness",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/20/204803-925552205_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "cordoba argentina": {
+    "t": 1798832527.9330533,
+    "hits": [
+      {
+        "id": "pixabay-131375",
+        "link": "https://cdn.pixabay.com/video/2022/09/15/131375-750216820_small.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-131375/",
+        "vertical": false,
+        "tags": "architecture, tower, city, building, cordoba, argentina, drone",
+        "thumb": "https://cdn.pixabay.com/video/2022/09/15/131375-750216820_small.jpg"
+      },
+      {
+        "id": "pixabay-131376",
+        "link": "https://cdn.pixabay.com/video/2022/09/15/131376-750216822_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-131376/",
+        "vertical": false,
+        "tags": "Córdoba, Argentina, city, cityscape, aerial-view, drone, skyline, high-rise, building, architecture, park, landmark, monument, urban, road, daylight, haze, South America, panorama, urban-sprawl, modern-architecture, Faro del Bicentenario",
+        "thumb": "https://cdn.pixabay.com/video/2022/09/15/131376-750216822_small.jpg"
+      },
+      {
+        "id": "pixabay-132293",
+        "link": "https://cdn.pixabay.com/video/2022/09/23/132293-753186472_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-132293/",
+        "vertical": false,
+        "tags": "city, cityscape, aerial, drone, sunset, dusk, panorama, panoramic, urban, building, architecture, skyline, horizon, evening, golden-hour, sunlight, sky, cloud, road, residential-area, Córdoba, Argentina, South-America",
+        "thumb": "https://cdn.pixabay.com/video/2022/09/23/132293-753186472_small.jpg"
+      },
+      {
+        "id": "pixabay-206883",
+        "link": "https://cdn.pixabay.com/video/2024/04/04/206883_medium.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-206883/",
+        "vertical": false,
+        "tags": "country road, scenic road, argentine countryside, drone aerial view, dawn landscape, rural argentina, sunrise over fields, tranquil morning, dawn, serene, nature, landscape, Lincoln, Argentina, Buenos Aires Province",
+        "thumb": "https://cdn.pixabay.com/video/2024/04/04/206883_medium.jpg"
+      },
+      {
+        "id": "pixabay-19309",
+        "link": "https://cdn.pixabay.com/video/2018/11/12/19309-300877493_large.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-19309/",
+        "vertical": false,
+        "tags": "Puerto Madero, Buenos Aires, Argentina, South America, cityscape, skyline, sunset, twilight, aerial view, drone, bridge, Puente de la Mujer, waterfront, waterway, reflection, architecture, skyscraper, promenade, pedestrian, calm water, city",
+        "thumb": "https://cdn.pixabay.com/video/2018/11/12/19309-300877493_large.jpg"
+      },
+      {
+        "id": "pixabay-260552",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260552_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-260552/",
+        "vertical": true,
+        "tags": "waterfall, brazil, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, cataratas, iguaçu, wild, nature",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260552_small.jpg"
+      },
+      {
+        "id": "pixabay-260535",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260535_tiny.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-260535/",
+        "vertical": false,
+        "tags": "waterfall, brazil, nature, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, wild",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260535_tiny.jpg"
+      },
+      {
+        "id": "pixabay-350500",
+        "link": "https://cdn.pixabay.com/video/2026/05/04/350500_small.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-350500/",
+        "vertical": false,
+        "tags": "patagonia, argentina, chile, beautiful, landscape, scenic, horizon, nature, mountains, andes, south-america, sunrise, clouds, sun, light, color, dawn, sky, vista, morning",
+        "thumb": "https://cdn.pixabay.com/video/2026/05/04/350500_small.jpg"
+      },
+      {
+        "id": "pixabay-260550",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260550_small.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-260550/",
+        "vertical": false,
+        "tags": "waterfall, Iguazu, nature, river, Argentina, Brazil, landscape, cataracts, water, rainbow, mists, breathtaking, natural, travel, adventure, greenery, outdoors, scenic, wild, majestic",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260550_small.jpg"
+      },
+      {
+        "id": "pixabay-260545",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260545_small.mp4",
+        "dur": 5,
+        "url": "https://pixabay.com/videos/id-260545/",
+        "vertical": false,
+        "tags": "waterfall, brazil, water, nature, iguazu, river, argentina, landscape, cataracts, bridge, paraná, flow, spray, cataratas, iguaçu, impressive, wild, environment, rainbow, rocks",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260545_small.jpg"
+      },
+      {
+        "id": "pixabay-260537",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260537_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-260537/",
+        "vertical": true,
+        "tags": "waterfall, brazil, nature, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, wild",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260537_large.jpg"
+      },
+      {
+        "id": "pixabay-260549",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260549_small.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-260549/",
+        "vertical": false,
+        "tags": "waterfall, Brazil, nature, Iguazu, river, Argentina, landscape, cataracts, water, bridge, Paraná, flow, waterfalls, spray, Cataratas, Iguaçu, impressive, wild, environment, natural",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260549_small.jpg"
+      },
+      {
+        "id": "pixabay-260542",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260542_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-260542/",
+        "vertical": true,
+        "tags": "waterfall, brazil, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, nature, cataratas, impressively, wild",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260542_large.jpg"
+      },
+      {
+        "id": "pixabay-251704",
+        "link": "https://cdn.pixabay.com/video/2025/01/09/251704_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-251704/",
+        "vertical": false,
+        "tags": "sunflower, sunflower field, aerial view, drone footage, agriculture, crop, farmland, countryside, rural landscape, field, dirt road, intersection, green, Argentina, Lincoln, cultivation, farm, overhead, summer, rural road",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/09/251704_small.jpg"
+      },
+      {
+        "id": "pixabay-260540",
+        "link": "https://cdn.pixabay.com/video/2025/02/23/260540_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-260540/",
+        "vertical": false,
+        "tags": "waterfall, brazil, nature, iguazu, river, argentina, landscape, cataracts, water, bridge, paraná, flow, spray, wild",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/23/260540_large.jpg"
+      },
+      {
+        "id": "pixabay-254928",
+        "link": "https://cdn.pixabay.com/video/2025/01/27/254928_small.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-254928/",
+        "vertical": false,
+        "tags": "ocean, beach, shoreline, sand dunes, off-road tracks, argentina, aerial view, coastal landscape, city skyline, urban contrast, horizon, drone footage",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/27/254928_small.jpg"
+      },
+      {
+        "id": "pixabay-9464",
+        "link": "https://cdn.pixabay.com/video/2017/05/31/9464-865412844_large.mp4",
+        "dur": 55,
+        "url": "https://pixabay.com/videos/id-9464/",
+        "vertical": false,
+        "tags": "beach, ocean, wave, surfer, surfing, coastline, aerial, drone, city, seascape, sunset, cloudy sky, sand, rock, coastal city, apartment building, waterfront, Argentina, Mar del Plata, Atlantic Ocean",
+        "thumb": "https://cdn.pixabay.com/video/2017/05/31/9464-865412844_large.jpg"
+      },
+      {
+        "id": "pixabay-19308",
+        "link": "https://cdn.pixabay.com/video/2018/11/12/19308-300877485_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-19308/",
+        "vertical": false,
+        "tags": "river, aerial-view, drone, wetland, island, sandbar, water, riverbank, leafless-tree, woodland, forest, landscape, nature, bird, blue-water, Patagonia, Argentina, river-bend, river-island, floodplain, scenic",
+        "thumb": "https://cdn.pixabay.com/video/2018/11/12/19308-300877485_large.jpg"
+      },
+      {
+        "id": "pixabay-228351",
+        "link": "https://cdn.pixabay.com/video/2024/08/26/228351_small.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-228351/",
+        "vertical": false,
+        "tags": "cabildo, replica, Argentina, San Luis, La Punta, colonial architecture, historic building, aerial view, drone, landmark, cultural heritage, tourism, architecture, bell tower, clock, red tile roof, white facade, arcade, rural landscape, evening sky",
+        "thumb": "https://cdn.pixabay.com/video/2024/08/26/228351_small.jpg"
+      },
+      {
+        "id": "pixabay-228347",
+        "link": "https://cdn.pixabay.com/video/2024/08/26/228347_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-228347/",
+        "vertical": false,
+        "tags": "wind turbine, wind farm, renewable energy, wind power, clean energy, sustainable energy, power generation, landscape, countryside, aerial view, drone, field, rural area, technology, environment, blue sky, horizon, infrastructure, turbine blade, Argentina",
+        "thumb": "https://cdn.pixabay.com/video/2024/08/26/228347_small.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "small storefront": {
+    "t": 1798832528.2025673,
+    "hits": [
+      {
+        "id": "pixabay-115769",
+        "link": "https://cdn.pixabay.com/video/2022/05/02/115769-705553454_medium.mp4",
+        "dur": 25,
+        "url": "https://pixabay.com/videos/id-115769/",
+        "vertical": false,
+        "tags": "Ukraine, street, small-town, car, bicycle, cyclist, road, traffic, building, storefront, architecture, wet-road, puddle, overcast, pedestrian, statue, monument, flag, parking, sidewalk, moving-car-view, urban, market, road-sign",
+        "thumb": "https://cdn.pixabay.com/video/2022/05/02/115769-705553454_medium.jpg"
+      },
+      {
+        "id": "pixabay-10786",
+        "link": "https://cdn.pixabay.com/video/2017/07/23/10786-226624898_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-10786/",
+        "vertical": false,
+        "tags": "kiosk, shop, street-stall, storefront, market, mural, graffiti, colorful, hand-painted, urban, vendor, counter, service-window, beverage, bottle, sign, small-business, street, building, person",
+        "thumb": "https://cdn.pixabay.com/video/2017/07/23/10786-226624898_large.jpg"
+      },
+      {
+        "id": "pixabay-35209",
+        "link": "https://cdn.pixabay.com/video/2020/04/07/35209-407130600_large.mp4",
+        "dur": 61,
+        "url": "https://pixabay.com/videos/id-35209/",
+        "vertical": false,
+        "tags": "Missouri, United States, small town, downtown, main street, aerial view, drone, street, brick building, storefront, architecture, car, traffic, parking, waterfront, lake, summer, travel, daytime, forward movement",
+        "thumb": "https://cdn.pixabay.com/video/2020/04/07/35209-407130600_large.jpg"
+      },
+      {
+        "id": "pixabay-115766",
+        "link": "https://cdn.pixabay.com/video/2022/05/02/115766-705553437_large.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-115766/",
+        "vertical": false,
+        "tags": "town square, street, sidewalk, building, storefront, small town, pedestrian, car, parked car, traffic, cyclist, bicycle, autumn, overcast, bare tree, paving stone, public space, streetlamp, walking, city life, urban architecture",
+        "thumb": "https://cdn.pixabay.com/video/2022/05/02/115766-705553437_large.jpg"
+      },
+      {
+        "id": "pixabay-91503",
+        "link": "https://cdn.pixabay.com/video/2021/10/09/91503-637690526_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-91503/",
+        "vertical": false,
+        "tags": "river, pedestrian bridge, aerial view, drone, forest, tree, small town, road, building, storefront, rocky riverbed, landscape, travel, North Carolina, United States, mountain town, water, scenic, overhead, infrastructure",
+        "thumb": "https://cdn.pixabay.com/video/2021/10/09/91503-637690526_small.jpg"
+      },
+      {
+        "id": "pixabay-115785",
+        "link": "https://cdn.pixabay.com/video/2022/05/02/115785-705553525_large.mp4",
+        "dur": 44,
+        "url": "https://pixabay.com/videos/id-115785/",
+        "vertical": false,
+        "tags": "car, van, street, small-town, Ukraine, pedestrian, building, architecture, storefront, traffic, parking, wet-pavement, overcast, autumn, leafless-tree, sidewalk, town-square, walking, urban-scene, documentary",
+        "thumb": "https://cdn.pixabay.com/video/2022/05/02/115785-705553525_large.jpg"
+      },
+      {
+        "id": "pixabay-21723",
+        "link": "https://cdn.pixabay.com/video/2019/02/28/21723-320725678_large.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-21723/",
+        "vertical": false,
+        "tags": "robin, bird, forest, nature, spring, flying, feathers, animal, wildlife, perched, moss, woodland, brown, green, songbird, wing, avifauna, small, outdoors, watching",
+        "thumb": "https://cdn.pixabay.com/video/2019/02/28/21723-320725678_large.jpg"
+      },
+      {
+        "id": "pixabay-159627",
+        "link": "https://cdn.pixabay.com/video/2023/04/19/159627-819346937_small.mp4",
+        "dur": 25,
+        "url": "https://pixabay.com/videos/id-159627/",
+        "vertical": false,
+        "tags": "flowing, rocks, waterfall, stream, mossy, natural, landscape, serene, river, creek, lush, greenery, small, current, tranquil, scenic, nature, fresh, rushing",
+        "thumb": "https://cdn.pixabay.com/video/2023/04/19/159627-819346937_small.jpg"
+      },
+      {
+        "id": "pixabay-308073",
+        "link": "https://cdn.pixabay.com/video/2025/10/05/308073_small.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-308073/",
+        "vertical": false,
+        "tags": "bird, twig, natural, wildlife, perched, outdoor, sky, avian, branch, singing, watchful, feathered, small, serene, daylight, nature, flight, calm, beauty, environment",
+        "thumb": "https://cdn.pixabay.com/video/2025/10/05/308073_small.jpg"
+      },
+      {
+        "id": "pixabay-65438",
+        "link": "https://cdn.pixabay.com/video/2021/02/17/65438-514139134_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-65438/",
+        "vertical": false,
+        "tags": "cat, feline, animal, mammal, kitten, eyes, young, whiskers, fur, sitting, cute, portrait, domestic, pet, black, white, muzzle, adorable, small, indoor",
+        "thumb": "https://cdn.pixabay.com/video/2021/02/17/65438-514139134_small.jpg"
+      },
+      {
+        "id": "pixabay-15305",
+        "link": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-15305/",
+        "vertical": false,
+        "tags": "dog, pet, animal, small, furry, cute, fur, brown, adorable, portrait, calm, relaxed, domestic, comfortable, lounging, sofa, indoors, mammal, friendly",
+        "thumb": "https://cdn.pixabay.com/video/2018/03/31/15305-262921865_large.jpg"
+      },
+      {
+        "id": "pixabay-16166",
+        "link": "https://cdn.pixabay.com/video/2018/05/12/16166-269541539_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-16166/",
+        "vertical": false,
+        "tags": "fish, small, aquarium, marine, underwater, swimming, motion, blue, water, sea, aquatic, gliding, peaceful, aquarist, submerged, tranquil, liquid, fluidity, fins, school",
+        "thumb": "https://cdn.pixabay.com/video/2018/05/12/16166-269541539_large.jpg"
+      },
+      {
+        "id": "pixabay-357054",
+        "link": "https://cdn.pixabay.com/video/2026/06/07/357054_small.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-357054/",
+        "vertical": false,
+        "tags": "songbird, perched, branch, green, foliage, natural habitat, avian, wildlife, small, feathers, watchful, twig, delicate, environment, serene, outdoors, forest, natural, peaceful, young bird",
+        "thumb": "https://cdn.pixabay.com/video/2026/06/07/357054_small.jpg"
+      },
+      {
+        "id": "pixabay-359535",
+        "link": "https://cdn.pixabay.com/video/2026/06/20/359535_small.mp4",
+        "dur": 24,
+        "url": "https://pixabay.com/videos/id-359535/",
+        "vertical": true,
+        "tags": "bird, blue-and-white-flycatcher, perch, nature, wildlife, forest, branch, vibrant, green, songbird, small-bird, hibernation, botanical, shrubbery, tranquility, natural-habitat, environment, foliage, freedom, avian",
+        "thumb": "https://cdn.pixabay.com/video/2026/06/20/359535_small.jpg"
+      },
+      {
+        "id": "pixabay-3012",
+        "link": "https://cdn.pixabay.com/video/2016/05/04/3012-165457856_large.mp4",
+        "dur": 23,
+        "url": "https://pixabay.com/videos/id-3012/",
+        "vertical": false,
+        "tags": "snail, mollusc, nature, animal, shell, wildlife, macro, exoskeleton, slow, movement, brown, rock, yellow, small, crawling, outdoor, closeup, macro, invertebrate",
+        "thumb": "https://cdn.pixabay.com/video/2016/05/04/3012-165457856_large.jpg"
+      },
+      {
+        "id": "pixabay-3904",
+        "link": "https://cdn.pixabay.com/video/2016/07/20/3904-175596530_large.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-3904/",
+        "vertical": false,
+        "tags": "squirrel, red, cute, nature, rodent, garden, eating, nut, tree, wildlife, small, bushy-tail, outdoor, animal, natural, feeder, trunk, forest, brown, wild",
+        "thumb": "https://cdn.pixabay.com/video/2016/07/20/3904-175596530_large.jpg"
+      },
+      {
+        "id": "pixabay-187970",
+        "link": "https://cdn.pixabay.com/video/2023/11/05/187970-881517500_small.mp4",
+        "dur": 22,
+        "url": "https://pixabay.com/videos/id-187970/",
+        "vertical": false,
+        "tags": "bird, blue-tit, plumage, birdhouse, birdwatching, wildlife, nature, feeding, outdoor, perch, tiny, colorful, ornithology, garden, environment, feathers, avian, birdfeeder, small, natural",
+        "thumb": "https://cdn.pixabay.com/video/2023/11/05/187970-881517500_small.jpg"
+      },
+      {
+        "id": "pixabay-202693",
+        "link": "https://cdn.pixabay.com/video/2024/03/02/202693-918730367_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-202693/",
+        "vertical": false,
+        "tags": "bird, daurian redstart, beak, feathers, plumage, avian, ornithology, wildlife, nature, branch, perched, small, brown, white, orange, plumage pattern, tree, outdoors, close-up",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/02/202693-918730367_small.jpg"
+      },
+      {
+        "id": "pixabay-14869",
+        "link": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_large.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-14869/",
+        "vertical": false,
+        "tags": "dog, pet, canine, long-haired, brown, furry, garden, backyard, grass, patio, standing, walking, turning, looking, tail, outdoors, domestic-animal, animal, flower, potted-plant, daylight, red",
+        "thumb": "https://cdn.pixabay.com/video/2018/03/07/14869-259623308_large.jpg"
+      },
+      {
+        "id": "pixabay-65801",
+        "link": "https://cdn.pixabay.com/video/2021/02/20/65801-515379581_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-65801/",
+        "vertical": false,
+        "tags": "robin, bird, perched, branch, red-throat, cute, petit, beak, feathers, animal, nature, wildlife, forest, twig, outdoors, natural-habitat, avian, small-bird, colorful, calm",
+        "thumb": "https://cdn.pixabay.com/video/2021/02/20/65801-515379581_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "hands paying with card": {
+    "t": 1798832528.4825108,
+    "hits": [
+      {
+        "id": "pixabay-83865",
+        "link": "https://cdn.pixabay.com/video/2021/08/04/83865-584870625_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-83865/",
+        "vertical": false,
+        "tags": "woman, smile, smiling, portrait, fashion, boutique, clothing store, blue blouse, hand gesture, shopping, retail, customer, indoor, lifestyle, cheerful, black hair, long hair, looking at camera, standing, blurred background",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/04/83865-584870625_large.jpg"
+      },
+      {
+        "id": "pixabay-58142",
+        "link": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-58142/",
+        "vertical": false,
+        "tags": "hand, pink, flowers, nature, garden, gentle, touch, field, blossoms, spring, floral, delicate, beauty, petals, bloom, outdoors, tranquility, zinnia, pastel, soft",
+        "thumb": "https://cdn.pixabay.com/video/2020/12/03/58142-487508532_large.jpg"
+      },
+      {
+        "id": "pixabay-73847",
+        "link": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_small.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-73847/",
+        "vertical": false,
+        "tags": "sand, hand, beach, desert, sea, grainy, texture, close-up, nature, relaxation, calm, soft, movement, flowing, sunlight, outdoors, minimal, natural, tranquil, gesture",
+        "thumb": "https://cdn.pixabay.com/video/2021/05/11/73847-549547533_small.jpg"
+      },
+      {
+        "id": "pixabay-10822",
+        "link": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-10822/",
+        "vertical": false,
+        "tags": "keyboard, typing, writing, laptop, technology, computer, work, office, internet, hand, communication, workspace, working, business, pc, web, notebook, connection, desktop, fingers",
+        "thumb": "https://cdn.pixabay.com/video/2017/07/23/10822-226624975_large.jpg"
+      },
+      {
+        "id": "pixabay-11606",
+        "link": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_large.mp4",
+        "dur": 38,
+        "url": "https://pixabay.com/videos/id-11606/",
+        "vertical": false,
+        "tags": "chopping, cutting, ingredients, mortar, garlic, preparing, grinding, adding, food, kitchen, cooking, fresh, table, healthy, chef, organic, vegetarian, vegan, hand, homemade",
+        "thumb": "https://cdn.pixabay.com/video/2017/08/29/11606-231571862_large.jpg"
+      },
+      {
+        "id": "pixabay-960",
+        "link": "https://cdn.pixabay.com/video/2015/10/12/960-142611994_medium.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-960/",
+        "vertical": false,
+        "tags": "painting, drawing, colors, brush, artist, artistic, decoration, watercolor, creative, summer, hand-drawing, hearts, love, romantic, design, picture, handwriting, chalkboard, outdoor",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-232538",
+        "link": "https://cdn.pixabay.com/video/2024/09/21/232538_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-232538/",
+        "vertical": false,
+        "tags": "typing, hand, keyboard, computer, technology, work, office, writing, digital, hardware, electronics, close-up, white, manicure, fingernail, ring, productivity, data-entry, desk, finger, keyboard-typing",
+        "thumb": "https://cdn.pixabay.com/video/2024/09/21/232538_large.jpg"
+      },
+      {
+        "id": "pixabay-139",
+        "link": "https://cdn.pixabay.com/video/2015/08/08/139-135737102_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-139/",
+        "vertical": false,
+        "tags": "guitarist, acoustic-guitar, musical-instrument, music, melody, strumming, string-instrument, strings, harmony, guitar-playing, making-music, sitting, relaxing, performance, musician, hand, fingerpicking, tuning, practice, sound",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/08/139-135737102_large.jpg"
+      },
+      {
+        "id": "pixabay-209424",
+        "link": "https://cdn.pixabay.com/video/2024/04/25/209424_small.mp4",
+        "dur": 36,
+        "url": "https://pixabay.com/videos/id-209424/",
+        "vertical": false,
+        "tags": "pour-over coffee, coffee, coffee brewing, gooseneck kettle, coffee dripper, paper filter, glass carafe, ground coffee, hot water, manual brewing, barista, caffeine, kitchen, countertop, slow pour, specialty coffee, coffee preparation, filter coffee, indoor, minimalism",
+        "thumb": "https://cdn.pixabay.com/video/2024/04/25/209424_small.jpg"
+      },
+      {
+        "id": "pixabay-91678",
+        "link": "https://cdn.pixabay.com/video/2021/10/11/91678-629172618_large.mp4",
+        "dur": 29,
+        "url": "https://pixabay.com/videos/id-91678/",
+        "vertical": false,
+        "tags": "playing cards, coins, gambling, game, currency, finance, casino, luck, poker, winning, slow motion, deck, chance, game night, risk, fortune, jackpot, bet, card game, money",
+        "thumb": "https://cdn.pixabay.com/video/2021/10/11/91678-629172618_large.jpg"
+      },
+      {
+        "id": "pixabay-7954",
+        "link": "https://cdn.pixabay.com/video/2017/02/26/7954-205810619_large.mp4",
+        "dur": 30,
+        "url": "https://pixabay.com/videos/id-7954/",
+        "vertical": false,
+        "tags": "window, glass, hand, cloth, cleaning, wiping, polishing, smudge, dust, streak, black, dark, surface, close-up, household, maintenance, cleanliness, motion, dirt, home-care, glass-cleaning",
+        "thumb": "https://cdn.pixabay.com/video/2017/02/26/7954-205810619_large.jpg"
+      },
+      {
+        "id": "pixabay-186845",
+        "link": "https://cdn.pixabay.com/video/2023/10/28/186845-879056530_large.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-186845/",
+        "vertical": false,
+        "tags": "hot-air-balloon, couple, walking, hand-in-hand, Cappadocia, Turkey, balloon, valley, rock-formation, landscape, travel, tourism, romance, sunrise, sky, adventure, flight, ballooning, scenic, nature, dawn",
+        "thumb": "https://cdn.pixabay.com/video/2023/10/28/186845-879056530_large.jpg"
+      },
+      {
+        "id": "pixabay-363838",
+        "link": "https://cdn.pixabay.com/video/2026/07/13/363838_large.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-363838/",
+        "vertical": false,
+        "tags": "elderly, couple, playing cards, indoors, card game, family, leisure, table, discussion, interaction, home, conversation, community, culture, tradition, gameplay, deck of cards, home setting, floral vase",
+        "thumb": "https://cdn.pixabay.com/video/2026/07/13/363838_large.jpg"
+      },
+      {
+        "id": "pixabay-363849",
+        "link": "https://cdn.pixabay.com/video/2026/07/13/363849_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-363849/",
+        "vertical": false,
+        "tags": "elderly, card game, indoors, flowers, living room, window, table, playing cards, leisure, home, family, vase, conversation, interaction, relaxation, seniors, domestic, casual, light, wooden table",
+        "thumb": "https://cdn.pixabay.com/video/2026/07/13/363849_large.jpg"
+      },
+      {
+        "id": "pixabay-63771",
+        "link": "https://cdn.pixabay.com/video/2021/02/01/63771-507822918_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-63771/",
+        "vertical": false,
+        "tags": "sparrow, house sparrow, bird, passerine, hand, hand-feeding, feeding, wildlife, urban wildlife, park, tree, leaf, branch, flight, wing, perch, sunlight, city, close-up, nature, trust, outdoors",
+        "thumb": "https://cdn.pixabay.com/video/2021/02/01/63771-507822918_large.jpg"
+      },
+      {
+        "id": "pixabay-169595",
+        "link": "https://cdn.pixabay.com/video/2023/07/01/169595-841557047_large.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-169595/",
+        "vertical": false,
+        "tags": "couple, beach, tropical, palm tree, walking, hand-in-hand, shoreline, ocean, wave, turquoise, sand, swimwear, bikini, vacation, paradise, fallen palm, sunny, blue sky, island, romance",
+        "thumb": "https://cdn.pixabay.com/video/2023/07/01/169595-841557047_large.jpg"
+      },
+      {
+        "id": "pixabay-3501",
+        "link": "https://cdn.pixabay.com/video/2016/06/18/3501-171376186_large.mp4",
+        "dur": 64,
+        "url": "https://pixabay.com/videos/id-3501/",
+        "vertical": false,
+        "tags": "jewelry, hand-jewelry, hand-chain, bracelet, silver, mannequin, hand, finger, fashion, accessory, display, showcase, studio, white-background, close-up, rotation, elegant, metal, chain, rhinestone",
+        "thumb": "https://cdn.pixabay.com/video/2016/06/18/3501-171376186_large.jpg"
+      },
+      {
+        "id": "pixabay-183449",
+        "link": "https://cdn.pixabay.com/video/2023/10/04/183449-871250602_small.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-183449/",
+        "vertical": false,
+        "tags": "person, hand, reaching, raised-hand, tree, leaf, tree-canopy, sunlight, nature, outdoors, bokeh, green, back-view, arm, white-shirt, forest, foliage, connection, contemplation, environment, shallow-depth-of-field",
+        "thumb": "https://cdn.pixabay.com/video/2023/10/04/183449-871250602_small.jpg"
+      },
+      {
+        "id": "pixabay-4954",
+        "link": "https://cdn.pixabay.com/video/2016/09/05/4954-181552085_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-4954/",
+        "vertical": false,
+        "tags": "mouse, computer, hand, ring, technology, female hands, the internet, table, keyboard",
+        "thumb": "https://cdn.pixabay.com/video/2016/09/05/4954-181552085_large.jpg"
+      },
+      {
+        "id": "pixabay-204526",
+        "link": "https://cdn.pixabay.com/video/2024/03/17/204526-924780709_small.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-204526/",
+        "vertical": false,
+        "tags": "smartphone, mobile phone, cellphone, texting, text message, woman, hand, finger, touchscreen, typing, communication, technology, red, ring, jewelry, close-up, zoom-out, indoor, device, digital communication, woman hand",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/17/204526-924780709_small.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "food processing factory": {
+    "t": 1798832528.7597954,
+    "hits": [
+      {
+        "id": "pixabay-2361",
+        "link": "https://cdn.pixabay.com/video/2016/03/03/2361-157591480_tiny.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-2361/",
+        "vertical": false,
+        "tags": "cheese, cheesemaking, dairy, cheese vat, curd, stirring, agitator, mixing, machine, industry, production, food processing, milk, stainless steel, vat, factory, manufacturing, equipment, rotation, cheese production",
+        "thumb": "https://cdn.pixabay.com/video/2016/03/03/2361-157591480_tiny.jpg"
+      },
+      {
+        "id": "pixabay-6539",
+        "link": "https://cdn.pixabay.com/video/2016/11/23/6539-192907032_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-6539/",
+        "vertical": false,
+        "tags": "tomato, conveyor belt, packing, vegetable, fresh produce, cardboard box, carton, food processing, agriculture, harvest, red, worker, protective glove, factory, industrial, transport, sorting, tomato box, ten-kilogram, net weight",
+        "thumb": "https://cdn.pixabay.com/video/2016/11/23/6539-192907032_large.jpg"
+      },
+      {
+        "id": "pixabay-141042",
+        "link": "https://cdn.pixabay.com/video/2022/11/30/141042-776768259_large.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-141042/",
+        "vertical": false,
+        "tags": "tomato, cardboard box, conveyor belt, food packaging, packing, factory, manufacturing, food processing, produce, vegetable, harvest, transport, sorting, worker, hand, carton, packaging line, agriculture, bulk packaging, ten kilogram net, industry",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/30/141042-776768259_large.jpg"
+      },
+      {
+        "id": "pixabay-98439",
+        "link": "https://cdn.pixabay.com/video/2021/11/19/98439-650726299_small.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-98439/",
+        "vertical": false,
+        "tags": "cassava, cassava-processing, agriculture, farm, harvest, processing-plant, factory, conveyor-belt, industrial, machinery, wheel-loader, truck, worker, aerial-view, drone, outdoor, rural, tropical, food-production, raw-material",
+        "thumb": "https://cdn.pixabay.com/video/2021/11/19/98439-650726299_small.jpg"
+      },
+      {
+        "id": "pixabay-389389",
+        "link": "https://cdn.pixabay.com/video/2026/11/16/389389_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-389389/",
+        "vertical": false,
+        "tags": "salak, snakefruit, factory, production, assembly, line, worker, gloves, processing, agriculture, harvest, food, industry, sorting, tropical, Indonesia, equipment, agricultural, farming, fruit",
+        "thumb": "https://cdn.pixabay.com/video/2026/11/16/389389_small.jpg"
+      },
+      {
+        "id": "pixabay-389388",
+        "link": "https://cdn.pixabay.com/video/2026/11/16/389388_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-389388/",
+        "vertical": false,
+        "tags": "salak, snakefruit, factory, conveyor, agriculture, fruit, food, processing, harvest, tropical, production, sorting, industry, farming, farm, indonesia, exotic, produce, manufacturing, distribution",
+        "thumb": "https://cdn.pixabay.com/video/2026/11/16/389388_small.jpg"
+      },
+      {
+        "id": "pixabay-262476",
+        "link": "https://cdn.pixabay.com/video/2025/03/04/262476_small.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-262476/",
+        "vertical": false,
+        "tags": "textile, factory, worker, woman, spinning, spinning-machine, yarn, thread, bobbin, cotton, manufacturing, industry, machinery, labor, occupation, workplace, clothing, inspection, operation, textile-factory, industrial-production",
+        "thumb": "https://cdn.pixabay.com/video/2025/03/04/262476_small.jpg"
+      },
+      {
+        "id": "pixabay-8686",
+        "link": "https://cdn.pixabay.com/video/2017/04/13/8686-213189350_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-8686/",
+        "vertical": false,
+        "tags": "cardboard box, carton, packaging, taping machine, box sealer, roller conveyor, conveyor, automation, factory, manufacturing, production line, industrial, machinery, parcel, shipping, logistics, warehouse, brown, motion, packaging line",
+        "thumb": "https://cdn.pixabay.com/video/2017/04/13/8686-213189350_large.jpg"
+      },
+      {
+        "id": "pixabay-262471",
+        "link": "https://cdn.pixabay.com/video/2025/03/04/262471_small.mp4",
+        "dur": 26,
+        "url": "https://pixabay.com/videos/id-262471/",
+        "vertical": false,
+        "tags": "textile, textile-mill, worker, factory-worker, factory, spinning-machine, spinning, yarn, thread, spool, textile-industry, production, manufacturing, machinery, machine-operation, inspection, workwear, industrial-interior, aisle, blue-uniform",
+        "thumb": "https://cdn.pixabay.com/video/2025/03/04/262471_small.jpg"
+      },
+      {
+        "id": "pixabay-199788",
+        "link": "https://cdn.pixabay.com/video/2024/02/08/199788-911378451_small.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-199788/",
+        "vertical": false,
+        "tags": "sunrise, clouds, smokestack, smoke, industry, sun, sunlight, factory, production, sky, pollution, morning, atmosphere, dawn, environment, industrial, landscape, air, cloudscape, polluted",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/08/199788-911378451_small.jpg"
+      },
+      {
+        "id": "pixabay-166808",
+        "link": "https://cdn.pixabay.com/video/2023/06/11/166808-835670743_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-166808/",
+        "vertical": false,
+        "tags": "carpentry, woodworking, handmade, craftsmanship, wood, planer, tools, manual, artisan, industry, factory, carpenter, working, smoothing, planing, timber, craft, manual, tool use, focus",
+        "thumb": "https://cdn.pixabay.com/video/2023/06/11/166808-835670743_large.jpg"
+      },
+      {
+        "id": "pixabay-4352",
+        "link": "https://cdn.pixabay.com/video/2016/08/10/4352-178434910_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-4352/",
+        "vertical": false,
+        "tags": "beef, beef roulade, raw meat, meat, rolling, food preparation, cooking, hand, kitchen, cutting board, wooden board, recipe, traditional food, red, close-up, savory, protein, home cooking, meat roll, culinary technique, meat preparation",
+        "thumb": "https://cdn.pixabay.com/video/2016/08/10/4352-178434910_large.jpg"
+      },
+      {
+        "id": "pixabay-265360",
+        "link": "https://cdn.pixabay.com/video/2025/03/17/265360_small.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-265360/",
+        "vertical": false,
+        "tags": "textile worker, textile factory, factory worker, textile industry, yarn, yarn spool, spinning machine, textile machinery, production, manufacturing, industrial work, quality inspection, machine maintenance, hairnet, protective clothing, blue uniform, air hose, tool, manual work, factory interior, textile production, machine inspection",
+        "thumb": "https://cdn.pixabay.com/video/2025/03/17/265360_small.jpg"
+      },
+      {
+        "id": "pixabay-81241",
+        "link": "https://cdn.pixabay.com/video/2021/07/12/81241-576082910_small.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-81241/",
+        "vertical": false,
+        "tags": "production, factory, bottles, liquid, conveyor, automated, industrial, filling, equipment, manufacturing, technology, process, machine, industry, assembly, container, fluid, bottle, machinery, automation",
+        "thumb": "https://cdn.pixabay.com/video/2021/07/12/81241-576082910_small.jpg"
+      },
+      {
+        "id": "pixabay-88223",
+        "link": "https://cdn.pixabay.com/video/2021/09/11/88223-606079076_small.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-88223/",
+        "vertical": false,
+        "tags": "robotics, automation, industrial, technology, machinery, factory, manufacturing, automated, assembly line, engineering, hardware, robot arm, production, innovation, technology integration, industrial process, mechanical, workplace, efficiency, robotic arm",
+        "thumb": "https://cdn.pixabay.com/video/2021/09/11/88223-606079076_small.jpg"
+      },
+      {
+        "id": "pixabay-45675",
+        "link": "https://cdn.pixabay.com/video/2020/07/27/45675-446485292_large.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-45675/",
+        "vertical": false,
+        "tags": "pharmaceutical, capsule, medicine, green, conveyor-belt, production-line, manufacturing, factory, pharmaceutical-industry, automation, machinery, industrial, conveyor, sorting, healthcare, drug, medical, close-up, pill, stainless-steel",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/27/45675-446485292_large.jpg"
+      },
+      {
+        "id": "pixabay-205890",
+        "link": "https://cdn.pixabay.com/video/2024/03/28/205890_small.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-205890/",
+        "vertical": false,
+        "tags": "dough, dough sheet, dough roller, conveyor belt, roller, bakery, baking, bread, pastry, food processing, food production, machine, industrial, flour, wheat, raw dough, preparation, automation, stainless steel, close-up",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/28/205890_small.jpg"
+      },
+      {
+        "id": "pixabay-267359",
+        "link": "https://cdn.pixabay.com/video/2025/03/25/267359_small.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-267359/",
+        "vertical": false,
+        "tags": "textile worker, machine operator, textile machine, fabric, factory, manufacturing, industry, worker, textile industry, machinery, machine operation, fabric roll, roller, workwear, hairnet, face mask, blue uniform, inspection, industrial workplace, manufacturing process",
+        "thumb": "https://cdn.pixabay.com/video/2025/03/25/267359_small.jpg"
+      },
+      {
+        "id": "pixabay-34594",
+        "link": "https://cdn.pixabay.com/video/2020/03/30/34594-402634196_large.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-34594/",
+        "vertical": false,
+        "tags": "printer, large-format-printer, printing, printhead, inkjet, ink, paper, printing-machine, commercial-printing, print-shop, graphic-design, photograph, pattern, color, roller, rail, technology, industrial, production, close-up, motion",
+        "thumb": "https://cdn.pixabay.com/video/2020/03/30/34594-402634196_large.jpg"
+      },
+      {
+        "id": "pixabay-262484",
+        "link": "https://cdn.pixabay.com/video/2025/03/04/262484_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-262484/",
+        "vertical": false,
+        "tags": "textile, factory, worker, woman, spinning-machine, yarn, thread, bobbin, textile-machinery, manufacturing, production, industrial, operator, workwear, factory-interior, reel, textile-industry, labor, blue-uniform, machine-operation",
+        "thumb": "https://cdn.pixabay.com/video/2025/03/04/262484_small.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "warehouse storage": {
+    "t": 1798832529.043526,
+    "hits": [
+      {
+        "id": "pixabay-154950",
+        "link": "https://cdn.pixabay.com/video/2023/03/16/154950-809834548_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-154950/",
+        "vertical": false,
+        "tags": "forklift, warehouse, construction-material, dry-mortar, pallet, loading, unloading, warehouse-worker, forklift-driver, logistics, cargo, storage, inventory, clipboard, industrial, building-supply, transport, teamwork, sack, forklift-truck",
+        "thumb": "https://cdn.pixabay.com/video/2023/03/16/154950-809834548_small.jpg"
+      },
+      {
+        "id": "pixabay-23008",
+        "link": "https://cdn.pixabay.com/video/2019/04/23/23008-332257750_small.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-23008/",
+        "vertical": false,
+        "tags": "container, port, cargo, crane, container ship, harbor, shipping, logistics, freight, seaport, maritime, export, import, transport, trade, industry, dock, aerial view, container terminal, global commerce",
+        "thumb": "https://cdn.pixabay.com/video/2019/04/23/23008-332257750_small.jpg"
+      },
+      {
+        "id": "pixabay-36656",
+        "link": "https://cdn.pixabay.com/video/2020/04/20/36656-411363929_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-36656/",
+        "vertical": false,
+        "tags": "wheel, alloy wheel, rim, car wheel, automotive, auto part, warehouse, storage, shelving, metal rack, inventory, spare part, vehicle, car, tire shop, stack, industrial, garage, close-up, wheel storage, rim rack",
+        "thumb": "https://cdn.pixabay.com/video/2020/04/20/36656-411363929_large.jpg"
+      },
+      {
+        "id": "pixabay-48342",
+        "link": "https://cdn.pixabay.com/video/2020/08/27/48342-454346532_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-48342/",
+        "vertical": false,
+        "tags": "port, aerial view, industrial port, waterway, river, channel, cargo terminal, shipping, logistics, dock, quay, factory, industrial plant, silo, storage tank, warehouse, chimney, infrastructure, coastline, industrial landscape, industrial zone, drone",
+        "thumb": "https://cdn.pixabay.com/video/2020/08/27/48342-454346532_small.jpg"
+      },
+      {
+        "id": "pixabay-208160",
+        "link": "https://cdn.pixabay.com/video/2024/04/16/208160_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-208160/",
+        "vertical": false,
+        "tags": "stock room, warehouse, storage, logistics",
+        "thumb": "https://cdn.pixabay.com/video/2024/04/16/208160_small.jpg"
+      },
+      {
+        "id": "pixabay-203404",
+        "link": "https://cdn.pixabay.com/video/2024/03/08/203404-921381913_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-203404/",
+        "vertical": false,
+        "tags": "containers, cargo, shipping shipping, freight, port, transport, export export, ship, industry, transportation, business, industrial, storage, stack stack, import, logistics logistics, trade, warehouse, delivery, harbor, metal, goods, dock, sea",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/08/203404-921381913_small.jpg"
+      },
+      {
+        "id": "pixabay-197209",
+        "link": "https://cdn.pixabay.com/video/2024/01/18/197209-904265123_small.mp4",
+        "dur": 30,
+        "url": "https://pixabay.com/videos/id-197209/",
+        "vertical": false,
+        "tags": "warehouse, aisle, storage, inventory, box, cardboard, pallet, shelving, rack, logistics, distribution, supply-chain, package, stockroom, industrial, merchandise, freight, organization, interior, corridor",
+        "thumb": "https://cdn.pixabay.com/video/2024/01/18/197209-904265123_small.jpg"
+      },
+      {
+        "id": "pixabay-98445",
+        "link": "https://cdn.pixabay.com/video/2021/11/19/98445-649310676_small.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-98445/",
+        "vertical": false,
+        "tags": "industry, factory, port, harbor, waterfront, aerial-view, drone, storage-tank, silo, conveyor-belt, warehouse, city, road, truck, vessel, river, Nigeria, Lagos, Africa, infrastructure",
+        "thumb": "https://cdn.pixabay.com/video/2021/11/19/98445-649310676_small.jpg"
+      },
+      {
+        "id": "pixabay-141581",
+        "link": "https://cdn.pixabay.com/video/2022/12/04/141581-777930475_small.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-141581/",
+        "vertical": false,
+        "tags": "factory, manufacturing, automotive, automotive-part, assembly-line, production, industrial, warehouse, workshop, machinery, robotic-arm, storage-bin, pallet, factory-floor, aisle, logistics, equipment, automation, interior, tracking-shot",
+        "thumb": "https://cdn.pixabay.com/video/2022/12/04/141581-777930475_small.jpg"
+      },
+      {
+        "id": "pixabay-47956",
+        "link": "https://cdn.pixabay.com/video/2020/08/24/47956-464389213_large.mp4",
+        "dur": 37,
+        "url": "https://pixabay.com/videos/id-47956/",
+        "vertical": false,
+        "tags": "industrial facility, factory, warehouse, aerial view, drone, river, countryside, green field, road, smokestack, smoke, manufacturing, industrial complex, storage yard, waterway, rural landscape, roof, industry, infrastructure, vegetation, aerial footage, industrial site, wide view",
+        "thumb": "https://cdn.pixabay.com/video/2020/08/24/47956-464389213_large.jpg"
+      },
+      {
+        "id": "pixabay-40055",
+        "link": "https://cdn.pixabay.com/video/2020/05/24/40055-424371563_large.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-40055/",
+        "vertical": false,
+        "tags": "factory, industry, metal, steel, iron, machine part, metal component, manufacturing, production, warehouse, storage, stack, pallet, industrial equipment, machining, metalworking, shiny, chrome, close-up, selective focus, heavy industry, factory interior, metal wheel, steel part",
+        "thumb": "https://cdn.pixabay.com/video/2020/05/24/40055-424371563_large.jpg"
+      },
+      {
+        "id": "pixabay-173476",
+        "link": "https://cdn.pixabay.com/video/2023/07/27/173476-854054099_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-173476/",
+        "vertical": false,
+        "tags": "smartphone, green screen, hand, finger, warehouse, warehouse aisle, shelf, cardboard box, inventory, logistics, storage, touchscreen, tap, mobile technology, mockup, chroma key, person, perspective, indoor, connectivity",
+        "thumb": "https://cdn.pixabay.com/video/2023/07/27/173476-854054099_small.jpg"
+      },
+      {
+        "id": "pixabay-269503",
+        "link": "https://cdn.pixabay.com/video/2025/04/03/269503_small.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-269503/",
+        "vertical": false,
+        "tags": "textile, worker, factory worker",
+        "thumb": "https://cdn.pixabay.com/video/2025/04/03/269503_small.jpg"
+      },
+      {
+        "id": "pixabay-98435",
+        "link": "https://cdn.pixabay.com/video/2021/11/19/98435-650726288_small.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-98435/",
+        "vertical": false,
+        "tags": "factory, industrial facility, storage silo, warehouse, manufacturing, industry, aerial view, drone, orbiting camera, storage, production, industrial park, agriculture, infrastructure, logistics, truck, concrete building, rooftop, Africa, urban landscape",
+        "thumb": "https://cdn.pixabay.com/video/2021/11/19/98435-650726288_small.jpg"
+      },
+      {
+        "id": "pixabay-269500",
+        "link": "https://cdn.pixabay.com/video/2025/04/03/269500_small.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-269500/",
+        "vertical": false,
+        "tags": "blue-collar workers, textile, worker, factory worker, indian blue-collar workers, blue collar workers",
+        "thumb": "https://cdn.pixabay.com/video/2025/04/03/269500_small.jpg"
+      },
+      {
+        "id": "pixabay-267363",
+        "link": "https://cdn.pixabay.com/video/2025/03/25/267363_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-267363/",
+        "vertical": false,
+        "tags": "forklift, operator, warehouse, worker, hard hat, pallet, cargo, logistics, industry, transport, machinery, loading, indoors, factory, safety, material handling, distribution, blue-collar, driving, workplace",
+        "thumb": "https://cdn.pixabay.com/video/2025/03/25/267363_small.jpg"
+      },
+      {
+        "id": "pixabay-115598",
+        "link": "https://cdn.pixabay.com/video/2022/05/01/115598-705414886_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-115598/",
+        "vertical": false,
+        "tags": "oil, oil-barrel, petroleum, crude-oil, fuel, fossil-fuel, energy, industrial, warehouse, storage, red, barrel, drum, brick-wall, interior, row, reflection, container, oil-industry, 3d-render, oil-drum",
+        "thumb": "https://cdn.pixabay.com/video/2022/05/01/115598-705414886_small.jpg"
+      },
+      {
+        "id": "pixabay-187954",
+        "link": "https://cdn.pixabay.com/video/2023/11/05/187954-881528751_small.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-187954/",
+        "vertical": false,
+        "tags": "pallet, stack, timber, industry, wood, wooden, manufacturing, no people, storage, warehouse, distribution, business, pile, cargo, delivery, horizontal, indoor, logistic, platform, shipping, plank, high, working",
+        "thumb": "https://cdn.pixabay.com/video/2023/11/05/187954-881528751_small.jpg"
+      },
+      {
+        "id": "pixabay-255909",
+        "link": "https://cdn.pixabay.com/video/2025/02/01/255909_small.mp4",
+        "dur": 37,
+        "url": "https://pixabay.com/videos/id-255909/",
+        "vertical": false,
+        "tags": "loader, lifts, sacks, sand, produce, industrial, aerial, tracking, tractor, worker, delivery, loading, unloading, factory, distribution, transport, dock, warehouse, storage, forklift, freight",
+        "thumb": "https://cdn.pixabay.com/video/2025/02/01/255909_small.jpg"
+      },
+      {
+        "id": "pixabay-109201",
+        "link": "https://cdn.pixabay.com/video/2022/03/01/109201-683572936_small.mp4",
+        "dur": 26,
+        "url": "https://pixabay.com/videos/id-109201/",
+        "vertical": false,
+        "tags": "conveyor, conveyor belt, sack, loading, industrial machinery, factory, warehouse, cargo, logistics, transport, material handling, packaging, storage, trailer, wheel, steel structure, outdoor, industry, green, white",
+        "thumb": "https://cdn.pixabay.com/video/2022/03/01/109201-683572936_small.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "family eating ice cream": {
+    "t": 1798832529.4328694,
+    "hits": [
+      {
+        "id": "pixabay-149479",
+        "link": "https://cdn.pixabay.com/video/2023/02/05/149479-796105907_large.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-149479/",
+        "vertical": false,
+        "tags": "women, girls, ice-cream, park, eating, sunglasses, summer, nature, outdoors, friends, enjoyment, sunshine, leisure, casual, smiles, relaxation, dessert, trees, happy, warm",
+        "thumb": "https://cdn.pixabay.com/video/2023/02/05/149479-796105907_large.jpg"
+      },
+      {
+        "id": "pixabay-1409",
+        "link": "https://cdn.pixabay.com/video/2015/11/27/1409-147170113_medium.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-1409/",
+        "vertical": false,
+        "tags": "mountaineering, ice climbing, ice climber, ice, Himalayas, clouds, mountain, ice pick, ice axe, adventure, climbing, extreme sports, cold, altitude, height, crampons, spurs, outdoor, winter, exploration",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-222120",
+        "link": "https://cdn.pixabay.com/video/2024/07/20/222120_small.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-222120/",
+        "vertical": false,
+        "tags": "ice cream, ice cream bar, chocolate, chocolate coating, dessert, melting, hot pan, heat, bubble, sizzling, close-up, macro, food, sweet, topping, nut, brown, liquid, cooking, frozen dessert, texture, hot surface, chocolate bar, ice cream melting",
+        "thumb": "https://cdn.pixabay.com/video/2024/07/20/222120_small.jpg"
+      },
+      {
+        "id": "pixabay-21",
+        "link": "https://cdn.pixabay.com/video/2015/08/07/21-135711412_medium.mp4",
+        "dur": 45,
+        "url": "https://pixabay.com/videos/id-21/",
+        "vertical": false,
+        "tags": "ice, cold, winter, frozen, river, water, shore, lake, icy, icicles, ice-floes, sheets-of-ice, floating, freezing, sunset, beautiful, atmosphere, evening, outdoors, natural",
+        "thumb": ""
+      },
+      {
+        "id": "pixabay-172686",
+        "link": "https://cdn.pixabay.com/video/2023/07/21/172686-849651729_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-172686/",
+        "vertical": false,
+        "tags": "dining, meal, children, bread, family, tray, eating, food, indoors, gathering, wooden, lunch, kids, togetherness, community, sitting, conversation, fun, friendship, bonding",
+        "thumb": "https://cdn.pixabay.com/video/2023/07/21/172686-849651729_large.jpg"
+      },
+      {
+        "id": "pixabay-136527",
+        "link": "https://cdn.pixabay.com/video/2022/10/26/136527-764417323_small.mp4",
+        "dur": 30,
+        "url": "https://pixabay.com/videos/id-136527/",
+        "vertical": false,
+        "tags": "ice, skates, skating, vast, winter, family, lake, mountains, rocks, people",
+        "thumb": "https://cdn.pixabay.com/video/2022/10/26/136527-764417323_small.jpg"
+      },
+      {
+        "id": "pixabay-148537",
+        "link": "https://cdn.pixabay.com/video/2023/01/30/148537-794355619_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-148537/",
+        "vertical": false,
+        "tags": "father, feeding, rice, meal, family, caregiving, parenthood, affection, home, bowl, spoon, infant, child, baby carrier, nutrition, eating, domestic, tenderness, man, portrait",
+        "thumb": "https://cdn.pixabay.com/video/2023/01/30/148537-794355619_small.jpg"
+      },
+      {
+        "id": "pixabay-7141",
+        "link": "https://cdn.pixabay.com/video/2017/01/07/7141-198606872_large.mp4",
+        "dur": 40,
+        "url": "https://pixabay.com/videos/id-7141/",
+        "vertical": false,
+        "tags": "soap bubble, freezing, winter, cold, icy, ice, frozen, frost, blue, wintery, crystals, nature, bubble, branch, delicate, transparent, sparkle, outdoors, reflection, ice crystal",
+        "thumb": "https://cdn.pixabay.com/video/2017/01/07/7141-198606872_large.jpg"
+      },
+      {
+        "id": "pixabay-2339",
+        "link": "https://cdn.pixabay.com/video/2016/02/29/2339-157269920_large.mp4",
+        "dur": 35,
+        "url": "https://pixabay.com/videos/id-2339/",
+        "vertical": false,
+        "tags": "lunch, meal, people, tea, couple, table, restaurant, diner, service, food, salad, bread, cafeteria, tea-cup, plate, dining, eating, interaction, relaxation, conversation",
+        "thumb": "https://cdn.pixabay.com/video/2016/02/29/2339-157269920_large.jpg"
+      },
+      {
+        "id": "pixabay-3904",
+        "link": "https://cdn.pixabay.com/video/2016/07/20/3904-175596530_large.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-3904/",
+        "vertical": false,
+        "tags": "squirrel, red, cute, nature, rodent, garden, eating, nut, tree, wildlife, small, bushy-tail, outdoor, animal, natural, feeder, trunk, forest, brown, wild",
+        "thumb": "https://cdn.pixabay.com/video/2016/07/20/3904-175596530_large.jpg"
+      },
+      {
+        "id": "pixabay-2104",
+        "link": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_large.mp4",
+        "dur": 22,
+        "url": "https://pixabay.com/videos/id-2104/",
+        "vertical": false,
+        "tags": "caterpillar, insect, danaus, butterfly, calotropis, leaf, eating, animal, wildlife, nature, larva, vivid, colorful, macro, close-up, striped, patterned, camouflage, flora, green",
+        "thumb": "https://cdn.pixabay.com/video/2016/02/09/2104-154778744_large.jpg"
+      },
+      {
+        "id": "pixabay-148538",
+        "link": "https://cdn.pixabay.com/video/2023/01/30/148538-794355625_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-148538/",
+        "vertical": false,
+        "tags": "father, boy, love, family, eat, baby food, parenting, baby, children, portrait",
+        "thumb": "https://cdn.pixabay.com/video/2023/01/30/148538-794355625_small.jpg"
+      },
+      {
+        "id": "pixabay-8119",
+        "link": "https://cdn.pixabay.com/video/2017/03/03/8119-207208993_medium.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-8119/",
+        "vertical": false,
+        "tags": "ice skating, Taschenbergpalais, Dresden, Christmas, old town, Saxony, Germany, winter, Christmas tree, festive, evening, holiday, lights, historic, architecture, outdoor, family, celebration, urban",
+        "thumb": "https://cdn.pixabay.com/video/2017/03/03/8119-207208993_medium.jpg"
+      },
+      {
+        "id": "pixabay-336603",
+        "link": "https://cdn.pixabay.com/video/2026/02/25/336603_small.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-336603/",
+        "vertical": true,
+        "tags": "winter, snow, nature, cold, frost, trees, bridge, white, ice, frozen, wintry, pathway, forest, wooden, scenic, outdoors, peaceful, wintertime, serene, chilly",
+        "thumb": "https://cdn.pixabay.com/video/2026/02/25/336603_small.jpg"
+      },
+      {
+        "id": "pixabay-91545",
+        "link": "https://cdn.pixabay.com/video/2021/10/10/91545-635675488_small.mp4",
+        "dur": 40,
+        "url": "https://pixabay.com/videos/id-91545/",
+        "vertical": false,
+        "tags": "mountains, alps, fog, snow, clouds, winter, skiing, cold, frost, ice, titlis, panorama, tourism, outdoors, nature, landscape, switzerland, scenic, majestic, travel",
+        "thumb": "https://cdn.pixabay.com/video/2021/10/10/91545-635675488_small.jpg"
+      },
+      {
+        "id": "pixabay-327101",
+        "link": "https://cdn.pixabay.com/video/2026/01/11/327101_small.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-327101/",
+        "vertical": false,
+        "tags": "penguin, nature, animal, wildlife, antarctica, kawaii, fauna, winter, birds, snow, cold, outdoors, ice, landscape, natural, wild, polar, rock, adorable",
+        "thumb": "https://cdn.pixabay.com/video/2026/01/11/327101_small.jpg"
+      },
+      {
+        "id": "pixabay-385077",
+        "link": "https://cdn.pixabay.com/video/2026/10/25/385077_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-385077/",
+        "vertical": false,
+        "tags": "glacier, landscape, ice, iceland, climate, earth, arctic, melting, warming, planet, nature, winter, rural, icy, cloudy, overcast, wilderness, environment, cold, remote",
+        "thumb": "https://cdn.pixabay.com/video/2026/10/25/385077_small.jpg"
+      },
+      {
+        "id": "pixabay-236893",
+        "link": "https://cdn.pixabay.com/video/2024/10/18/236893_small.mp4",
+        "dur": 23,
+        "url": "https://pixabay.com/videos/id-236893/",
+        "vertical": false,
+        "tags": "drone, landscape, greenland, iceberg, sea, arctic, ice, fjord, boat, polar, winter, cold, change, environment, earth, navigation, nature, glacier, climate",
+        "thumb": "https://cdn.pixabay.com/video/2024/10/18/236893_small.jpg"
+      },
+      {
+        "id": "pixabay-253998",
+        "link": "https://cdn.pixabay.com/video/2025/01/22/253998_small.mp4",
+        "dur": 9,
+        "url": "https://pixabay.com/videos/id-253998/",
+        "vertical": true,
+        "tags": "tenderness, cute, fondness, father, family, baby, parent, child, love, dad, man, people, happy, play, girl, cold, winter, snow, embrace, smile",
+        "thumb": "https://cdn.pixabay.com/video/2025/01/22/253998_small.jpg"
+      },
+      {
+        "id": "pixabay-328167",
+        "link": "https://cdn.pixabay.com/video/2026/01/16/328167_small.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-328167/",
+        "vertical": false,
+        "tags": "moose, wildlife, nature, forest, snow, animals, outdoors, antlers, winter, cold, wilderness, natural, ice, woodland, fauna, forest, quiet, peaceful, serene, majestic",
+        "thumb": "https://cdn.pixabay.com/video/2026/01/16/328167_small.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "customer smiling": {
+    "t": 1798832529.732563,
+    "hits": [
+      {
+        "id": "pixabay-83865",
+        "link": "https://cdn.pixabay.com/video/2021/08/04/83865-584870625_large.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-83865/",
+        "vertical": false,
+        "tags": "woman, smile, smiling, portrait, fashion, boutique, clothing store, blue blouse, hand gesture, shopping, retail, customer, indoor, lifestyle, cheerful, black hair, long hair, looking at camera, standing, blurred background",
+        "thumb": "https://cdn.pixabay.com/video/2021/08/04/83865-584870625_large.jpg"
+      },
+      {
+        "id": "pixabay-50735",
+        "link": "https://cdn.pixabay.com/video/2020/09/24/50735-461662676_small.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-50735/",
+        "vertical": false,
+        "tags": "hair salon, hairdresser, hair consultation, hair care, long hair, straight hair, woman, man, hairstylist, customer, hair product, shampoo, beauty, hairstyle, hair examination, conversation, smile, professional, grooming, salon interior, fashion",
+        "thumb": "https://cdn.pixabay.com/video/2020/09/24/50735-461662676_small.jpg"
+      },
+      {
+        "id": "pixabay-24114",
+        "link": "https://cdn.pixabay.com/video/2019/06/01/24114-340421422_small.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-24114/",
+        "vertical": false,
+        "tags": "shopping mall, atrium, escalator, shopper, retail store, department store, shopping, commerce, customer, crowd, architecture, interior, multi-level, balcony, glass railing, walkway, fashion, consumerism, modern, public space, movement, wide-angle",
+        "thumb": "https://cdn.pixabay.com/video/2019/06/01/24114-340421422_small.jpg"
+      },
+      {
+        "id": "pixabay-151",
+        "link": "https://cdn.pixabay.com/video/2015/08/08/151-135737478_large.mp4",
+        "dur": 12,
+        "url": "https://pixabay.com/videos/id-151/",
+        "vertical": false,
+        "tags": "market, market stall, tomato, green bean, avocado, leafy green, herb, vegetable, fresh produce, vendor, customer, shopping, fresh, food, indoor, grocery, close-up, shallow depth of field, red, green",
+        "thumb": "https://cdn.pixabay.com/video/2015/08/08/151-135737478_large.jpg"
+      },
+      {
+        "id": "pixabay-1735",
+        "link": "https://cdn.pixabay.com/video/2015/12/21/1735-149749903_medium.mp4",
+        "dur": 18,
+        "url": "https://pixabay.com/videos/id-1735/",
+        "vertical": false,
+        "tags": "supermarket, shopping-cart, market, crowd, retail, buyer, checkout, consumer, shelves, store, purchase, customer, busy, timelapse, commerce, aisle, merchandise, buying, transaction, mall",
+        "thumb": "https://cdn.pixabay.com/video/2015/12/21/1735-149749903_medium.jpg"
+      },
+      {
+        "id": "pixabay-4730",
+        "link": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-4730/",
+        "vertical": false,
+        "tags": "indoor, market, vegetable, groceries, food, organic, lifestyle, store, retail, supermarket, shop, healthy, consumerism, customer, shopping, purchasing, natural, fresh, aisle, produce",
+        "thumb": "https://cdn.pixabay.com/video/2016/08/22/4730-179738652_large.jpg"
+      },
+      {
+        "id": "pixabay-18091",
+        "link": "https://cdn.pixabay.com/video/2018/09/05/18091-288458770_large.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-18091/",
+        "vertical": false,
+        "tags": "banana, fruit, market, market stall, produce, yellow, ripe, fresh, bunch, hand, arranging, display, close-up, food, grocery, cardboard box, retail, tropical fruit, shopping, stall",
+        "thumb": "https://cdn.pixabay.com/video/2018/09/05/18091-288458770_large.jpg"
+      },
+      {
+        "id": "pixabay-370570",
+        "link": "https://cdn.pixabay.com/video/2026/08/14/370570_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-370570/",
+        "vertical": false,
+        "tags": "headset, customer, support, communication, microphone, office, work, technology, professional, service, business, operator, help, face, focus, contact, call, talking, aid, advice",
+        "thumb": "https://cdn.pixabay.com/video/2026/08/14/370570_small.jpg"
+      },
+      {
+        "id": "pixabay-44223",
+        "link": "https://cdn.pixabay.com/video/2020/07/08/44223-438212555_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-44223/",
+        "vertical": false,
+        "tags": "happy, child, childhood, portrait, fun, happiness, kid, cute, cheerful, joy, young, little, smiling, smile, boy, playful, innocence, expressive, carefree, laughter",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/08/44223-438212555_small.jpg"
+      },
+      {
+        "id": "pixabay-171044",
+        "link": "https://cdn.pixabay.com/video/2023/07/11/171044-844787782_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-171044/",
+        "vertical": false,
+        "tags": "man, smile, smiling, happy, male, person, outdoors, portrait, greenery, nature, casual, shirt, necklace, trees, natural, young, individual, expression, tranquil, relaxed",
+        "thumb": "https://cdn.pixabay.com/video/2023/07/11/171044-844787782_small.jpg"
+      },
+      {
+        "id": "pixabay-154829",
+        "link": "https://cdn.pixabay.com/video/2023/03/15/154829-808562563_small.mp4",
+        "dur": 16,
+        "url": "https://pixabay.com/videos/id-154829/",
+        "vertical": false,
+        "tags": "woman, phone, games, business, casual, cheerful, customer, female, happy, professional, retail, sale, service, shop, store, transport, transportation, young, asian",
+        "thumb": "https://cdn.pixabay.com/video/2023/03/15/154829-808562563_small.jpg"
+      },
+      {
+        "id": "pixabay-140595",
+        "link": "https://cdn.pixabay.com/video/2022/11/26/140595-775389299_small.mp4",
+        "dur": 23,
+        "url": "https://pixabay.com/videos/id-140595/",
+        "vertical": false,
+        "tags": "woman, customer, browsing, vinyl record, record store, bookstore, book, album, music, shopping, retail, store interior, record collection, record sleeve, shelf, aisle, eyeglasses, long hair, leisure, selection",
+        "thumb": "https://cdn.pixabay.com/video/2022/11/26/140595-775389299_small.jpg"
+      },
+      {
+        "id": "pixabay-171116",
+        "link": "https://cdn.pixabay.com/video/2023/07/11/171116-844787898_small.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-171116/",
+        "vertical": false,
+        "tags": "woman, joy, happiness, cattle, grassland, farm, celebrate, countryside, nature, outdoor, forest, pasture, sky, blue-dress, smiling, trees, rural, freedom, running",
+        "thumb": "https://cdn.pixabay.com/video/2023/07/11/171116-844787898_small.jpg"
+      },
+      {
+        "id": "pixabay-43631",
+        "link": "https://cdn.pixabay.com/video/2020/07/02/43631-436237640_large.mp4",
+        "dur": 19,
+        "url": "https://pixabay.com/videos/id-43631/",
+        "vertical": false,
+        "tags": "woman, face, profile, close-up, blonde, hair, beanie, knitwear, outdoor, park, grass, sunlight, daylight, nature, portrait, skin, lip, neutral-expression, shallow-focus, camera-pan",
+        "thumb": "https://cdn.pixabay.com/video/2020/07/02/43631-436237640_large.jpg"
+      },
+      {
+        "id": "pixabay-205216",
+        "link": "https://cdn.pixabay.com/video/2024/03/22/205216-926471351_large.mp4",
+        "dur": 7,
+        "url": "https://pixabay.com/videos/id-205216/",
+        "vertical": true,
+        "tags": "woman, child, girl, cake, family, together, home, baking, celebration, kitchen, love, smiling, happy, dessert, warm, cozy, mother, daughter, bonding, sliced",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/22/205216-926471351_large.jpg"
+      },
+      {
+        "id": "pixabay-10808",
+        "link": "https://cdn.pixabay.com/video/2017/07/23/10808-226624942_large.mp4",
+        "dur": 14,
+        "url": "https://pixabay.com/videos/id-10808/",
+        "vertical": false,
+        "tags": "woman, windy, skirt, outlook, young, happy, freedom, fashion, people, summer, mountain, valley, view, scenic, landscape, nature, smiling, hair, sunny",
+        "thumb": "https://cdn.pixabay.com/video/2017/07/23/10808-226624942_large.jpg"
+      },
+      {
+        "id": "pixabay-6096",
+        "link": "https://cdn.pixabay.com/video/2016/10/24/6096-188704568_large.mp4",
+        "dur": 29,
+        "url": "https://pixabay.com/videos/id-6096/",
+        "vertical": false,
+        "tags": "park, senior, elderly, happy, woman, retired, smiling, man, together, outdoors, grandmother, walking, lifestyle, pensioner, grandpa, conversation, autumn, trees, benches, casual",
+        "thumb": "https://cdn.pixabay.com/video/2016/10/24/6096-188704568_large.jpg"
+      },
+      {
+        "id": "pixabay-149475",
+        "link": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_large.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-149475/",
+        "vertical": false,
+        "tags": "couple, lovers, strawberry, smiling, joy, romance, together, relationship, couch, relaxation, happy, affection, playful, home, casual, intimacy, bonding, closeup, interaction, interaction",
+        "thumb": "https://cdn.pixabay.com/video/2023/02/05/149475-796096121_large.jpg"
+      },
+      {
+        "id": "pixabay-198887",
+        "link": "https://cdn.pixabay.com/video/2024/02/02/198887-909564506_small.mp4",
+        "dur": 6,
+        "url": "https://pixabay.com/videos/id-198887/",
+        "vertical": false,
+        "tags": "man, professional, businessman, lawyer, attorney, suit, tie, beard, confidence, arms-crossed, leadership, executive, office, workplace, coworker, team, corporate, portrait, glass-wall, business, authority",
+        "thumb": "https://cdn.pixabay.com/video/2024/02/02/198887-909564506_small.jpg"
+      },
+      {
+        "id": "pixabay-39763",
+        "link": "https://cdn.pixabay.com/video/2020/05/21/39763-423345444_large.mp4",
+        "dur": 22,
+        "url": "https://pixabay.com/videos/id-39763/",
+        "vertical": false,
+        "tags": "barber, barbershop, haircut, hair clipper, hair trimmer, hairstylist, customer, grooming, men's haircut, beard, hair, salon, haircutting, electric clipper, close-up, documentary, indoor, service, fashion, style",
+        "thumb": "https://cdn.pixabay.com/video/2020/05/21/39763-423345444_large.jpg"
+      }
+    ],
+    "v": 2
+  },
+  "Buenos Aires aerial": {
+    "t": 1798832530.3801742,
+    "hits": [
+      {
+        "id": "pixabay-206883",
+        "link": "https://cdn.pixabay.com/video/2024/04/04/206883_medium.mp4",
+        "dur": 15,
+        "url": "https://pixabay.com/videos/id-206883/",
+        "vertical": false,
+        "tags": "country road, scenic road, argentine countryside, drone aerial view, dawn landscape, rural argentina, sunrise over fields, tranquil morning, dawn, serene, nature, landscape, Lincoln, Argentina, Buenos Aires Province",
+        "thumb": "https://cdn.pixabay.com/video/2024/04/04/206883_medium.jpg"
+      },
+      {
+        "id": "pixabay-144879",
+        "link": "https://cdn.pixabay.com/video/2022/12/31/144879-785472363_medium.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-144879/",
+        "vertical": false,
+        "tags": "flower, sculpture, metal, stainless steel, petal, fountain, water, aerial view, drone, overhead, park, garden, Buenos Aires, Argentina, Recoleta, landmark, public art, tourism, reflection, urban",
+        "thumb": "https://cdn.pixabay.com/video/2022/12/31/144879-785472363_medium.jpg"
+      },
+      {
+        "id": "pixabay-2114",
+        "link": "https://cdn.pixabay.com/video/2016/02/10/2114-154902076_large.mp4",
+        "dur": 60,
+        "url": "https://pixabay.com/videos/id-2114/",
+        "vertical": false,
+        "tags": "clouds, sky, weather, condensation, evaporation, atmosphere, air, background, blue, green, white, nature, summer, cloudy, meteorology, scenery, aerial, environment, serene, daytime",
+        "thumb": "https://cdn.pixabay.com/video/2016/02/10/2114-154902076_large.jpg"
+      },
+      {
+        "id": "pixabay-7328",
+        "link": "https://cdn.pixabay.com/video/2017/01/13/7328-199383367_large.mp4",
+        "dur": 28,
+        "url": "https://pixabay.com/videos/id-7328/",
+        "vertical": false,
+        "tags": "snowy trees, winter, landscape, forest, aerial, snow, nature, cold, trees, environment, frost, sky, weather, white, scenic, wilderness, outdoors, snowfall, aerial view, natural",
+        "thumb": "https://cdn.pixabay.com/video/2017/01/13/7328-199383367_large.jpg"
+      },
+      {
+        "id": "pixabay-314643",
+        "link": "https://cdn.pixabay.com/video/2025/11/07/314643_small.mp4",
+        "dur": 8,
+        "url": "https://pixabay.com/videos/id-314643/",
+        "vertical": false,
+        "tags": "drone, aerial, beach, landscape, ocean, coastline, nature, technology, uav, seascape, waves, sand, summer, vacation, scenic, blue, turquoise, travel, photography, aerial-view",
+        "thumb": "https://cdn.pixabay.com/video/2025/11/07/314643_small.jpg"
+      },
+      {
+        "id": "pixabay-365704",
+        "link": "https://cdn.pixabay.com/video/2026/07/23/365704_small.mp4",
+        "dur": 25,
+        "url": "https://pixabay.com/videos/id-365704/",
+        "vertical": false,
+        "tags": "Gili Air, Lombok, tropical island, crystal water, boats, aerial view, holiday destination, beach, blue ocean, Indonesia, scenic, seashore, vacation, summer, paradise, island life, sea, indigo water, tropical getaway",
+        "thumb": "https://cdn.pixabay.com/video/2026/07/23/365704_small.jpg"
+      },
+      {
+        "id": "pixabay-57993",
+        "link": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_small.mp4",
+        "dur": 13,
+        "url": "https://pixabay.com/videos/id-57993/",
+        "vertical": false,
+        "tags": "aerial, road, highway, drive, car, alps, asphalt, aerial view, autumn, background, dolomites, fall, foliage, forest, hill, italy, journey, landscape, mountain, travel",
+        "thumb": "https://cdn.pixabay.com/video/2020/12/01/57993-487499986_small.jpg"
+      },
+      {
+        "id": "pixabay-216058",
+        "link": "https://cdn.pixabay.com/video/2024/06/10/216058_small.mp4",
+        "dur": 33,
+        "url": "https://pixabay.com/videos/id-216058/",
+        "vertical": false,
+        "tags": "drone, nature, forest, river, landscape, drone footage, aerial view, amazon, cloud, sky, aerial, scenic, wilderness, forest canopy, serene, blue sky, reflection, tranquil, natural beauty, remote",
+        "thumb": "https://cdn.pixabay.com/video/2024/06/10/216058_small.jpg"
+      },
+      {
+        "id": "pixabay-160767",
+        "link": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_small.mp4",
+        "dur": 10,
+        "url": "https://pixabay.com/videos/id-160767/",
+        "vertical": false,
+        "tags": "ocean, beach, waves, breaking, drone, urban, architecture, coastal, nature, portugal, aerial, water, sea, shore, foam, rocks, surf, scenery",
+        "thumb": "https://cdn.pixabay.com/video/2023/04/28/160767-822213540_small.jpg"
+      },
+      {
+        "id": "pixabay-33194",
+        "link": "https://cdn.pixabay.com/video/2020/03/03/33194-396036988_small.mp4",
+        "dur": 40,
+        "url": "https://pixabay.com/videos/id-33194/",
+        "vertical": false,
+        "tags": "sea, iceland, ocean, water, sky, panorama, clouds, reflections, blue, drone, nature, serene, coastline, waves, horizon, tranquil, aerial, outdoor, calm, landscape",
+        "thumb": "https://cdn.pixabay.com/video/2020/03/03/33194-396036988_small.jpg"
+      },
+      {
+        "id": "pixabay-24216",
+        "link": "https://cdn.pixabay.com/video/2019/06/05/24216-340670744_large.mp4",
+        "dur": 31,
+        "url": "https://pixabay.com/videos/id-24216/",
+        "vertical": false,
+        "tags": "sea, ocean, wave, beach, blue, nature, pacific, sand, water, seashore, Guatemala, shoreline, aerial, coastline, tide, surf, landscape, scenic, tranquil, tropical",
+        "thumb": "https://cdn.pixabay.com/video/2019/06/05/24216-340670744_large.jpg"
+      },
+      {
+        "id": "pixabay-70796",
+        "link": "https://cdn.pixabay.com/video/2021/04/12/70796-538877060_small.mp4",
+        "dur": 27,
+        "url": "https://pixabay.com/videos/id-70796/",
+        "vertical": false,
+        "tags": "waves, ocean, sea, beach, coastline, nature, aerial, landscape, forest, shoreline, seafoam, sand, water, natural, outdoors, serene, scenic, tranquil, wilderness, remote",
+        "thumb": "https://cdn.pixabay.com/video/2021/04/12/70796-538877060_small.jpg"
+      },
+      {
+        "id": "pixabay-338904",
+        "link": "https://cdn.pixabay.com/video/2026/03/08/338904_small.mp4",
+        "dur": 23,
+        "url": "https://pixabay.com/videos/id-338904/",
+        "vertical": false,
+        "tags": "beach, nature, sea, sand, ocean, water, seascape, coastline, landscape, aerial, drone, outdoors, wave, coast, turquoise, rocks, shoreline, clear, tidal",
+        "thumb": "https://cdn.pixabay.com/video/2026/03/08/338904_small.jpg"
+      },
+      {
+        "id": "pixabay-31377",
+        "link": "https://cdn.pixabay.com/video/2020/01/18/31377-386628887_small.mp4",
+        "dur": 29,
+        "url": "https://pixabay.com/videos/id-31377/",
+        "vertical": false,
+        "tags": "nature, waves, ocean, sea, rock, coastline, whitewater, shore, surf, aerial, seascape, marine, tide, rocky, clean, blue, natural, water, movement, crashing",
+        "thumb": "https://cdn.pixabay.com/video/2020/01/18/31377-386628887_small.jpg"
+      },
+      {
+        "id": "pixabay-18390",
+        "link": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_small.mp4",
+        "dur": 11,
+        "url": "https://pixabay.com/videos/id-18390/",
+        "vertical": false,
+        "tags": "aerial, clouds, sunlight, sky, nature, landscape, morning, dawn, daylight, dusk, fog, horizon, serene, tranquil, ambient, peaceful, sunrise, skyscape, vista",
+        "thumb": "https://cdn.pixabay.com/video/2018/09/24/18390-291585321_small.jpg"
+      },
+      {
+        "id": "pixabay-34608",
+        "link": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_small.mp4",
+        "dur": 21,
+        "url": "https://pixabay.com/videos/id-34608/",
+        "vertical": false,
+        "tags": "mountain, sky, fog, hills, aerial, forest, gloomy, woods, scenic, landscape, nature, clouds, natural, trees, mist, remote, wilderness, verdant, overcast, tranquility",
+        "thumb": "https://cdn.pixabay.com/video/2020/03/30/34608-402679728_small.jpg"
+      },
+      {
+        "id": "pixabay-204565",
+        "link": "https://cdn.pixabay.com/video/2024/03/18/204565-924698132_small.mp4",
+        "dur": 33,
+        "url": "https://pixabay.com/videos/id-204565/",
+        "vertical": false,
+        "tags": "ocean, waves, beach, aerial, water, foam, coastline, shore, surf, tide, nature, landscape, blue, sea, rocky, scenic, drone, peaceful, calm, serene",
+        "thumb": "https://cdn.pixabay.com/video/2024/03/18/204565-924698132_small.jpg"
+      },
+      {
+        "id": "pixabay-2119",
+        "link": "https://cdn.pixabay.com/video/2016/02/11/2119-155244112_large.mp4",
+        "dur": 25,
+        "url": "https://pixabay.com/videos/id-2119/",
+        "vertical": false,
+        "tags": "islands, ocean, sunrise, landscape, woods, sunlight, morning, trees, sea, forest, aerial, nature, scenic, horizon, dawn, tranquil, serene, sky, calm, wilderness",
+        "thumb": "https://cdn.pixabay.com/video/2016/02/11/2119-155244112_large.jpg"
+      },
+      {
+        "id": "pixabay-22512",
+        "link": "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_medium.mp4",
+        "dur": 20,
+        "url": "https://pixabay.com/videos/id-22512/",
+        "vertical": false,
+        "tags": "mountain, drone, glacier, alpine, landscape, nature, panorama, mountaineering, chamonix, europe, snow, peak, adventure, outdoors, aerial, majestic, scenic, wilderness, summit, rocky",
+        "thumb": "https://cdn.pixabay.com/video/2019/04/01/22512-328261507_medium.jpg"
+      },
+      {
+        "id": "pixabay-91744",
+        "link": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_small.mp4",
+        "dur": 17,
+        "url": "https://pixabay.com/videos/id-91744/",
+        "vertical": false,
+        "tags": "skyscrapers, cityscape, urban, aerial, architecture, buildings, modern, city, skyline, glassy, tall, metropolitan, business, financial, contemporary, tower, development, office, scenery, sunset",
+        "thumb": "https://cdn.pixabay.com/video/2021/10/12/91744-636709154_small.jpg"
       }
     ],
     "v": 2
