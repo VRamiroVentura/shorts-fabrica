@@ -1,5 +1,5 @@
 {
-  "proximo_id": 68,
+  "proximo_id": 69,
   "lista": [
     {
       "tipo": "ajustar_prompt_serie",
@@ -52,7 +52,7 @@
       "aplica_el": "2026-10-31",
       "aplicada_el": "2026-10-31",
       "como": "automática (sin respuesta)",
-      "balance": "después: 860 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 742 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -162,7 +162,7 @@
       "aplica_el": "2026-11-06",
       "aplicada_el": "2026-11-06",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 860 (10 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 742 (10 videos): mejoró"
     },
     {
       "tipo": "cambiar_horario",
@@ -181,7 +181,7 @@
       "aplica_el": "2026-11-07",
       "aplicada_el": "2026-11-08",
       "como": "automática (sin respuesta)",
-      "balance": "antes 208 vistas promedio (3 videos) → después 879 (3 videos): mejoró"
+      "balance": "antes 208 vistas promedio (3 videos) → después 627 (2 videos): mejoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -272,7 +272,7 @@
       "aplica_el": "2026-11-11",
       "aplicada_el": "2026-11-11",
       "como": "automática (sin respuesta)",
-      "balance": "después: 860 vistas promedio (10 videos), sin datos de antes para comparar"
+      "balance": "después: 742 vistas promedio (10 videos), sin datos de antes para comparar"
     },
     {
       "tipo": "cambiar_horario",
@@ -936,7 +936,7 @@
       "aplica_el": "2026-12-21",
       "aplicada_el": "2026-12-21",
       "como": "automática (sin respuesta)",
-      "balance": "antes 1089 vistas promedio (3 videos) → después 762 (7 videos): empeoró"
+      "balance": "antes 942 vistas promedio (2 videos) → después 692 (8 videos): empeoró"
     },
     {
       "tipo": "deshacer_cambio",
@@ -980,7 +980,7 @@
       "aplica_el": "2026-12-23",
       "aplicada_el": "2026-12-23",
       "como": "automática (sin respuesta)",
-      "balance": "antes 172 vistas promedio (2 videos) → después 147 (1 videos): quedó igual"
+      "balance": "antes 172 vistas promedio (2 videos) → después 104 (2 videos): empeoró"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1135,9 +1135,10 @@
       "por_que": "El cambio #57 arruinó la serie: pasó de 1247 vistas promedio (2 videos) a 275 vistas (2 videos), perdiendo más del 75% de tracción.",
       "id": 66,
       "fecha": "2026-12-30",
-      "estado": "enviada",
+      "estado": "descartada",
       "enviada_el": "2026-12-30",
-      "aplica_el": "2027-01-01"
+      "aplica_el": "2027-01-01",
+      "motivo": "ese cambio no está aplicado"
     },
     {
       "tipo": "ajustar_prompt_serie",
@@ -1152,6 +1153,19 @@
       "estado": "enviada",
       "enviada_el": "2026-12-31",
       "aplica_el": "2027-01-02"
+    },
+    {
+      "tipo": "deshacer_cambio",
+      "params": {
+        "id": 53
+      },
+      "titulo": "Deshacer enfoque de negocio oculto en Negocios inéditos",
+      "por_que": "El balance marca que el cambio #53 empeoró la serie de 942 a 692 vistas promedio con 8 videos analizados. Conviene volver a las historias de ofertas y rechazos millonarios que metían picos de más de 1400 vistas.",
+      "id": 68,
+      "fecha": "2027-01-01",
+      "estado": "enviada",
+      "enviada_el": "2027-01-01",
+      "aplica_el": "2027-01-03"
     }
   ]
 }
